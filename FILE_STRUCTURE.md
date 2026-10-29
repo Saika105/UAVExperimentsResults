@@ -40,11 +40,13 @@ UAVExperimentsResults/
     │   ├── AERIALMETRIC_DEPTH_DECISIONS.md   every decision with its reason + code versions v1–v23 (problem -> change)
     │   ├── HANDOVER_DEPTH_TRACKING.md        who does which step; what the two team members give each other
     │   └── VISDRONE_ALTITUDE_SPLIT_GUIDE.md  altitude / viewing-angle split of the VisDrone results (later step)
-    ├── notebooks/                  run in VS Code; they write the code and start each stage
-    │   ├── aerial_depth_smoke_test.ipynb      A0–A17 write the code; B1–B7: check, verify, unpack, index, resume test, smoke test, status
-    │   ├── aerial_depth_scale_check.ipynb     C0–C3: scale check of Depth Pro, Metric3D v2, DA3 Metric
+    ├── notebooks/                  run in VS Code; they write the code and start each stage (list: notebooks/README.md)
+    │   ├── README.md               every notebook, its date and what it does
     │   ├── aerial_depth_full_benchmark.ipynb  F0–F6 write the code; R1 pin, R2 run (background), K stop, R3 status, R4 report, R5 log, R6 online models
-    │   └── aerial_depth_analysis.ipynb        X0–X11: figures, error maps, report tables, ground-truth closeness
+    │   ├── aerial_depth_analysis*.ipynb       X0–X11: figures, error maps, report tables, ground-truth closeness
+    │   └── smoke_test/
+    │       ├── aerial_depth_smoke_test*.ipynb every version of the smoke-test notebook (newest = final)
+    │       └── aerial_depth_scale_check.ipynb C0–C3: scale check of Depth Pro, Metric3D v2, DA3 Metric
     ├── code/                       the actual Python code (written by the notebooks; on the PC in D:\AerialMetric_Bench)
     │   ├── run.py                  single entry point: python run.py check|verify|unpack|index|resume-test|smoke|scale-check|pin|full|report|analysis
     │   ├── config.py               all paths, read from .env
