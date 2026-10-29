@@ -1,0 +1,51 @@
+DATA CHECK REPORT  2026-10-25 13:09:29  (max_depth_m=1000, placeholder_m=100000)
+
+[oblique] samples 1397 (expected 1397) -> OK
+  scenes: 48
+  missing image: 0 | missing depth: 0 | read errors: 0
+  intrinsics present: 1397/1397
+  image vs depth size differ: 90 samples in scenes {'ODM1-output': 30, 'ODM2-output': 30, 'ODM6-output': 30}
+    example: image 1357x909  depth 1358x910  (Oblique-norm/ODM1-output/01075ca928feaf09a4da7317ae1ae54e9be98393)
+    depth/image width ratio (most common): {1.001: 90}
+  valid GT %   : median 98.1 | min 0.5
+  placeholder %: median 0.0 | max 53.7 | samples with any: 342
+  real depth beyond 1000 m: samples with any 0 | max 0.00% of an image
+  GT range (valid): 14.8 - 627.8 m | median of medians 128.6 m
+  masks matched: 459 | mask size wrong: 13 | mean moving-object area 1.44%
+  mask matching: {'mask_files': 459, 'matched': 459, 'unmatched': 0, 'example_files': ['Oblique-masks\\Artsci-mask\\36201c05d730305bd39cae0de7ddedbb3c149f4f.png', 'Oblique-masks\\Artsci-mask\\55a09c955542e5c1f38634356debe86a243f0aec.png', 'Oblique-masks\\Artsci-mask\\b49e00d071b1839f0f915f586d6edb9c724de04b.png'], 'example_unmatched': []}
+
+[decoupled] samples 4625 (expected 4625) -> OK
+  scenes: 4
+  missing image: 0 | missing depth: 0 | read errors: 0
+  intrinsics present: 4625/4625
+  image vs depth size differ: 0 samples
+  valid GT %   : median 100.0 | min 37.9
+  placeholder %: median 0.0 | max 0.0 | samples with any: 0
+  real depth beyond 1000 m: samples with any 0 | max 0.00% of an image
+  GT range (valid): 28.3 - 395.1 m | median of medians 115.5 m
+  masks matched: 758 | mask size wrong: 0 | mean moving-object area 0.61%
+  mask matching: {'mask_files': 758, 'matched': 758, 'unmatched': 0, 'example_files': ['decoupled-masks\\Cleaned_Dataset_Campus-mask\\0076e6731e7f8cda9ba9a1409f35c761a4fcd975.png', 'decoupled-masks\\Cleaned_Dataset_Campus-mask\\0111062125c149fc315d12a347581ad4fbd8c111.png', 'decoupled-masks\\Cleaned_Dataset_Campus-mask\\01d42c580eb4444c5db96d6d802f4c2ec8f5fe6d.png'], 'example_unmatched': []}
+
+meta.json keys (first sample): ['intrinsics']
+
+decoupled metadata files (first 20):
+  AerialMetric-Decoupled-Full-Metadata\Building\AT\BlocksExchangeUndistortAT.xml
+  AerialMetric-Decoupled-Full-Metadata\Building\AT\camera_info.json
+  AerialMetric-Decoupled-Full-Metadata\Building\AT\color_correction_paramters.json
+  AerialMetric-Decoupled-Full-Metadata\Building\AT\report\FeatureMatching_step_report.json
+  AerialMetric-Decoupled-Full-Metadata\Building\AT\report\ImageCorrect_step_report.json
+  AerialMetric-Decoupled-Full-Metadata\Building\AT\report\POS_residual_of_camera.csv
+  AerialMetric-Decoupled-Full-Metadata\Building\AT\report\report.md
+  AerialMetric-Decoupled-Full-Metadata\Building\AT\report\reprojection_error_0.jpg
+  AerialMetric-Decoupled-Full-Metadata\Building\AT\report\reprojection_error_1.jpg
+  AerialMetric-Decoupled-Full-Metadata\Building\AT\report\sfm_report.json
+  AerialMetric-Decoupled-Full-Metadata\Building\AT\ROI_box.json
+  AerialMetric-Decoupled-Full-Metadata\Building\AT\sfm.dmv
+  AerialMetric-Decoupled-Full-Metadata\Building\AT\SfM_done
+  AerialMetric-Decoupled-Full-Metadata\Building\AT\sfm_geo_desc.json
+  AerialMetric-Decoupled-Full-Metadata\Building\mission.json
+  AerialMetric-Decoupled-Full-Metadata\Building\report\model_report.json
+  AerialMetric-Decoupled-Full-Metadata\Building\report\MVS_Blocks_step_report.json
+  AerialMetric-Decoupled-Full-Metadata\Building\report\MVSDivision_step_report.json
+  AerialMetric-Decoupled-Full-Metadata\Building\report\PostMVS_step_report.json
+  AerialMetric-Decoupled-Full-Metadata\Building\report\report.md

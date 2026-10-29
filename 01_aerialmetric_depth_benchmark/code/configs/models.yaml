@@ -1,0 +1,49 @@
+# Every depth model of the AerialMetric benchmark = one entry (Training Guide §1, §5).
+# source: fyp  = loader reused unchanged from the FYP runner (run_depth.py, key = its MODELS name)
+#         new  = loader in models/new_loaders.py (key = function name) - NOT verified until the smoke test passes
+# kind:   metric | relative_depth | relative_disparity | relative_log1p   (what the raw output means)
+# env:    which Python environment runs it (paths in .env)
+# repos:  Hugging Face repos used; the smoke test records their exact commit (sha) so they can be pinned (§20)
+models:
+  # ---------------- aerial-trained
+  - {name: moge2_aerial, label: MoGe-2-Aerial, family: MoGe, kind: metric, source: new, key: moge2_aerial, env: default,
+     aerial: true, repos: [{id: Kuiee/AerialMetric-ECCV2026, type: dataset}],
+     status: "official LoRA loader from github.com/kuieless/AerialMetric (needs: pip install peft)"}
+  # ---------------- metric, photo only (FYP loaders)
+  - {name: metric_anything_pointmap, label: Metric Anything, family: MoGe, kind: metric, source: fyp, key: metric_anything_pointmap, env: default, repos: [{id: yjh001/metricanything_student_pointmap}]}
+  - {name: foundationgeo, label: FoundationGeo 1.1, family: FoundationGeo, kind: metric, source: fyp, key: foundationgeo, env: default, repos: [{id: mxliu-hku/FoundationGeo-1.1}]}
+  - {name: unidepth_v2, label: UniDepth V2, family: UniDepth, kind: metric, source: fyp, key: unidepth_v2, env: default, repos: [{id: lpiccinelli/unidepth-v2-vitl14}]}
+  - {name: unik3d, label: UniK3D, family: UniDepth, kind: metric, source: fyp, key: unik3d, env: default, repos: [{id: lpiccinelli/unik3d-vitl}]}
+  - {name: depth_pro, label: Depth Pro, family: DepthPro, kind: metric, source: fyp, key: depth_pro, env: default, repos: [{id: apple/DepthPro-hf}]}
+  - {name: moge2, label: MoGe-2, family: MoGe, kind: metric, source: fyp, key: moge2, env: default, repos: [{id: Ruicheng/moge-2-vitl-normal}]}
+  - {name: moge3, label: MoGe-3, family: MoGe, kind: metric, source: fyp, key: moge3, env: default, linux_only: true, repos: [{id: Ruicheng/moge-3-vitl}],
+     status: "Linux only (FlexGEMM / Triton) - run in Colab or Ubuntu"}
+  - {name: mapanything, label: MapAnything, family: MapAnything, kind: metric, source: fyp, key: mapanything, env: default, repos: [{id: facebook/map-anything}]}
+  - {name: zoedepth_nk, label: ZoeDepth NK, family: ZoeDepth, kind: metric, source: fyp, key: zoedepth_nk, env: default, repos: [{id: Intel/zoedepth-nyu-kitti}]}
+  - {name: da3_nested, label: DA3 Nested, family: DepthAnything, kind: metric, source: fyp, key: da3_nested, env: da3, repos: [{id: depth-anything/DA3NESTED-GIANT-LARGE}]}
+  - {name: vda_metric, label: VDA Metric, family: VideoDepthAnything, kind: metric, source: fyp, key: vda_metric, env: default, video: true, repos: [{id: depth-anything/Metric-Video-Depth-Anything-Large}]}
+  # ---------------- relative, photo only (FYP loaders)
+  - {name: marigold_v1_1, label: Marigold v1.1, family: Marigold, kind: relative_depth, source: fyp, key: marigold_v1_1, env: default, repos: [{id: prs-eth/marigold-depth-v1-1}]}
+  - {name: da3_mono, label: DA3 Mono, family: DepthAnything, kind: relative_depth, source: fyp, key: da3_mono, env: da3, repos: [{id: depth-anything/DA3MONO-LARGE}]}
+  - {name: pxdepth, label: PXDepth, family: PXDepth, kind: relative_log1p, source: fyp, key: pxdepth, env: default, repos: [{id: yuanzhy29/PXDepth}]}
+  - {name: online_vda, label: Online VDA, family: VideoDepthAnything, kind: relative_disparity, source: fyp, key: online_vda, env: default, video: true, repos: [{id: FriedFeid/oVDA}]}
+  - {name: vda_relative, label: VDA, family: VideoDepthAnything, kind: relative_disparity, source: fyp, key: vda_relative, env: default, video: true, repos: [{id: depth-anything/Video-Depth-Anything-Large}]}
+  - {name: pixel_perfect_depth, label: Pixel-Perfect Depth, family: PixelPerfectDepth, kind: relative_log1p, source: fyp, key: pixel_perfect_depth, env: default, repos: [{id: gangweix/Pixel-Perfect-Depth}]}
+  - {name: midas_v31, label: MiDaS 3.1, family: MiDaS, kind: relative_disparity, source: fyp, key: midas_v31, env: default, repos: [{id: Intel/dpt-beit-large-512}]}
+  - {name: monodepth2, label: Monodepth2, family: Monodepth, kind: relative_disparity, source: fyp, key: monodepth2, env: default, repos: []}
+  - {name: da2_relative, label: Depth Anything V2, family: DepthAnything, kind: relative_disparity, source: fyp, key: da2_relative, env: default, repos: [{id: depth-anything/Depth-Anything-V2-Large-hf}]}
+  # ---------------- need camera intrinsics (AerialMetric provides them)
+  - {name: metric3d_v2, label: Metric3D v2, family: Metric3D, kind: metric, source: new, key: metric3d_v2, env: default, needs_camera: true, repos: [],
+     status: "NEW loader (torch hub yvanyin/metric3d, ViT-L) - written from the official README, NOT verified"}
+  - {name: da3_metric, label: DA3 Metric, family: DepthAnything, kind: metric, source: new, key: da3_metric, env: da3, needs_camera: true, repos: [{id: depth-anything/DA3METRIC-LARGE}],
+     status: "NEW loader (metric = focal x output / 300, from the DA3 README) - NOT verified"}
+  - {name: depthart_metric, label: DepthART metric (outdoor L), family: DepthART, kind: metric, source: new, key: depthart_metric, env: default, needs_camera: true,
+     repos: [{id: Fengxue93/DepthART}],
+     status: "official code github.com/xuefeng-cvr/DepthART; outdoor model capped at 80 m by design"}
+  # ---------------- extra runs: same models, WITH the camera
+  - {name: unidepth_v2_cam, label: UniDepth V2 (with camera), family: UniDepth, kind: metric, source: new, key: unidepth_v2_cam, env: default, needs_camera: true, repos: [{id: lpiccinelli/unidepth-v2-vitl14}],
+     status: "NEW loader - camera input NOT verified"}
+  - {name: unik3d_cam, label: UniK3D (with camera), family: UniDepth, kind: metric, source: new, key: unik3d_cam, env: default, needs_camera: true, repos: [{id: lpiccinelli/unik3d-vitl}],
+     status: "NEW loader - camera input NOT verified"}
+  # ---------------- pipeline test only (no GPU, no download): used by the kill-and-resume test
+  - {name: _selftest, label: self-test, family: test, kind: metric, source: selftest, key: none, env: default, repos: [], test_only: true}

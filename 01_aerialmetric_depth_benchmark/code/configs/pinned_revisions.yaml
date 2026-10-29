@@ -1,0 +1,97 @@
+# Exact model versions used in the full run = the versions that passed the smoke test
+# written 2026-10-26 00:37:01 by `python run.py pin` (Training Guide section 20)
+da2_relative:
+  depth-anything/Depth-Anything-V2-Large-hf:
+    commit: 7581137eff8d4e94f6e796d3baea0e9fa79b22d2
+    in_cache: true
+da3_metric:
+  depth-anything/DA3METRIC-LARGE:
+    commit: 4010e39f3634a45bc60553321fb49fb760bd594e
+    in_cache: true
+da3_mono:
+  depth-anything/DA3MONO-LARGE:
+    commit: f465978e618db8cc79c83b8bbf24964857db1875
+    in_cache: true
+da3_nested:
+  depth-anything/DA3NESTED-GIANT-LARGE:
+    commit: 8615eefb62f2db4f8d6ebaa59160086981672829
+    in_cache: true
+depth_pro:
+  apple/DepthPro-hf:
+    commit: de816c8ce7168afcb231f96d501d72b869d0beda
+    in_cache: true
+depthart_metric:
+  Fengxue93/DepthART:
+    commit: 9e154201cd8fb3453c9def581997aaf1b4da3c22
+    in_cache: true
+foundationgeo:
+  mxliu-hku/FoundationGeo-1.1:
+    commit: d2d95d9e8c1c7484b3097292138e4354aee340e2
+    in_cache: true
+mapanything:
+  facebook/map-anything:
+    commit: a1d87e9086706fb9974f3be5a3e3a0ca5401c5aa
+    in_cache: true
+marigold_v1_1:
+  prs-eth/marigold-depth-v1-1:
+    commit: 9571e7123e258cf052b4e54241f17971c290e9a8
+    in_cache: true
+metric3d_v2: {}
+metric_anything_pointmap:
+  yjh001/metricanything_student_pointmap:
+    commit: 8f1f08c53c683d4e19864601dfaf78515f29a63b
+    in_cache: true
+midas_v31:
+  Intel/dpt-beit-large-512:
+    commit: 2071eb5052c91c8c386c4898d66ebd44ad3b3baf
+    in_cache: true
+moge2:
+  Ruicheng/moge-2-vitl-normal:
+    commit: cb0e8bbd6b1e243589717c78e750b1ba4c093acf
+    in_cache: true
+moge2_aerial:
+  Kuiee/AerialMetric-ECCV2026:
+    commit: c8fb8ea68fba6a3bace5814df26c248995aef8a1
+    in_cache: true
+moge3: {}
+monodepth2: {}
+online_vda:
+  FriedFeid/oVDA:
+    commit: 9eda2255e19c51dd1989b9c08b886e665f15007e
+    in_cache: true
+pixel_perfect_depth:
+  gangweix/Pixel-Perfect-Depth:
+    commit: be33763bc1bc1c581869a20ffde66c36b304b1a7
+    in_cache: true
+pxdepth:
+  yuanzhy29/PXDepth:
+    commit: 56d0218b596132d5ae0965fe0fa430747697ea8a
+    in_cache: true
+unidepth_v2:
+  lpiccinelli/unidepth-v2-vitl14:
+    commit: 52b349b514bd8b47642f67ac78cb7b5dc5c51dd9
+    in_cache: true
+unidepth_v2_cam:
+  lpiccinelli/unidepth-v2-vitl14:
+    commit: 52b349b514bd8b47642f67ac78cb7b5dc5c51dd9
+    in_cache: true
+unik3d:
+  lpiccinelli/unik3d-vitl:
+    commit: 008aa54308b8bc142f74c9c7b098833aaede06bd
+    in_cache: true
+unik3d_cam:
+  lpiccinelli/unik3d-vitl:
+    commit: 008aa54308b8bc142f74c9c7b098833aaede06bd
+    in_cache: true
+vda_metric:
+  depth-anything/Metric-Video-Depth-Anything-Large:
+    commit: 607fcdbd454b95c3bd39abbd3054142869a527d3
+    in_cache: true
+vda_relative:
+  depth-anything/Video-Depth-Anything-Large:
+    commit: 7aafbcb5c6af0bac741aad2b6471894fb4761afa
+    in_cache: true
+zoedepth_nk:
+  Intel/zoedepth-nyu-kitti:
+    commit: f364d4c7936e91f465abba182208dd68142bf0ca
+    in_cache: true

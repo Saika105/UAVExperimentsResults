@@ -1,0 +1,40 @@
+{
+ "checked": "2026-10-25 13:09:25",
+ "archives": [
+  {
+   "archive": "oblique_norm",
+   "files": 4194,
+   "expected": 4194,
+   "match": true,
+   "unpacked_gb": 5.97
+  },
+  {
+   "archive": "oblique_masks",
+   "files": 459,
+   "expected": 459,
+   "match": true,
+   "unpacked_gb": 0.0
+  },
+  {
+   "archive": "decoupled_norm",
+   "files": 13875,
+   "expected": 13875,
+   "match": true,
+   "unpacked_gb": 19.77
+  },
+  {
+   "archive": "decoupled_masks",
+   "files": 758,
+   "expected": 758,
+   "match": true,
+   "unpacked_gb": 0.0
+  },
+  {
+   "archive": "decoupled_meta",
+   "files": 81,
+   "expected": 81,
+   "match": true,
+   "unpacked_gb": 0.67
+  }
+ ]
+}

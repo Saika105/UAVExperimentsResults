@@ -1,0 +1,5 @@
+Subset,Group,Model,AbsRel ss [95% CI]
+oblique,best metric,MoGe-2-Aerial,0.030 [0.029–0.031]
+oblique,best relative,VDA (subset),0.032 [0.030–0.034]
+decoupled,best metric,MoGe-2-Aerial,0.016 [0.016–0.016]
+decoupled,best relative,DA3 Mono,0.020 [0.019–0.020]

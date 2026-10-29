@@ -1,0 +1,9 @@
+Model,Subset,> 10% too close,> 10% too far,> 25% too close,> 25% too far,median pred / GT
+MoGe-2-Aerial,oblique,26.7%,20.1%,12.0%,6.1%,0.9825249263797945
+MoGe-2-Aerial,decoupled,27.5%,23.8%,8.4%,6.9%,0.9825001862296534
+UniK3D,oblique,70.8%,9.0%,52.0%,3.5%,0.7868263540831422
+UniK3D,decoupled,79.8%,2.5%,44.4%,0.3%,0.8141458701994356
+UniDepth V2,oblique,77.9%,9.0%,61.0%,3.9%,0.7410534124944679
+UniDepth V2,decoupled,87.6%,0.6%,58.5%,0.0%,0.7772005741869675
+MoGe-2,oblique,94.2%,0.6%,88.9%,0.1%,0.47878341506760647
+MoGe-2,decoupled,88.5%,1.1%,74.7%,0.1%,0.664012364880359

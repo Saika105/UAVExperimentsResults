@@ -1,0 +1,10 @@
+# Full AerialMetric benchmark (decision log section 20 = the reasons for every value below)
+seed: 0
+min_valid_pct: 10              # main results: images with >= 10% usable ground truth (setting 1)
+sensitivity_valid_pct: [5, 20] # ranking also recomputed at these thresholds; the run itself covers >= 5%
+subset_models: [vda_metric, vda_relative]       # too slow for all images (setting 4)
+subset_per_subset: {oblique: 100, decoupled: 100}
+pred_save_side: 256            # saved predictions: longest side in pixels, float16 (setting 9)
+offline: true                  # use only the model versions already in the cache = the smoke-tested ones (setting 5)
+max_failed_images: 50          # stop a model after this many failed images (out of thousands)
+retries: 1

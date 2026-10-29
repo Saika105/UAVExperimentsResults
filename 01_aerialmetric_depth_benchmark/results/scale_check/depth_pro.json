@@ -1,0 +1,103 @@
+{
+ "model": "depth_pro",
+ "summary_median_gt_over_pred": {
+  "loader (own focal guess)": 34.22,
+  "with TRUE focal": 30.92
+ },
+ "rows": [
+  {
+   "item": "decoupled/decoupled-norm/Cleaned_Dataset_Campus/e355760e6ba0517cb241c4b3917239bf4a2de081",
+   "subset": "decoupled",
+   "true_fov_x_deg": 72.8,
+   "gt_median_m": 71.7,
+   "ratios": {
+    "loader (own focal guess)": 49.491947174072266,
+    "with TRUE focal": 50.92938232421875
+   },
+   "info": {
+    "fov_est_deg": 71.2,
+    "f_est_px": 947.5,
+    "f_true_px": 920.8
+   },
+   "s": 16.7
+  },
+  {
+   "item": "decoupled/decoupled-norm/Cleaned_Dataset_Factory/ae055cf456ffb10fefb11304c5b47860cfb2037b",
+   "subset": "decoupled",
+   "true_fov_x_deg": 53.6,
+   "gt_median_m": 87.6,
+   "ratios": {
+    "loader (own focal guess)": 34.22154998779297,
+    "with TRUE focal": 29.73217010498047
+   },
+   "info": {
+    "fov_est_deg": 60.3,
+    "f_est_px": 879.5,
+    "f_true_px": 1012.3
+   },
+   "s": 0.8
+  },
+  {
+   "item": "decoupled/decoupled-norm/Cleaned_Dataset_Gress/1f3b40b8c8585b6c53b606b33f07e0234403cdad",
+   "subset": "decoupled",
+   "true_fov_x_deg": 72.8,
+   "gt_median_m": 112.7,
+   "ratios": {
+    "loader (own focal guess)": 45.1320915222168,
+    "with TRUE focal": 54.34211730957031
+   },
+   "info": {
+    "fov_est_deg": 63.0,
+    "f_est_px": 1108.7,
+    "f_true_px": 920.8
+   },
+   "s": 0.8
+  },
+  {
+   "item": "oblique/Oblique-norm/BC1/000237",
+   "subset": "oblique",
+   "true_fov_x_deg": 54.9,
+   "gt_median_m": 83.4,
+   "ratios": {
+    "loader (own focal guess)": 25.276752471923828,
+    "with TRUE focal": 19.784435272216797
+   },
+   "info": {
+    "fov_est_deg": 67.2,
+    "f_est_px": 769.3,
+    "f_true_px": 982.9
+   },
+   "s": 0.8
+  },
+  {
+   "item": "oblique/Oblique-norm/interval5_HKairport_GNSS_Evening_cropped_downsampled/1698227149.099895000",
+   "subset": "oblique",
+   "true_fov_x_deg": 68.9,
+   "gt_median_m": 80.1,
+   "ratios": {
+    "loader (own focal guess)": 21.005510330200195,
+    "with TRUE focal": 30.921741485595703
+   },
+   "info": {
+    "fov_est_deg": 50.0,
+    "f_est_px": 1081.6,
+    "f_true_px": 734.7
+   },
+   "s": 0.8
+  }
+ ],
+ "meta": {
+  "time": "2026-10-25 23:05:02",
+  "host": "DESKTOP-4NDR99B",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "python": "3.12.10",
+  "command": "D:\\AerialMetric_Bench\\eval\\scale_check.py --model depth_pro",
+  "git": "46cbe9f230779633b4847c40b344b80684a4a9d4 (dirty)",
+  "torch": "2.11.0+cu128",
+  "transformers": "5.18.0",
+  "numpy": "2.5.3",
+  "huggingface_hub": "1.33.0",
+  "gpu": "NVIDIA GeForce RTX 5060",
+  "cuda": "12.8"
+ }
+}

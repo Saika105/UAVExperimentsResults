@@ -1,0 +1,14 @@
+# private paths of one PC
+.env
+# Python / notebook clutter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.tmp
+# large or licensed data: never in git (AerialMetric licence: do not re-upload)
+*.npz
+*.npy
+*.tar.xz
+*.zip
+gt_cache/
+preds/

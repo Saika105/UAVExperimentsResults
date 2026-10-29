@@ -1,0 +1,10 @@
+# Smoke test (Training Guide §10): every model on a small seeded random set before any full run
+seed: 0
+per_subset: {oblique: 10, decoupled: 10}   # 20 images in total, one per scene folder where possible
+image_max_side: null       # null = full-size photos, exactly as the full run will use them
+max_failed_images: 5       # stop a model after this many failed images
+retries: 1                 # rerun a failed model once (it resumes, nothing is repeated)
+flags:
+  min_corr: 0.3            # rank correlation with GT below this = probably a resize / crop bug
+  max_nan_pct: 1.0         # more NaN / inf pixels than this (% of scored pixels) = flagged
+  scale_ok: [0.5, 2.0]     # metric models: GT / prediction outside this = scale off (reported, not a failure)

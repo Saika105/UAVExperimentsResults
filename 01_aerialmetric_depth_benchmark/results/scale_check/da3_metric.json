@@ -1,0 +1,123 @@
+{
+ "model": "da3_metric",
+ "summary_median_gt_over_pred": {
+  "loader (fx at DA3 resolution)": 8.33,
+  "mean(fx,fy) at DA3 resolution": 8.33,
+  "fx at photo resolution": 4.11
+ },
+ "rows": [
+  {
+   "item": "decoupled/decoupled-norm/Cleaned_Dataset_Campus/e355760e6ba0517cb241c4b3917239bf4a2de081",
+   "subset": "decoupled",
+   "true_fov_x_deg": 72.8,
+   "gt_median_m": 71.7,
+   "ratios": {
+    "loader (fx at DA3 resolution)": 6.091479301452637,
+    "mean(fx,fy) at DA3 resolution": 6.091479301452637,
+    "fx at photo resolution": 2.2607550621032715
+   },
+   "info": {
+    "da3_output_hw": [
+     336,
+     504
+    ],
+    "fx_px": 920.8,
+    "fy_px": 920.8
+   },
+   "s": 9.8
+  },
+  {
+   "item": "decoupled/decoupled-norm/Cleaned_Dataset_Factory/ae055cf456ffb10fefb11304c5b47860cfb2037b",
+   "subset": "decoupled",
+   "true_fov_x_deg": 53.6,
+   "gt_median_m": 87.6,
+   "ratios": {
+    "loader (fx at DA3 resolution)": 5.699235916137695,
+    "mean(fx,fy) at DA3 resolution": 5.699235916137695,
+    "fx at photo resolution": 2.810581684112549
+   },
+   "info": {
+    "da3_output_hw": [
+     336,
+     504
+    ],
+    "fx_px": 1012.3,
+    "fy_px": 1012.3
+   },
+   "s": 0.1
+  },
+  {
+   "item": "decoupled/decoupled-norm/Cleaned_Dataset_Gress/1f3b40b8c8585b6c53b606b33f07e0234403cdad",
+   "subset": "decoupled",
+   "true_fov_x_deg": 72.8,
+   "gt_median_m": 112.7,
+   "ratios": {
+    "loader (fx at DA3 resolution)": 20.77075958251953,
+    "mean(fx,fy) at DA3 resolution": 20.77075958251953,
+    "fx at photo resolution": 7.70873498916626
+   },
+   "info": {
+    "da3_output_hw": [
+     336,
+     504
+    ],
+    "fx_px": 920.8,
+    "fy_px": 920.8
+   },
+   "s": 0.1
+  },
+  {
+   "item": "oblique/Oblique-norm/BC1/000237",
+   "subset": "oblique",
+   "true_fov_x_deg": 54.9,
+   "gt_median_m": 83.4,
+   "ratios": {
+    "loader (fx at DA3 resolution)": 8.328413009643555,
+    "mean(fx,fy) at DA3 resolution": 8.328413009643555,
+    "fx at photo resolution": 4.1071624755859375
+   },
+   "info": {
+    "da3_output_hw": [
+     336,
+     504
+    ],
+    "fx_px": 982.9,
+    "fy_px": 982.9
+   },
+   "s": 0.1
+  },
+  {
+   "item": "oblique/Oblique-norm/interval5_HKairport_GNSS_Evening_cropped_downsampled/1698227149.099895000",
+   "subset": "oblique",
+   "true_fov_x_deg": 68.9,
+   "gt_median_m": 80.1,
+   "ratios": {
+    "loader (fx at DA3 resolution)": 17.24764060974121,
+    "mean(fx,fy) at DA3 resolution": 17.24764060974121,
+    "fx at photo resolution": 8.623820304870605
+   },
+   "info": {
+    "da3_output_hw": [
+     504,
+     504
+    ],
+    "fx_px": 734.7,
+    "fy_px": 734.7
+   },
+   "s": 0.1
+  }
+ ],
+ "meta": {
+  "time": "2026-10-25 23:10:12",
+  "host": "DESKTOP-4NDR99B",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "python": "3.12.10",
+  "command": "D:\\AerialMetric_Bench\\eval\\scale_check.py --model da3_metric",
+  "git": "46cbe9f230779633b4847c40b344b80684a4a9d4 (dirty)",
+  "torch": "2.11.0+cu128",
+  "numpy": "1.26.4",
+  "huggingface_hub": "2.3.0",
+  "gpu": "NVIDIA GeForce RTX 5060",
+  "cuda": "12.8"
+ }
+}

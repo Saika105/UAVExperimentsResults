@@ -1,0 +1,16 @@
+{
+ "rule": "images with traffic: top 20% moving-object mask coverage per subset; seeded random (seed 0), 2 Oblique + 2 Decoupled; moving objects have no ground truth (grey in the ground-truth panel)",
+ "items": [
+  "oblique/Oblique-norm/sziit/000019",
+  "oblique/Oblique-norm/longhua/d64d4114a9b557f9ba8dd058f6a96e122fc5bbbd",
+  "decoupled/decoupled-norm/Cleaned_Dataset_Factory/9bf5e47166508c926a7ea97260baec75d7320914",
+  "decoupled/decoupled-norm/Cleaned_Dataset_Factory/94786a159671f8b56ba04d0e193a952fcb3b90a0"
+ ],
+ "models": [
+  "moge2_aerial",
+  "moge2",
+  "unik3d",
+  "unik3d_cam"
+ ],
+ "alignment": "scale + shift for every model (as the ranking)"
+}

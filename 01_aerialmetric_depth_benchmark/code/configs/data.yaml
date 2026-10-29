@@ -1,0 +1,11 @@
+# AerialMetric data settings (counts from checks/SUMMARY.csv of the download check, 2026-10-20)
+archives:
+  oblique_norm: AerialMetric-Oblique-norm.tar.xz
+  oblique_masks: AerialMetric-Oblique-masks.tar.xz
+  decoupled_norm: AerialMetric-Decoupled-norm.tar.xz
+  decoupled_masks: AerialMetric-Decoupled-masks.tar.xz
+  decoupled_meta: AerialMetric-Decoupled-Full-Metadata.zip
+expected_files: {oblique_norm: 4194, oblique_masks: 459, decoupled_norm: 13875, decoupled_masks: 758, decoupled_meta: 81}
+expected_samples: {oblique: 1397, decoupled: 4625}
+max_depth_m: 1000        # ground truth farther than this is not scored (decision log §6)
+placeholder_m: 100000    # values this large are "no depth" placeholders (Oblique has 1,000,000 m)

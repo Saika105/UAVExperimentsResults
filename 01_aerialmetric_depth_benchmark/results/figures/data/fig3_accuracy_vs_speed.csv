@@ -1,0 +1,26 @@
+model,label,ms,primary,shown
+moge2_aerial,MoGe-2-Aerial,285.8,0.015803443623067102,True
+moge2,MoGe-2,243.5,0.01681368038808293,True
+unik3d,UniK3D,187.2,0.01718363186363049,True
+unik3d_cam,UniK3D (with camera),191.0,0.017585065637965632,True
+unidepth_v2_cam,UniDepth V2 (with camera),185.7,0.01782210068220694,True
+unidepth_v2,UniDepth V2,183.7,0.018248091577956694,True
+foundationgeo,FoundationGeo 1.1,199.7,0.019013630674364162,True
+metric_anything_pointmap,Metric Anything,224.7,0.019161078689462895,True
+da3_mono,DA3 Mono,73.6,0.01979770112750421,False
+da3_nested,DA3 Nested,1081.5,0.0212491281175317,False
+mapanything,MapAnything,153.7,0.021296451052897285,False
+da2_relative,Depth Anything V2,105.4,0.02205976634006687,False
+pxdepth,PXDepth,824.7,0.023273458553207792,False
+vda_relative,VDA (subset),71884.05,0.023575391289372586,False
+pixel_perfect_depth,Pixel-Perfect Depth,3200.3,0.02650405950555097,False
+depth_pro,Depth Pro,769.3,0.0272127328497865,False
+midas_v31,MiDaS 3.1,149.8,0.02992343707336063,False
+online_vda,Online VDA,109.5,0.030567349564773406,False
+vda_metric,VDA Metric (subset),69337.8,0.038356870752180125,False
+zoedepth_nk,ZoeDepth NK,203.4,0.039619952105877695,False
+da3_metric,DA3 Metric,71.8,0.044869245886862696,False
+marigold_v1_1,Marigold v1.1,509.3,0.046136141891508,False
+depthart_metric,DepthART metric (outdoor L),118.5,0.058645835131582044,False
+metric3d_v2,Metric3D v2,762.0,0.06655647401137918,False
+monodepth2,Monodepth2,21.5,0.09233976770544391,False

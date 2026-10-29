@@ -1,0 +1,102 @@
+{
+ "model": "metric3d_v2",
+ "summary_median_gt_over_pred": {
+  "loader (fx of resized input)": 3.25,
+  "fx of original photo": 2.2
+ },
+ "rows": [
+  {
+   "item": "decoupled/decoupled-norm/Cleaned_Dataset_Campus/e355760e6ba0517cb241c4b3917239bf4a2de081",
+   "subset": "decoupled",
+   "true_fov_x_deg": 72.8,
+   "gt_median_m": 71.7,
+   "ratios": {
+    "loader (fx of resized input)": 3.1676316261291504,
+    "fx of original photo": 2.1442432403564453
+   },
+   "info": {
+    "fx_px": 920.8,
+    "resize_factor": 0.677,
+    "canonical_mean": 36.41
+   },
+   "s": 8.9
+  },
+  {
+   "item": "decoupled/decoupled-norm/Cleaned_Dataset_Factory/ae055cf456ffb10fefb11304c5b47860cfb2037b",
+   "subset": "decoupled",
+   "true_fov_x_deg": 53.6,
+   "gt_median_m": 87.6,
+   "ratios": {
+    "loader (fx of resized input)": 2.192797899246216,
+    "fx of original photo": 2.0100650787353516
+   },
+   "info": {
+    "fx_px": 1012.3,
+    "resize_factor": 0.917,
+    "canonical_mean": 43.59
+   },
+   "s": 0.8
+  },
+  {
+   "item": "decoupled/decoupled-norm/Cleaned_Dataset_Gress/1f3b40b8c8585b6c53b606b33f07e0234403cdad",
+   "subset": "decoupled",
+   "true_fov_x_deg": 72.8,
+   "gt_median_m": 112.7,
+   "ratios": {
+    "loader (fx of resized input)": 3.253992795944214,
+    "fx of original photo": 2.202702760696411
+   },
+   "info": {
+    "fx_px": 920.8,
+    "resize_factor": 0.677,
+    "canonical_mean": 52.97
+   },
+   "s": 0.8
+  },
+  {
+   "item": "oblique/Oblique-norm/BC1/000237",
+   "subset": "oblique",
+   "true_fov_x_deg": 54.9,
+   "gt_median_m": 83.4,
+   "ratios": {
+    "loader (fx of resized input)": 3.601569652557373,
+    "fx of original photo": 3.2674033641815186
+   },
+   "info": {
+    "fx_px": 982.9,
+    "resize_factor": 0.907,
+    "canonical_mean": 26.11
+   },
+   "s": 0.8
+  },
+  {
+   "item": "oblique/Oblique-norm/interval5_HKairport_GNSS_Evening_cropped_downsampled/1698227149.099895000",
+   "subset": "oblique",
+   "true_fov_x_deg": 68.9,
+   "gt_median_m": 80.1,
+   "ratios": {
+    "loader (fx of resized input)": 6.347863674163818,
+    "fx of original photo": 3.8792498111724854
+   },
+   "info": {
+    "fx_px": 734.7,
+    "resize_factor": 0.611,
+    "canonical_mean": 28.96
+   },
+   "s": 0.8
+  }
+ ],
+ "meta": {
+  "time": "2026-10-25 23:05:28",
+  "host": "DESKTOP-4NDR99B",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "python": "3.12.10",
+  "command": "D:\\AerialMetric_Bench\\eval\\scale_check.py --model metric3d_v2",
+  "git": "46cbe9f230779633b4847c40b344b80684a4a9d4 (dirty)",
+  "torch": "2.11.0+cu128",
+  "numpy": "2.5.3",
+  "huggingface_hub": "1.33.0",
+  "gpu": "NVIDIA GeForce RTX 5060",
+  "cuda": "12.8"
+ }
+}

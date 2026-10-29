@@ -1,0 +1,54 @@
+{
+ "checked": "2026-10-25 13:09:17",
+ "all_ok": true,
+ "archives": [
+  {
+   "short": "oblique_norm",
+   "archive": "AerialMetric-Oblique-norm.tar.xz",
+   "path": "D:\\AerialMetric_Dataset\\1_Oblique\\AerialMetric-Oblique-norm.tar.xz",
+   "size_gb": 2.518,
+   "size_ok": "n/a",
+   "sha_ok": "yes",
+   "status": "OK"
+  },
+  {
+   "short": "oblique_masks",
+   "archive": "AerialMetric-Oblique-masks.tar.xz",
+   "path": "D:\\AerialMetric_Dataset\\1_Oblique\\AerialMetric-Oblique-masks.tar.xz",
+   "size_gb": 0.001,
+   "size_ok": "n/a",
+   "sha_ok": "yes",
+   "status": "OK"
+  },
+  {
+   "short": "decoupled_norm",
+   "archive": "AerialMetric-Decoupled-norm.tar.xz",
+   "path": "D:\\AerialMetric_Dataset\\2_Decoupled\\AerialMetric-Decoupled-norm.tar.xz",
+   "size_gb": 11.197,
+   "size_ok": "n/a",
+   "sha_ok": "yes",
+   "status": "OK"
+  },
+  {
+   "short": "decoupled_masks",
+   "archive": "AerialMetric-Decoupled-masks.tar.xz",
+   "path": "D:\\AerialMetric_Dataset\\2_Decoupled\\AerialMetric-Decoupled-masks.tar.xz",
+   "size_gb": 0.001,
+   "size_ok": "n/a",
+   "sha_ok": "yes",
+   "status": "OK"
+  },
+  {
+   "short": "decoupled_meta",
+   "archive": "AerialMetric-Decoupled-Full-Metadata.zip",
+   "path": "D:\\AerialMetric_Dataset\\2_Decoupled\\AerialMetric-Decoupled-Full-Metadata.zip",
+   "size_gb": 0.32,
+   "size_ok": "n/a",
+   "sha_ok": "yes",
+   "status": "OK"
+  }
+ ],
+ "small_files": {
+  "_download_manifest.json": true
+ }
+}

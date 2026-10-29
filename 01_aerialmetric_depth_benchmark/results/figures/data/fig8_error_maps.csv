@@ -1,0 +1,17 @@
+item,model,mean_absrel,pixels
+oblique/Oblique-norm/sziit/000019,moge2_aerial,0.01853396866664325,13719
+oblique/Oblique-norm/sziit/000019,moge2,0.01707205801548565,13719
+oblique/Oblique-norm/sziit/000019,unik3d,0.011580353996123704,13719
+oblique/Oblique-norm/sziit/000019,unik3d_cam,0.011879059559228236,13719
+oblique/Oblique-norm/longhua/d64d4114a9b557f9ba8dd058f6a96e122fc5bbbd,moge2_aerial,0.021443673304842713,40210
+oblique/Oblique-norm/longhua/d64d4114a9b557f9ba8dd058f6a96e122fc5bbbd,moge2,0.019406546297004806,40210
+oblique/Oblique-norm/longhua/d64d4114a9b557f9ba8dd058f6a96e122fc5bbbd,unik3d,0.028504746696593013,40210
+oblique/Oblique-norm/longhua/d64d4114a9b557f9ba8dd058f6a96e122fc5bbbd,unik3d_cam,0.028116814019274943,40210
+decoupled/decoupled-norm/Cleaned_Dataset_Factory/9bf5e47166508c926a7ea97260baec75d7320914,moge2_aerial,0.018812595121446216,42499
+decoupled/decoupled-norm/Cleaned_Dataset_Factory/9bf5e47166508c926a7ea97260baec75d7320914,moge2,0.016231238632787356,42499
+decoupled/decoupled-norm/Cleaned_Dataset_Factory/9bf5e47166508c926a7ea97260baec75d7320914,unik3d,0.01586330966008267,42499
+decoupled/decoupled-norm/Cleaned_Dataset_Factory/9bf5e47166508c926a7ea97260baec75d7320914,unik3d_cam,0.014593775839452185,42499
+decoupled/decoupled-norm/Cleaned_Dataset_Factory/94786a159671f8b56ba04d0e193a952fcb3b90a0,moge2_aerial,0.018006037240021786,42271
+decoupled/decoupled-norm/Cleaned_Dataset_Factory/94786a159671f8b56ba04d0e193a952fcb3b90a0,moge2,0.01759028715544218,42271
+decoupled/decoupled-norm/Cleaned_Dataset_Factory/94786a159671f8b56ba04d0e193a952fcb3b90a0,unik3d,0.01875473824778335,42271
+decoupled/decoupled-norm/Cleaned_Dataset_Factory/94786a159671f8b56ba04d0e193a952fcb3b90a0,unik3d_cam,0.019155085775479117,42271

@@ -1,0 +1,2007 @@
+{
+ "created": "2026-10-25 23:41:22",
+ "model": "vda_metric",
+ "rule": "valid GT >= 5% ; seeded 100 + 100 subset spread over scenes",
+ "items": [
+  {
+   "item": "oblique/Oblique-norm/bellus-output/84d73afeadd4c39278d172f3810039b2b365226a",
+   "subset": "oblique",
+   "scene": "bellus-output",
+   "image": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\bellus-output\\84d73afeadd4c39278d172f3810039b2b365226a\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\bellus-output\\84d73afeadd4c39278d172f3810039b2b365226a\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\bellus-output\\84d73afeadd4c39278d172f3810039b2b365226a\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "oblique/Oblique-norm/yingrenshi/8e0bf94db0978ebc52278c26d47700c8e59dafa2",
+   "subset": "oblique",
+   "scene": "yingrenshi",
+   "image": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\yingrenshi\\8e0bf94db0978ebc52278c26d47700c8e59dafa2\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\yingrenshi\\8e0bf94db0978ebc52278c26d47700c8e59dafa2\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\yingrenshi\\8e0bf94db0978ebc52278c26d47700c8e59dafa2\\meta.json",
+   "mask": "D:\\AerialMetric_Data\\oblique_masks\\Oblique-masks\\yingrenshi-mask\\8e0bf94db0978ebc52278c26d47700c8e59dafa2.png",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "oblique/Oblique-norm/BC2/000222",
+   "subset": "oblique",
+   "scene": "BC2",
+   "image": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\BC2\\000222\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\BC2\\000222\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\BC2\\000222\\meta.json",
+   "mask": "",
+   "valid_pct": 99.16
+  },
+  {
+   "item": "oblique/Oblique-norm/park8/000215",
+   "subset": "oblique",
+   "scene": "park8",
+   "image": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\park8\\000215\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\park8\\000215\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\park8\\000215\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "oblique/Oblique-norm/longhua/3540c26dcc48b02f1cc337fec43fc876ee6955af",
+   "subset": "oblique",
+   "scene": "longhua",
+   "image": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\longhua\\3540c26dcc48b02f1cc337fec43fc876ee6955af\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\longhua\\3540c26dcc48b02f1cc337fec43fc876ee6955af\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\longhua\\3540c26dcc48b02f1cc337fec43fc876ee6955af\\meta.json",
+   "mask": "D:\\AerialMetric_Data\\oblique_masks\\Oblique-masks\\longhua-mask\\3540c26dcc48b02f1cc337fec43fc876ee6955af.png",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "oblique/Oblique-norm/lfls/000382",
+   "subset": "oblique",
+   "scene": "lfls",
+   "image": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\lfls\\000382\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\lfls\\000382\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\lfls\\000382\\meta.json",
+   "mask": "D:\\AerialMetric_Data\\oblique_masks\\Oblique-masks\\lfls-mask\\000382.png",
+   "valid_pct": 39.34
+  },
+  {
+   "item": "oblique/Oblique-norm/BC1/000087",
+   "subset": "oblique",
+   "scene": "BC1",
+   "image": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\BC1\\000087\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\BC1\\000087\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\BC1\\000087\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "oblique/Oblique-norm/ODM1-output/252602a6783438e673fc8950a5e52ff0487eb879",
+   "subset": "oblique",
+   "scene": "ODM1-output",
+   "image": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\ODM1-output\\252602a6783438e673fc8950a5e52ff0487eb879\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\ODM1-output\\252602a6783438e673fc8950a5e52ff0487eb879\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\ODM1-output\\252602a6783438e673fc8950a5e52ff0487eb879\\meta.json",
+   "mask": "D:\\AerialMetric_Data\\oblique_masks\\Oblique-masks\\ODM1-output-mask\\252602a6783438e673fc8950a5e52ff0487eb879.png",
+   "valid_pct": 99.93
+  },
+  {
+   "item": "oblique/Oblique-norm/lewis-output/8338beb3e99af28dfe77ee40b947dd0a5d120032",
+   "subset": "oblique",
+   "scene": "lewis-output",
+   "image": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\lewis-output\\8338beb3e99af28dfe77ee40b947dd0a5d120032\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\lewis-output\\8338beb3e99af28dfe77ee40b947dd0a5d120032\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\lewis-output\\8338beb3e99af28dfe77ee40b947dd0a5d120032\\meta.json",
+   "mask": "",
+   "valid_pct": 88.67
+  },
+  {
+   "item": "oblique/Oblique-norm/park13/000270",
+   "subset": "oblique",
+   "scene": "park13",
+   "image": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\park13\\000270\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\park13\\000270\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\park13\\000270\\meta.json",
+   "mask": "",
+   "valid_pct": 46.63
+  },
+  {
+   "item": "oblique/Oblique-norm/ODM1-output/b66583b9caae60c5ed089d255f7cf1b839de339b",
+   "subset": "oblique",
+   "scene": "ODM1-output",
+   "image": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\ODM1-output\\b66583b9caae60c5ed089d255f7cf1b839de339b\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\ODM1-output\\b66583b9caae60c5ed089d255f7cf1b839de339b\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\ODM1-output\\b66583b9caae60c5ed089d255f7cf1b839de339b\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "oblique/Oblique-norm/hav/000003",
+   "subset": "oblique",
+   "scene": "hav",
+   "image": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\hav\\000003\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\hav\\000003\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\hav\\000003\\meta.json",
+   "mask": "D:\\AerialMetric_Data\\oblique_masks\\Oblique-masks\\hav-mask\\000003.png",
+   "valid_pct": 50.63
+  },
+  {
+   "item": "oblique/Oblique-norm/lfls/000085",
+   "subset": "oblique",
+   "scene": "lfls",
+   "image": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\lfls\\000085\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\lfls\\000085\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\lfls\\000085\\meta.json",
+   "mask": "D:\\AerialMetric_Data\\oblique_masks\\Oblique-masks\\lfls-mask\\000085.png",
+   "valid_pct": 40.03
+  },
+  {
+   "item": "oblique/Oblique-norm/sceneca-output/61ae295edfd06eb01b1e92d2c2ae5cf4f98f73f4",
+   "subset": "oblique",
+   "scene": "sceneca-output",
+   "image": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\sceneca-output\\61ae295edfd06eb01b1e92d2c2ae5cf4f98f73f4\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\sceneca-output\\61ae295edfd06eb01b1e92d2c2ae5cf4f98f73f4\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\sceneca-output\\61ae295edfd06eb01b1e92d2c2ae5cf4f98f73f4\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "oblique/Oblique-norm/longhua/10a5e92a2d881f09455dc2bb9e14e8c7e3df85ce",
+   "subset": "oblique",
+   "scene": "longhua",
+   "image": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\longhua\\10a5e92a2d881f09455dc2bb9e14e8c7e3df85ce\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\longhua\\10a5e92a2d881f09455dc2bb9e14e8c7e3df85ce\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\longhua\\10a5e92a2d881f09455dc2bb9e14e8c7e3df85ce\\meta.json",
+   "mask": "D:\\AerialMetric_Data\\oblique_masks\\Oblique-masks\\longhua-mask\\10a5e92a2d881f09455dc2bb9e14e8c7e3df85ce.png",
+   "valid_pct": 85.92
+  },
+  {
+   "item": "oblique/Oblique-norm/yingrenshi/b10d5d3f846dc20258dfff80c0f8463ec94f0520",
+   "subset": "oblique",
+   "scene": "yingrenshi",
+   "image": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\yingrenshi\\b10d5d3f846dc20258dfff80c0f8463ec94f0520\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\yingrenshi\\b10d5d3f846dc20258dfff80c0f8463ec94f0520\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\yingrenshi\\b10d5d3f846dc20258dfff80c0f8463ec94f0520\\meta.json",
+   "mask": "D:\\AerialMetric_Data\\oblique_masks\\Oblique-masks\\yingrenshi-mask\\b10d5d3f846dc20258dfff80c0f8463ec94f0520.png",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "oblique/Oblique-norm/BC1/000295",
+   "subset": "oblique",
+   "scene": "BC1",
+   "image": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\BC1\\000295\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\BC1\\000295\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\BC1\\000295\\meta.json",
+   "mask": "",
+   "valid_pct": 99.96
+  },
+  {
+   "item": "oblique/Oblique-norm/polytech/a797e675a82321345f5a94459320579eb81c24fc",
+   "subset": "oblique",
+   "scene": "polytech",
+   "image": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\polytech\\a797e675a82321345f5a94459320579eb81c24fc\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\polytech\\a797e675a82321345f5a94459320579eb81c24fc\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\polytech\\a797e675a82321345f5a94459320579eb81c24fc\\meta.json",
+   "mask": "D:\\AerialMetric_Data\\oblique_masks\\Oblique-masks\\polytech-mask\\a797e675a82321345f5a94459320579eb81c24fc.png",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "oblique/Oblique-norm/park10/000112",
+   "subset": "oblique",
+   "scene": "park10",
+   "image": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\park10\\000112\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\park10\\000112\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\park10\\000112\\meta.json",
+   "mask": "",
+   "valid_pct": 98.43
+  },
+  {
+   "item": "oblique/Oblique-norm/ODM2-output/543843ed56f4a03bbeb736e41e24e9e26cc1158d",
+   "subset": "oblique",
+   "scene": "ODM2-output",
+   "image": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\ODM2-output\\543843ed56f4a03bbeb736e41e24e9e26cc1158d\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\ODM2-output\\543843ed56f4a03bbeb736e41e24e9e26cc1158d\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\ODM2-output\\543843ed56f4a03bbeb736e41e24e9e26cc1158d\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "oblique/Oblique-norm/hav/000050",
+   "subset": "oblique",
+   "scene": "hav",
+   "image": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\hav\\000050\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\hav\\000050\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\hav\\000050\\meta.json",
+   "mask": "D:\\AerialMetric_Data\\oblique_masks\\Oblique-masks\\hav-mask\\000050.png",
+   "valid_pct": 27.61
+  },
+  {
+   "item": "oblique/Oblique-norm/SMBU/000555",
+   "subset": "oblique",
+   "scene": "SMBU",
+   "image": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\SMBU\\000555\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\SMBU\\000555\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\SMBU\\000555\\meta.json",
+   "mask": "",
+   "valid_pct": 33.7
+  },
+  {
+   "item": "oblique/Oblique-norm/R-PHD-output/14198742171987fa54d4b88ba4c2d80adaab3a47",
+   "subset": "oblique",
+   "scene": "R-PHD-output",
+   "image": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\R-PHD-output\\14198742171987fa54d4b88ba4c2d80adaab3a47\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\R-PHD-output\\14198742171987fa54d4b88ba4c2d80adaab3a47\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\R-PHD-output\\14198742171987fa54d4b88ba4c2d80adaab3a47\\meta.json",
+   "mask": "D:\\AerialMetric_Data\\oblique_masks\\Oblique-masks\\R-PHD-output-mask\\14198742171987fa54d4b88ba4c2d80adaab3a47.png",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "oblique/Oblique-norm/yingrenshi/ee2241fe85cd45b34e98232517ff003d916eb229",
+   "subset": "oblique",
+   "scene": "yingrenshi",
+   "image": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\yingrenshi\\ee2241fe85cd45b34e98232517ff003d916eb229\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\yingrenshi\\ee2241fe85cd45b34e98232517ff003d916eb229\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\yingrenshi\\ee2241fe85cd45b34e98232517ff003d916eb229\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "oblique/Oblique-norm/sziit/000597",
+   "subset": "oblique",
+   "scene": "sziit",
+   "image": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\sziit\\000597\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\sziit\\000597\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\sziit\\000597\\meta.json",
+   "mask": "",
+   "valid_pct": 36.04
+  },
+  {
+   "item": "oblique/Oblique-norm/ODM2-output/1f4353073c97dfa7153d67a7ebc722430e5dd65d",
+   "subset": "oblique",
+   "scene": "ODM2-output",
+   "image": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\ODM2-output\\1f4353073c97dfa7153d67a7ebc722430e5dd65d\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\ODM2-output\\1f4353073c97dfa7153d67a7ebc722430e5dd65d\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\ODM2-output\\1f4353073c97dfa7153d67a7ebc722430e5dd65d\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "oblique/Oblique-norm/park9/000349",
+   "subset": "oblique",
+   "scene": "park9",
+   "image": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\park9\\000349\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\park9\\000349\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\park9\\000349\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "oblique/Oblique-norm/lfls2/000380",
+   "subset": "oblique",
+   "scene": "lfls2",
+   "image": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\lfls2\\000380\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\lfls2\\000380\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\lfls2\\000380\\meta.json",
+   "mask": "D:\\AerialMetric_Data\\oblique_masks\\Oblique-masks\\lfls2-mask\\000380.png",
+   "valid_pct": 26.08
+  },
+  {
+   "item": "oblique/Oblique-norm/R-PHD-output/7833e684f4b94903fc5b3eeb3f1d650814982d0b",
+   "subset": "oblique",
+   "scene": "R-PHD-output",
+   "image": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\R-PHD-output\\7833e684f4b94903fc5b3eeb3f1d650814982d0b\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\R-PHD-output\\7833e684f4b94903fc5b3eeb3f1d650814982d0b\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\R-PHD-output\\7833e684f4b94903fc5b3eeb3f1d650814982d0b\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "oblique/Oblique-norm/BC2/000071",
+   "subset": "oblique",
+   "scene": "BC2",
+   "image": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\BC2\\000071\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\BC2\\000071\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\BC2\\000071\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "oblique/Oblique-norm/park8/000210",
+   "subset": "oblique",
+   "scene": "park8",
+   "image": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\park8\\000210\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\park8\\000210\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\park8\\000210\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "oblique/Oblique-norm/polytech/020efa0e67d84050376e6f8b0ac39899371a3219",
+   "subset": "oblique",
+   "scene": "polytech",
+   "image": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\polytech\\020efa0e67d84050376e6f8b0ac39899371a3219\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\polytech\\020efa0e67d84050376e6f8b0ac39899371a3219\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\polytech\\020efa0e67d84050376e6f8b0ac39899371a3219\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "oblique/Oblique-norm/ODM2-output/b2c290839760ecdc0767a86697bb3b6cff7795b7",
+   "subset": "oblique",
+   "scene": "ODM2-output",
+   "image": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\ODM2-output\\b2c290839760ecdc0767a86697bb3b6cff7795b7\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\ODM2-output\\b2c290839760ecdc0767a86697bb3b6cff7795b7\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\ODM2-output\\b2c290839760ecdc0767a86697bb3b6cff7795b7\\meta.json",
+   "mask": "D:\\AerialMetric_Data\\oblique_masks\\Oblique-masks\\ODM2-output-mask\\b2c290839760ecdc0767a86697bb3b6cff7795b7.png",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "oblique/Oblique-norm/park8/000103",
+   "subset": "oblique",
+   "scene": "park8",
+   "image": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\park8\\000103\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\park8\\000103\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\park8\\000103\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "oblique/Oblique-norm/sziit/000321",
+   "subset": "oblique",
+   "scene": "sziit",
+   "image": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\sziit\\000321\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\sziit\\000321\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\sziit\\000321\\meta.json",
+   "mask": "",
+   "valid_pct": 18.92
+  },
+  {
+   "item": "oblique/Oblique-norm/BC2/000110",
+   "subset": "oblique",
+   "scene": "BC2",
+   "image": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\BC2\\000110\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\BC2\\000110\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\BC2\\000110\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "oblique/Oblique-norm/L1/000189",
+   "subset": "oblique",
+   "scene": "L1",
+   "image": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\L1\\000189\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\L1\\000189\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\L1\\000189\\meta.json",
+   "mask": "",
+   "valid_pct": 86.47
+  },
+  {
+   "item": "oblique/Oblique-norm/bellus-output/b7b0ba78615b48d1338391a78ec2778a0335dc8c",
+   "subset": "oblique",
+   "scene": "bellus-output",
+   "image": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\bellus-output\\b7b0ba78615b48d1338391a78ec2778a0335dc8c\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\bellus-output\\b7b0ba78615b48d1338391a78ec2778a0335dc8c\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\bellus-output\\b7b0ba78615b48d1338391a78ec2778a0335dc8c\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "oblique/Oblique-norm/Artsci/38f6399bdcb2b9068eadcb432ed6a7bd0b40176f",
+   "subset": "oblique",
+   "scene": "Artsci",
+   "image": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\Artsci\\38f6399bdcb2b9068eadcb432ed6a7bd0b40176f\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\Artsci\\38f6399bdcb2b9068eadcb432ed6a7bd0b40176f\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\Artsci\\38f6399bdcb2b9068eadcb432ed6a7bd0b40176f\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "oblique/Oblique-norm/hav/000129",
+   "subset": "oblique",
+   "scene": "hav",
+   "image": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\hav\\000129\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\hav\\000129\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\hav\\000129\\meta.json",
+   "mask": "D:\\AerialMetric_Data\\oblique_masks\\Oblique-masks\\hav-mask\\000129.png",
+   "valid_pct": 47.1
+  },
+  {
+   "item": "oblique/Oblique-norm/park14/000335",
+   "subset": "oblique",
+   "scene": "park14",
+   "image": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\park14\\000335\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\park14\\000335\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\park14\\000335\\meta.json",
+   "mask": "",
+   "valid_pct": 99.41
+  },
+  {
+   "item": "oblique/Oblique-norm/L1/000182",
+   "subset": "oblique",
+   "scene": "L1",
+   "image": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\L1\\000182\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\L1\\000182\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\L1\\000182\\meta.json",
+   "mask": "",
+   "valid_pct": 88.8
+  },
+  {
+   "item": "oblique/Oblique-norm/sztu/000593",
+   "subset": "oblique",
+   "scene": "sztu",
+   "image": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\sztu\\000593\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\sztu\\000593\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\sztu\\000593\\meta.json",
+   "mask": "",
+   "valid_pct": 31.03
+  },
+  {
+   "item": "oblique/Oblique-norm/sztu/000334",
+   "subset": "oblique",
+   "scene": "sztu",
+   "image": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\sztu\\000334\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\sztu\\000334\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\sztu\\000334\\meta.json",
+   "mask": "D:\\AerialMetric_Data\\oblique_masks\\Oblique-masks\\sztu-mask\\000334.png",
+   "valid_pct": 28.95
+  },
+  {
+   "item": "oblique/Oblique-norm/longhua/2e07bf42927252b9860e413dc367ed84811ff666",
+   "subset": "oblique",
+   "scene": "longhua",
+   "image": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\longhua\\2e07bf42927252b9860e413dc367ed84811ff666\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\longhua\\2e07bf42927252b9860e413dc367ed84811ff666\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\longhua\\2e07bf42927252b9860e413dc367ed84811ff666\\meta.json",
+   "mask": "D:\\AerialMetric_Data\\oblique_masks\\Oblique-masks\\longhua-mask\\2e07bf42927252b9860e413dc367ed84811ff666.png",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "oblique/Oblique-norm/sztu/000329",
+   "subset": "oblique",
+   "scene": "sztu",
+   "image": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\sztu\\000329\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\sztu\\000329\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\sztu\\000329\\meta.json",
+   "mask": "D:\\AerialMetric_Data\\oblique_masks\\Oblique-masks\\sztu-mask\\000329.png",
+   "valid_pct": 23.94
+  },
+  {
+   "item": "oblique/Oblique-norm/bellus-output/e40f94d2667c7f804b9337ddd6fc539400f62251",
+   "subset": "oblique",
+   "scene": "bellus-output",
+   "image": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\bellus-output\\e40f94d2667c7f804b9337ddd6fc539400f62251\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\bellus-output\\e40f94d2667c7f804b9337ddd6fc539400f62251\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\bellus-output\\e40f94d2667c7f804b9337ddd6fc539400f62251\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "oblique/Oblique-norm/lfls2/000156",
+   "subset": "oblique",
+   "scene": "lfls2",
+   "image": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\lfls2\\000156\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\lfls2\\000156\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\lfls2\\000156\\meta.json",
+   "mask": "D:\\AerialMetric_Data\\oblique_masks\\Oblique-masks\\lfls2-mask\\000156.png",
+   "valid_pct": 34.87
+  },
+  {
+   "item": "oblique/Oblique-norm/upper/000589",
+   "subset": "oblique",
+   "scene": "upper",
+   "image": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\upper\\000589\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\upper\\000589\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\upper\\000589\\meta.json",
+   "mask": "",
+   "valid_pct": 49.96
+  },
+  {
+   "item": "oblique/Oblique-norm/sztu/000456",
+   "subset": "oblique",
+   "scene": "sztu",
+   "image": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\sztu\\000456\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\sztu\\000456\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\sztu\\000456\\meta.json",
+   "mask": "D:\\AerialMetric_Data\\oblique_masks\\Oblique-masks\\sztu-mask\\000456.png",
+   "valid_pct": 19.39
+  },
+  {
+   "item": "oblique/Oblique-norm/ODM6-output/494e9c4615f8eea316ffdc15472d55000c29b676",
+   "subset": "oblique",
+   "scene": "ODM6-output",
+   "image": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\ODM6-output\\494e9c4615f8eea316ffdc15472d55000c29b676\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\ODM6-output\\494e9c4615f8eea316ffdc15472d55000c29b676\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\ODM6-output\\494e9c4615f8eea316ffdc15472d55000c29b676\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "oblique/Oblique-norm/lewis-output/39822f7f754d1e9c2daa17e12ad3d238d3262389",
+   "subset": "oblique",
+   "scene": "lewis-output",
+   "image": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\lewis-output\\39822f7f754d1e9c2daa17e12ad3d238d3262389\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\lewis-output\\39822f7f754d1e9c2daa17e12ad3d238d3262389\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\lewis-output\\39822f7f754d1e9c2daa17e12ad3d238d3262389\\meta.json",
+   "mask": "",
+   "valid_pct": 88.3
+  },
+  {
+   "item": "oblique/Oblique-norm/lewis-output/dbbc71538de38b8c4580c49e44cd711a49aeaba2",
+   "subset": "oblique",
+   "scene": "lewis-output",
+   "image": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\lewis-output\\dbbc71538de38b8c4580c49e44cd711a49aeaba2\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\lewis-output\\dbbc71538de38b8c4580c49e44cd711a49aeaba2\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\lewis-output\\dbbc71538de38b8c4580c49e44cd711a49aeaba2\\meta.json",
+   "mask": "",
+   "valid_pct": 81.44
+  },
+  {
+   "item": "oblique/Oblique-norm/lfls/000270",
+   "subset": "oblique",
+   "scene": "lfls",
+   "image": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\lfls\\000270\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\lfls\\000270\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\lfls\\000270\\meta.json",
+   "mask": "D:\\AerialMetric_Data\\oblique_masks\\Oblique-masks\\lfls-mask\\000270.png",
+   "valid_pct": 45.1
+  },
+  {
+   "item": "oblique/Oblique-norm/park9/000100",
+   "subset": "oblique",
+   "scene": "park9",
+   "image": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\park9\\000100\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\park9\\000100\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\park9\\000100\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "oblique/Oblique-norm/BC1/000118",
+   "subset": "oblique",
+   "scene": "BC1",
+   "image": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\BC1\\000118\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\BC1\\000118\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\BC1\\000118\\meta.json",
+   "mask": "",
+   "valid_pct": 99.57
+  },
+  {
+   "item": "oblique/Oblique-norm/R-PHD-output/8e8e95c5da0bd82057569cff1709565abcb61919",
+   "subset": "oblique",
+   "scene": "R-PHD-output",
+   "image": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\R-PHD-output\\8e8e95c5da0bd82057569cff1709565abcb61919\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\R-PHD-output\\8e8e95c5da0bd82057569cff1709565abcb61919\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\R-PHD-output\\8e8e95c5da0bd82057569cff1709565abcb61919\\meta.json",
+   "mask": "D:\\AerialMetric_Data\\oblique_masks\\Oblique-masks\\R-PHD-output-mask\\8e8e95c5da0bd82057569cff1709565abcb61919.png",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "oblique/Oblique-norm/ODM1-output/9cb362d1ca4944c31c948cd83bb2979755fa1188",
+   "subset": "oblique",
+   "scene": "ODM1-output",
+   "image": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\ODM1-output\\9cb362d1ca4944c31c948cd83bb2979755fa1188\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\ODM1-output\\9cb362d1ca4944c31c948cd83bb2979755fa1188\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\ODM1-output\\9cb362d1ca4944c31c948cd83bb2979755fa1188\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "oblique/Oblique-norm/sziit/000756",
+   "subset": "oblique",
+   "scene": "sziit",
+   "image": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\sziit\\000756\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\sziit\\000756\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\sziit\\000756\\meta.json",
+   "mask": "",
+   "valid_pct": 19.57
+  },
+  {
+   "item": "oblique/Oblique-norm/park14/000185",
+   "subset": "oblique",
+   "scene": "park14",
+   "image": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\park14\\000185\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\park14\\000185\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\park14\\000185\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "oblique/Oblique-norm/L1/000213",
+   "subset": "oblique",
+   "scene": "L1",
+   "image": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\L1\\000213\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\L1\\000213\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\L1\\000213\\meta.json",
+   "mask": "",
+   "valid_pct": 90.12
+  },
+  {
+   "item": "oblique/Oblique-norm/R-PHD-output/ca3edf049ca8f081afb011a217d0a83de0f8c36c",
+   "subset": "oblique",
+   "scene": "R-PHD-output",
+   "image": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\R-PHD-output\\ca3edf049ca8f081afb011a217d0a83de0f8c36c\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\R-PHD-output\\ca3edf049ca8f081afb011a217d0a83de0f8c36c\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\R-PHD-output\\ca3edf049ca8f081afb011a217d0a83de0f8c36c\\meta.json",
+   "mask": "D:\\AerialMetric_Data\\oblique_masks\\Oblique-masks\\R-PHD-output-mask\\ca3edf049ca8f081afb011a217d0a83de0f8c36c.png",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "oblique/Oblique-norm/park0/000254",
+   "subset": "oblique",
+   "scene": "park0",
+   "image": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\park0\\000254\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\park0\\000254\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\park0\\000254\\meta.json",
+   "mask": "",
+   "valid_pct": 85.2
+  },
+  {
+   "item": "oblique/Oblique-norm/park9/000400",
+   "subset": "oblique",
+   "scene": "park9",
+   "image": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\park9\\000400\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\park9\\000400\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\park9\\000400\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "oblique/Oblique-norm/polytech/26bff0bd53f9ece8b92a0e1fabc67f868bd7e553",
+   "subset": "oblique",
+   "scene": "polytech",
+   "image": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\polytech\\26bff0bd53f9ece8b92a0e1fabc67f868bd7e553\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\polytech\\26bff0bd53f9ece8b92a0e1fabc67f868bd7e553\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\polytech\\26bff0bd53f9ece8b92a0e1fabc67f868bd7e553\\meta.json",
+   "mask": "D:\\AerialMetric_Data\\oblique_masks\\Oblique-masks\\polytech-mask\\26bff0bd53f9ece8b92a0e1fabc67f868bd7e553.png",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "oblique/Oblique-norm/upper/000593",
+   "subset": "oblique",
+   "scene": "upper",
+   "image": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\upper\\000593\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\upper\\000593\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\upper\\000593\\meta.json",
+   "mask": "D:\\AerialMetric_Data\\oblique_masks\\Oblique-masks\\upper-mask\\000593.png",
+   "valid_pct": 39.54
+  },
+  {
+   "item": "oblique/Oblique-norm/SMBU/000447",
+   "subset": "oblique",
+   "scene": "SMBU",
+   "image": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\SMBU\\000447\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\SMBU\\000447\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\SMBU\\000447\\meta.json",
+   "mask": "",
+   "valid_pct": 11.85
+  },
+  {
+   "item": "oblique/Oblique-norm/BC1/000279",
+   "subset": "oblique",
+   "scene": "BC1",
+   "image": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\BC1\\000279\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\BC1\\000279\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\BC1\\000279\\meta.json",
+   "mask": "D:\\AerialMetric_Data\\oblique_masks\\Oblique-masks\\BC1-mask\\000279.png",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "oblique/Oblique-norm/lewis-output/329fcde43a962a3a601afde19a2f0d44d32bedd1",
+   "subset": "oblique",
+   "scene": "lewis-output",
+   "image": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\lewis-output\\329fcde43a962a3a601afde19a2f0d44d32bedd1\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\lewis-output\\329fcde43a962a3a601afde19a2f0d44d32bedd1\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\lewis-output\\329fcde43a962a3a601afde19a2f0d44d32bedd1\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "oblique/Oblique-norm/park13/000384",
+   "subset": "oblique",
+   "scene": "park13",
+   "image": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\park13\\000384\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\park13\\000384\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\park13\\000384\\meta.json",
+   "mask": "",
+   "valid_pct": 97.9
+  },
+  {
+   "item": "oblique/Oblique-norm/BC2/000273",
+   "subset": "oblique",
+   "scene": "BC2",
+   "image": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\BC2\\000273\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\BC2\\000273\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\BC2\\000273\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "oblique/Oblique-norm/upper/000441",
+   "subset": "oblique",
+   "scene": "upper",
+   "image": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\upper\\000441\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\upper\\000441\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\upper\\000441\\meta.json",
+   "mask": "D:\\AerialMetric_Data\\oblique_masks\\Oblique-masks\\upper-mask\\000441.png",
+   "valid_pct": 54.21
+  },
+  {
+   "item": "oblique/Oblique-norm/park13/000311",
+   "subset": "oblique",
+   "scene": "park13",
+   "image": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\park13\\000311\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\park13\\000311\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\park13\\000311\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "oblique/Oblique-norm/Artsci/55a09c955542e5c1f38634356debe86a243f0aec",
+   "subset": "oblique",
+   "scene": "Artsci",
+   "image": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\Artsci\\55a09c955542e5c1f38634356debe86a243f0aec\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\Artsci\\55a09c955542e5c1f38634356debe86a243f0aec\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\Artsci\\55a09c955542e5c1f38634356debe86a243f0aec\\meta.json",
+   "mask": "D:\\AerialMetric_Data\\oblique_masks\\Oblique-masks\\Artsci-mask\\55a09c955542e5c1f38634356debe86a243f0aec.png",
+   "valid_pct": 99.96
+  },
+  {
+   "item": "oblique/Oblique-norm/hav/000029",
+   "subset": "oblique",
+   "scene": "hav",
+   "image": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\hav\\000029\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\hav\\000029\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\hav\\000029\\meta.json",
+   "mask": "D:\\AerialMetric_Data\\oblique_masks\\Oblique-masks\\hav-mask\\000029.png",
+   "valid_pct": 31.74
+  },
+  {
+   "item": "oblique/Oblique-norm/park14/000048",
+   "subset": "oblique",
+   "scene": "park14",
+   "image": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\park14\\000048\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\park14\\000048\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\park14\\000048\\meta.json",
+   "mask": "",
+   "valid_pct": 99.16
+  },
+  {
+   "item": "oblique/Oblique-norm/sceneca-output/19107e2568825851232743a7f0e6da0f86863841",
+   "subset": "oblique",
+   "scene": "sceneca-output",
+   "image": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\sceneca-output\\19107e2568825851232743a7f0e6da0f86863841\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\sceneca-output\\19107e2568825851232743a7f0e6da0f86863841\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\sceneca-output\\19107e2568825851232743a7f0e6da0f86863841\\meta.json",
+   "mask": "D:\\AerialMetric_Data\\oblique_masks\\Oblique-masks\\sceneca-output-mask\\19107e2568825851232743a7f0e6da0f86863841.png",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "oblique/Oblique-norm/upper/000088",
+   "subset": "oblique",
+   "scene": "upper",
+   "image": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\upper\\000088\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\upper\\000088\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\upper\\000088\\meta.json",
+   "mask": "",
+   "valid_pct": 43.56
+  },
+  {
+   "item": "oblique/Oblique-norm/park14/000127",
+   "subset": "oblique",
+   "scene": "park14",
+   "image": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\park14\\000127\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\park14\\000127\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\park14\\000127\\meta.json",
+   "mask": "",
+   "valid_pct": 98.64
+  },
+  {
+   "item": "oblique/Oblique-norm/longhua/d62d5ef134061f923a1af4cf6375877d12c53366",
+   "subset": "oblique",
+   "scene": "longhua",
+   "image": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\longhua\\d62d5ef134061f923a1af4cf6375877d12c53366\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\longhua\\d62d5ef134061f923a1af4cf6375877d12c53366\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\longhua\\d62d5ef134061f923a1af4cf6375877d12c53366\\meta.json",
+   "mask": "",
+   "valid_pct": 91.44
+  },
+  {
+   "item": "oblique/Oblique-norm/SMBU/000367",
+   "subset": "oblique",
+   "scene": "SMBU",
+   "image": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\SMBU\\000367\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\SMBU\\000367\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\SMBU\\000367\\meta.json",
+   "mask": "",
+   "valid_pct": 38.34
+  },
+  {
+   "item": "oblique/Oblique-norm/ODM1-output/f78ddbd23bf0c20cda5514d61c792b2582af6004",
+   "subset": "oblique",
+   "scene": "ODM1-output",
+   "image": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\ODM1-output\\f78ddbd23bf0c20cda5514d61c792b2582af6004\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\ODM1-output\\f78ddbd23bf0c20cda5514d61c792b2582af6004\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\ODM1-output\\f78ddbd23bf0c20cda5514d61c792b2582af6004\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "oblique/Oblique-norm/ODM6-output/ff99e54aeda1120ffa3256896227b64cc6c64948",
+   "subset": "oblique",
+   "scene": "ODM6-output",
+   "image": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\ODM6-output\\ff99e54aeda1120ffa3256896227b64cc6c64948\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\ODM6-output\\ff99e54aeda1120ffa3256896227b64cc6c64948\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\ODM6-output\\ff99e54aeda1120ffa3256896227b64cc6c64948\\meta.json",
+   "mask": "D:\\AerialMetric_Data\\oblique_masks\\Oblique-masks\\ODM6-output-mask\\ff99e54aeda1120ffa3256896227b64cc6c64948.png",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "oblique/Oblique-norm/SMBU/000415",
+   "subset": "oblique",
+   "scene": "SMBU",
+   "image": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\SMBU\\000415\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\SMBU\\000415\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\SMBU\\000415\\meta.json",
+   "mask": "D:\\AerialMetric_Data\\oblique_masks\\Oblique-masks\\SMBU-mask\\000415.png",
+   "valid_pct": 29.83
+  },
+  {
+   "item": "oblique/Oblique-norm/park13/000318",
+   "subset": "oblique",
+   "scene": "park13",
+   "image": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\park13\\000318\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\park13\\000318\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\park13\\000318\\meta.json",
+   "mask": "",
+   "valid_pct": 46.28
+  },
+  {
+   "item": "oblique/Oblique-norm/park10/000158",
+   "subset": "oblique",
+   "scene": "park10",
+   "image": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\park10\\000158\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\park10\\000158\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\park10\\000158\\meta.json",
+   "mask": "",
+   "valid_pct": 99.7
+  },
+  {
+   "item": "oblique/Oblique-norm/park9/000124",
+   "subset": "oblique",
+   "scene": "park9",
+   "image": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\park9\\000124\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\park9\\000124\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\park9\\000124\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "oblique/Oblique-norm/bellus-output/c720ec49c7523546ff964d61bf14eaa3c38b1458",
+   "subset": "oblique",
+   "scene": "bellus-output",
+   "image": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\bellus-output\\c720ec49c7523546ff964d61bf14eaa3c38b1458\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\bellus-output\\c720ec49c7523546ff964d61bf14eaa3c38b1458\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\bellus-output\\c720ec49c7523546ff964d61bf14eaa3c38b1458\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "oblique/Oblique-norm/Artsci/3873c66a60b1aff7fb63544efa1eea9fafd0b8ce",
+   "subset": "oblique",
+   "scene": "Artsci",
+   "image": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\Artsci\\3873c66a60b1aff7fb63544efa1eea9fafd0b8ce\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\Artsci\\3873c66a60b1aff7fb63544efa1eea9fafd0b8ce\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\Artsci\\3873c66a60b1aff7fb63544efa1eea9fafd0b8ce\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "oblique/Oblique-norm/Artsci/31cc62a6ce23340bd646210bcb91a39a6b38b898",
+   "subset": "oblique",
+   "scene": "Artsci",
+   "image": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\Artsci\\31cc62a6ce23340bd646210bcb91a39a6b38b898\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\Artsci\\31cc62a6ce23340bd646210bcb91a39a6b38b898\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\Artsci\\31cc62a6ce23340bd646210bcb91a39a6b38b898\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "oblique/Oblique-norm/park8/000030",
+   "subset": "oblique",
+   "scene": "park8",
+   "image": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\park8\\000030\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\park8\\000030\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\park8\\000030\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "oblique/Oblique-norm/park0/000111",
+   "subset": "oblique",
+   "scene": "park0",
+   "image": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\park0\\000111\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\park0\\000111\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\park0\\000111\\meta.json",
+   "mask": "",
+   "valid_pct": 93.62
+  },
+  {
+   "item": "oblique/Oblique-norm/yingrenshi/1c034500b7ce45372bb8dce834c6bf2cca92fcf4",
+   "subset": "oblique",
+   "scene": "yingrenshi",
+   "image": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\yingrenshi\\1c034500b7ce45372bb8dce834c6bf2cca92fcf4\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\yingrenshi\\1c034500b7ce45372bb8dce834c6bf2cca92fcf4\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\yingrenshi\\1c034500b7ce45372bb8dce834c6bf2cca92fcf4\\meta.json",
+   "mask": "D:\\AerialMetric_Data\\oblique_masks\\Oblique-masks\\yingrenshi-mask\\1c034500b7ce45372bb8dce834c6bf2cca92fcf4.png",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "oblique/Oblique-norm/park5/000203",
+   "subset": "oblique",
+   "scene": "park5",
+   "image": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\park5\\000203\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\park5\\000203\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\park5\\000203\\meta.json",
+   "mask": "",
+   "valid_pct": 92.75
+  },
+  {
+   "item": "oblique/Oblique-norm/ODM2-output/c230e587397435d41df7eb7f7b6564e69449e362",
+   "subset": "oblique",
+   "scene": "ODM2-output",
+   "image": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\ODM2-output\\c230e587397435d41df7eb7f7b6564e69449e362\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\ODM2-output\\c230e587397435d41df7eb7f7b6564e69449e362\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\ODM2-output\\c230e587397435d41df7eb7f7b6564e69449e362\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "oblique/Oblique-norm/lfls2/000027",
+   "subset": "oblique",
+   "scene": "lfls2",
+   "image": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\lfls2\\000027\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\lfls2\\000027\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\lfls2\\000027\\meta.json",
+   "mask": "D:\\AerialMetric_Data\\oblique_masks\\Oblique-masks\\lfls2-mask\\000027.png",
+   "valid_pct": 43.98
+  },
+  {
+   "item": "oblique/Oblique-norm/sceneca-output/fbca9ae25451b6778c95cf1bc1f146b9c815c8c2",
+   "subset": "oblique",
+   "scene": "sceneca-output",
+   "image": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\sceneca-output\\fbca9ae25451b6778c95cf1bc1f146b9c815c8c2\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\sceneca-output\\fbca9ae25451b6778c95cf1bc1f146b9c815c8c2\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\sceneca-output\\fbca9ae25451b6778c95cf1bc1f146b9c815c8c2\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "oblique/Oblique-norm/sziit/001068",
+   "subset": "oblique",
+   "scene": "sziit",
+   "image": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\sziit\\001068\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\sziit\\001068\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\sziit\\001068\\meta.json",
+   "mask": "",
+   "valid_pct": 32.88
+  },
+  {
+   "item": "oblique/Oblique-norm/park10/000252",
+   "subset": "oblique",
+   "scene": "park10",
+   "image": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\park10\\000252\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\park10\\000252\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\park10\\000252\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "oblique/Oblique-norm/sceneca-output/a82439f2df9d4285d5f50ea0c388e2083c12e7b4",
+   "subset": "oblique",
+   "scene": "sceneca-output",
+   "image": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\sceneca-output\\a82439f2df9d4285d5f50ea0c388e2083c12e7b4\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\sceneca-output\\a82439f2df9d4285d5f50ea0c388e2083c12e7b4\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\oblique_norm\\Oblique-norm\\sceneca-output\\a82439f2df9d4285d5f50ea0c388e2083c12e7b4\\meta.json",
+   "mask": "D:\\AerialMetric_Data\\oblique_masks\\Oblique-masks\\sceneca-output-mask\\a82439f2df9d4285d5f50ea0c388e2083c12e7b4.png",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "decoupled/decoupled-norm/Cleaned_Dataset_Campus/5d9e40b105319bf868d26aa022e26b71de8b3523",
+   "subset": "decoupled",
+   "scene": "Cleaned_Dataset_Campus",
+   "image": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Campus\\5d9e40b105319bf868d26aa022e26b71de8b3523\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Campus\\5d9e40b105319bf868d26aa022e26b71de8b3523\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Campus\\5d9e40b105319bf868d26aa022e26b71de8b3523\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "decoupled/decoupled-norm/Cleaned_Dataset_Gress/13d84765f12e4936d9839a9e9f2454153c758559",
+   "subset": "decoupled",
+   "scene": "Cleaned_Dataset_Gress",
+   "image": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Gress\\13d84765f12e4936d9839a9e9f2454153c758559\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Gress\\13d84765f12e4936d9839a9e9f2454153c758559\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Gress\\13d84765f12e4936d9839a9e9f2454153c758559\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "decoupled/decoupled-norm/Cleaned_Dataset_Factory/a48bbfdba0075cef2bdfaa9bd57108bfbc5f0db9",
+   "subset": "decoupled",
+   "scene": "Cleaned_Dataset_Factory",
+   "image": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Factory\\a48bbfdba0075cef2bdfaa9bd57108bfbc5f0db9\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Factory\\a48bbfdba0075cef2bdfaa9bd57108bfbc5f0db9\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Factory\\a48bbfdba0075cef2bdfaa9bd57108bfbc5f0db9\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "decoupled/decoupled-norm/Cleaned_Dataset_Farm/848e14d74c0c9264ee0bd70dede98d5d369672e7",
+   "subset": "decoupled",
+   "scene": "Cleaned_Dataset_Farm",
+   "image": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Farm\\848e14d74c0c9264ee0bd70dede98d5d369672e7\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Farm\\848e14d74c0c9264ee0bd70dede98d5d369672e7\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Farm\\848e14d74c0c9264ee0bd70dede98d5d369672e7\\meta.json",
+   "mask": "D:\\AerialMetric_Data\\decoupled_masks\\decoupled-masks\\Cleaned_Dataset_Farm-mask\\848e14d74c0c9264ee0bd70dede98d5d369672e7.png",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "decoupled/decoupled-norm/Cleaned_Dataset_Factory/093fa1f33200da55519955686ab2fdffb502c0ba",
+   "subset": "decoupled",
+   "scene": "Cleaned_Dataset_Factory",
+   "image": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Factory\\093fa1f33200da55519955686ab2fdffb502c0ba\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Factory\\093fa1f33200da55519955686ab2fdffb502c0ba\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Factory\\093fa1f33200da55519955686ab2fdffb502c0ba\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "decoupled/decoupled-norm/Cleaned_Dataset_Farm/9902586d0468e4c47d6efe3f88ac8e31c94ddde2",
+   "subset": "decoupled",
+   "scene": "Cleaned_Dataset_Farm",
+   "image": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Farm\\9902586d0468e4c47d6efe3f88ac8e31c94ddde2\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Farm\\9902586d0468e4c47d6efe3f88ac8e31c94ddde2\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Farm\\9902586d0468e4c47d6efe3f88ac8e31c94ddde2\\meta.json",
+   "mask": "D:\\AerialMetric_Data\\decoupled_masks\\decoupled-masks\\Cleaned_Dataset_Farm-mask\\9902586d0468e4c47d6efe3f88ac8e31c94ddde2.png",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "decoupled/decoupled-norm/Cleaned_Dataset_Gress/08552912375725110206046904d8391f25c33084",
+   "subset": "decoupled",
+   "scene": "Cleaned_Dataset_Gress",
+   "image": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Gress\\08552912375725110206046904d8391f25c33084\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Gress\\08552912375725110206046904d8391f25c33084\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Gress\\08552912375725110206046904d8391f25c33084\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "decoupled/decoupled-norm/Cleaned_Dataset_Campus/4003e765cb158514f9c9cbcf0d04c249dd17f0f3",
+   "subset": "decoupled",
+   "scene": "Cleaned_Dataset_Campus",
+   "image": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Campus\\4003e765cb158514f9c9cbcf0d04c249dd17f0f3\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Campus\\4003e765cb158514f9c9cbcf0d04c249dd17f0f3\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Campus\\4003e765cb158514f9c9cbcf0d04c249dd17f0f3\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "decoupled/decoupled-norm/Cleaned_Dataset_Farm/26bbbfe1590cf4ad5b299c788d9feba1261b69de",
+   "subset": "decoupled",
+   "scene": "Cleaned_Dataset_Farm",
+   "image": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Farm\\26bbbfe1590cf4ad5b299c788d9feba1261b69de\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Farm\\26bbbfe1590cf4ad5b299c788d9feba1261b69de\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Farm\\26bbbfe1590cf4ad5b299c788d9feba1261b69de\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "decoupled/decoupled-norm/Cleaned_Dataset_Factory/24c3ebed7215522bf6a2ce478cf7058b20ee9af7",
+   "subset": "decoupled",
+   "scene": "Cleaned_Dataset_Factory",
+   "image": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Factory\\24c3ebed7215522bf6a2ce478cf7058b20ee9af7\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Factory\\24c3ebed7215522bf6a2ce478cf7058b20ee9af7\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Factory\\24c3ebed7215522bf6a2ce478cf7058b20ee9af7\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "decoupled/decoupled-norm/Cleaned_Dataset_Campus/bd91ade9e1c2043d526fc2815f60bffccbf9de2e",
+   "subset": "decoupled",
+   "scene": "Cleaned_Dataset_Campus",
+   "image": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Campus\\bd91ade9e1c2043d526fc2815f60bffccbf9de2e\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Campus\\bd91ade9e1c2043d526fc2815f60bffccbf9de2e\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Campus\\bd91ade9e1c2043d526fc2815f60bffccbf9de2e\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "decoupled/decoupled-norm/Cleaned_Dataset_Campus/d653f3b2f983c6c593391c8092a20f3ee1b92001",
+   "subset": "decoupled",
+   "scene": "Cleaned_Dataset_Campus",
+   "image": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Campus\\d653f3b2f983c6c593391c8092a20f3ee1b92001\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Campus\\d653f3b2f983c6c593391c8092a20f3ee1b92001\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Campus\\d653f3b2f983c6c593391c8092a20f3ee1b92001\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "decoupled/decoupled-norm/Cleaned_Dataset_Gress/1cd203344bbe2d7e61deefb854075d117386c147",
+   "subset": "decoupled",
+   "scene": "Cleaned_Dataset_Gress",
+   "image": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Gress\\1cd203344bbe2d7e61deefb854075d117386c147\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Gress\\1cd203344bbe2d7e61deefb854075d117386c147\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Gress\\1cd203344bbe2d7e61deefb854075d117386c147\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "decoupled/decoupled-norm/Cleaned_Dataset_Factory/2205c8fee5f98d7ebcb21642c9a3043508847a36",
+   "subset": "decoupled",
+   "scene": "Cleaned_Dataset_Factory",
+   "image": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Factory\\2205c8fee5f98d7ebcb21642c9a3043508847a36\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Factory\\2205c8fee5f98d7ebcb21642c9a3043508847a36\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Factory\\2205c8fee5f98d7ebcb21642c9a3043508847a36\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "decoupled/decoupled-norm/Cleaned_Dataset_Campus/74d2a565f263ea777d06d8cd17bd8983c1272479",
+   "subset": "decoupled",
+   "scene": "Cleaned_Dataset_Campus",
+   "image": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Campus\\74d2a565f263ea777d06d8cd17bd8983c1272479\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Campus\\74d2a565f263ea777d06d8cd17bd8983c1272479\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Campus\\74d2a565f263ea777d06d8cd17bd8983c1272479\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "decoupled/decoupled-norm/Cleaned_Dataset_Campus/ba63f7b679498a06eced9ca1bcac6c9c910bf071",
+   "subset": "decoupled",
+   "scene": "Cleaned_Dataset_Campus",
+   "image": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Campus\\ba63f7b679498a06eced9ca1bcac6c9c910bf071\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Campus\\ba63f7b679498a06eced9ca1bcac6c9c910bf071\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Campus\\ba63f7b679498a06eced9ca1bcac6c9c910bf071\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "decoupled/decoupled-norm/Cleaned_Dataset_Farm/5e97270f842732026079467e3c98685cddcb7db5",
+   "subset": "decoupled",
+   "scene": "Cleaned_Dataset_Farm",
+   "image": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Farm\\5e97270f842732026079467e3c98685cddcb7db5\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Farm\\5e97270f842732026079467e3c98685cddcb7db5\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Farm\\5e97270f842732026079467e3c98685cddcb7db5\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "decoupled/decoupled-norm/Cleaned_Dataset_Campus/4ee695cfed0e472db4a6941bb17a3355e303a2c2",
+   "subset": "decoupled",
+   "scene": "Cleaned_Dataset_Campus",
+   "image": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Campus\\4ee695cfed0e472db4a6941bb17a3355e303a2c2\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Campus\\4ee695cfed0e472db4a6941bb17a3355e303a2c2\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Campus\\4ee695cfed0e472db4a6941bb17a3355e303a2c2\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "decoupled/decoupled-norm/Cleaned_Dataset_Factory/bb57e8cb3e7af6f7f5eb66b3e844e6123fd31ac9",
+   "subset": "decoupled",
+   "scene": "Cleaned_Dataset_Factory",
+   "image": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Factory\\bb57e8cb3e7af6f7f5eb66b3e844e6123fd31ac9\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Factory\\bb57e8cb3e7af6f7f5eb66b3e844e6123fd31ac9\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Factory\\bb57e8cb3e7af6f7f5eb66b3e844e6123fd31ac9\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "decoupled/decoupled-norm/Cleaned_Dataset_Farm/68ee36f09f98a3f23a56807c8d9d780a6cbf9778",
+   "subset": "decoupled",
+   "scene": "Cleaned_Dataset_Farm",
+   "image": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Farm\\68ee36f09f98a3f23a56807c8d9d780a6cbf9778\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Farm\\68ee36f09f98a3f23a56807c8d9d780a6cbf9778\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Farm\\68ee36f09f98a3f23a56807c8d9d780a6cbf9778\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "decoupled/decoupled-norm/Cleaned_Dataset_Factory/7bf82c755edc3098676ca56605e73d3cac998890",
+   "subset": "decoupled",
+   "scene": "Cleaned_Dataset_Factory",
+   "image": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Factory\\7bf82c755edc3098676ca56605e73d3cac998890\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Factory\\7bf82c755edc3098676ca56605e73d3cac998890\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Factory\\7bf82c755edc3098676ca56605e73d3cac998890\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "decoupled/decoupled-norm/Cleaned_Dataset_Gress/555893cd31c2a5974048da4e9cdcd82da4dc0b35",
+   "subset": "decoupled",
+   "scene": "Cleaned_Dataset_Gress",
+   "image": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Gress\\555893cd31c2a5974048da4e9cdcd82da4dc0b35\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Gress\\555893cd31c2a5974048da4e9cdcd82da4dc0b35\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Gress\\555893cd31c2a5974048da4e9cdcd82da4dc0b35\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "decoupled/decoupled-norm/Cleaned_Dataset_Factory/3974637201c035df4afad8ca1582e8c90ecbc0a4",
+   "subset": "decoupled",
+   "scene": "Cleaned_Dataset_Factory",
+   "image": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Factory\\3974637201c035df4afad8ca1582e8c90ecbc0a4\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Factory\\3974637201c035df4afad8ca1582e8c90ecbc0a4\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Factory\\3974637201c035df4afad8ca1582e8c90ecbc0a4\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "decoupled/decoupled-norm/Cleaned_Dataset_Gress/c842071e8004619103e28dd61ac284a49b80b8cd",
+   "subset": "decoupled",
+   "scene": "Cleaned_Dataset_Gress",
+   "image": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Gress\\c842071e8004619103e28dd61ac284a49b80b8cd\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Gress\\c842071e8004619103e28dd61ac284a49b80b8cd\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Gress\\c842071e8004619103e28dd61ac284a49b80b8cd\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "decoupled/decoupled-norm/Cleaned_Dataset_Campus/486e2cbbee364a7e52e99eeccc8174939d4e9ba1",
+   "subset": "decoupled",
+   "scene": "Cleaned_Dataset_Campus",
+   "image": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Campus\\486e2cbbee364a7e52e99eeccc8174939d4e9ba1\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Campus\\486e2cbbee364a7e52e99eeccc8174939d4e9ba1\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Campus\\486e2cbbee364a7e52e99eeccc8174939d4e9ba1\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "decoupled/decoupled-norm/Cleaned_Dataset_Campus/b1480f30d6d0cbd37028ae1b5fb7a0d37e94e6e7",
+   "subset": "decoupled",
+   "scene": "Cleaned_Dataset_Campus",
+   "image": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Campus\\b1480f30d6d0cbd37028ae1b5fb7a0d37e94e6e7\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Campus\\b1480f30d6d0cbd37028ae1b5fb7a0d37e94e6e7\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Campus\\b1480f30d6d0cbd37028ae1b5fb7a0d37e94e6e7\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "decoupled/decoupled-norm/Cleaned_Dataset_Gress/b0174fba3f9a115b4a91c27e89dedfabc127d55d",
+   "subset": "decoupled",
+   "scene": "Cleaned_Dataset_Gress",
+   "image": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Gress\\b0174fba3f9a115b4a91c27e89dedfabc127d55d\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Gress\\b0174fba3f9a115b4a91c27e89dedfabc127d55d\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Gress\\b0174fba3f9a115b4a91c27e89dedfabc127d55d\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "decoupled/decoupled-norm/Cleaned_Dataset_Gress/1fea6114da4bee9fcf1ab1799df40f421b78441b",
+   "subset": "decoupled",
+   "scene": "Cleaned_Dataset_Gress",
+   "image": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Gress\\1fea6114da4bee9fcf1ab1799df40f421b78441b\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Gress\\1fea6114da4bee9fcf1ab1799df40f421b78441b\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Gress\\1fea6114da4bee9fcf1ab1799df40f421b78441b\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "decoupled/decoupled-norm/Cleaned_Dataset_Campus/bf55b6bf377b0e53ee1bb7e56e441cbdd22fa140",
+   "subset": "decoupled",
+   "scene": "Cleaned_Dataset_Campus",
+   "image": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Campus\\bf55b6bf377b0e53ee1bb7e56e441cbdd22fa140\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Campus\\bf55b6bf377b0e53ee1bb7e56e441cbdd22fa140\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Campus\\bf55b6bf377b0e53ee1bb7e56e441cbdd22fa140\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "decoupled/decoupled-norm/Cleaned_Dataset_Farm/60bb50c1e5b4fd79777a84ef6161c7e1ea66c567",
+   "subset": "decoupled",
+   "scene": "Cleaned_Dataset_Farm",
+   "image": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Farm\\60bb50c1e5b4fd79777a84ef6161c7e1ea66c567\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Farm\\60bb50c1e5b4fd79777a84ef6161c7e1ea66c567\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Farm\\60bb50c1e5b4fd79777a84ef6161c7e1ea66c567\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "decoupled/decoupled-norm/Cleaned_Dataset_Farm/006ab94732856b0aa5c2e97232f32b348bacda33",
+   "subset": "decoupled",
+   "scene": "Cleaned_Dataset_Farm",
+   "image": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Farm\\006ab94732856b0aa5c2e97232f32b348bacda33\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Farm\\006ab94732856b0aa5c2e97232f32b348bacda33\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Farm\\006ab94732856b0aa5c2e97232f32b348bacda33\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "decoupled/decoupled-norm/Cleaned_Dataset_Factory/f681aa747ea137acd25e67ceafaaba6a39349f7b",
+   "subset": "decoupled",
+   "scene": "Cleaned_Dataset_Factory",
+   "image": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Factory\\f681aa747ea137acd25e67ceafaaba6a39349f7b\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Factory\\f681aa747ea137acd25e67ceafaaba6a39349f7b\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Factory\\f681aa747ea137acd25e67ceafaaba6a39349f7b\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "decoupled/decoupled-norm/Cleaned_Dataset_Campus/7b8a02c8b8fdf9c295ec9fdda2cf4c7f02b2cae8",
+   "subset": "decoupled",
+   "scene": "Cleaned_Dataset_Campus",
+   "image": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Campus\\7b8a02c8b8fdf9c295ec9fdda2cf4c7f02b2cae8\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Campus\\7b8a02c8b8fdf9c295ec9fdda2cf4c7f02b2cae8\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Campus\\7b8a02c8b8fdf9c295ec9fdda2cf4c7f02b2cae8\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "decoupled/decoupled-norm/Cleaned_Dataset_Gress/651a8f8cab9decfa371145ca39ee928563691ca6",
+   "subset": "decoupled",
+   "scene": "Cleaned_Dataset_Gress",
+   "image": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Gress\\651a8f8cab9decfa371145ca39ee928563691ca6\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Gress\\651a8f8cab9decfa371145ca39ee928563691ca6\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Gress\\651a8f8cab9decfa371145ca39ee928563691ca6\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "decoupled/decoupled-norm/Cleaned_Dataset_Farm/7e0cbadd7e5999960f027db4aaf6b1b6e4f12c68",
+   "subset": "decoupled",
+   "scene": "Cleaned_Dataset_Farm",
+   "image": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Farm\\7e0cbadd7e5999960f027db4aaf6b1b6e4f12c68\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Farm\\7e0cbadd7e5999960f027db4aaf6b1b6e4f12c68\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Farm\\7e0cbadd7e5999960f027db4aaf6b1b6e4f12c68\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "decoupled/decoupled-norm/Cleaned_Dataset_Campus/5002cb812d93c29cbc2df6cb092113189ff88e14",
+   "subset": "decoupled",
+   "scene": "Cleaned_Dataset_Campus",
+   "image": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Campus\\5002cb812d93c29cbc2df6cb092113189ff88e14\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Campus\\5002cb812d93c29cbc2df6cb092113189ff88e14\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Campus\\5002cb812d93c29cbc2df6cb092113189ff88e14\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "decoupled/decoupled-norm/Cleaned_Dataset_Gress/ed156b7bd84a410d51bc997973c9945520e0b0a6",
+   "subset": "decoupled",
+   "scene": "Cleaned_Dataset_Gress",
+   "image": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Gress\\ed156b7bd84a410d51bc997973c9945520e0b0a6\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Gress\\ed156b7bd84a410d51bc997973c9945520e0b0a6\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Gress\\ed156b7bd84a410d51bc997973c9945520e0b0a6\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "decoupled/decoupled-norm/Cleaned_Dataset_Factory/26a03cc070c587b61460a9db762bf5bc307f721d",
+   "subset": "decoupled",
+   "scene": "Cleaned_Dataset_Factory",
+   "image": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Factory\\26a03cc070c587b61460a9db762bf5bc307f721d\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Factory\\26a03cc070c587b61460a9db762bf5bc307f721d\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Factory\\26a03cc070c587b61460a9db762bf5bc307f721d\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "decoupled/decoupled-norm/Cleaned_Dataset_Factory/37e137c4fae93124d533d270e7bcfc69a47cb5f7",
+   "subset": "decoupled",
+   "scene": "Cleaned_Dataset_Factory",
+   "image": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Factory\\37e137c4fae93124d533d270e7bcfc69a47cb5f7\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Factory\\37e137c4fae93124d533d270e7bcfc69a47cb5f7\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Factory\\37e137c4fae93124d533d270e7bcfc69a47cb5f7\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "decoupled/decoupled-norm/Cleaned_Dataset_Campus/204671c0544a8aa2aed5844058c91f932d610d9a",
+   "subset": "decoupled",
+   "scene": "Cleaned_Dataset_Campus",
+   "image": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Campus\\204671c0544a8aa2aed5844058c91f932d610d9a\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Campus\\204671c0544a8aa2aed5844058c91f932d610d9a\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Campus\\204671c0544a8aa2aed5844058c91f932d610d9a\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "decoupled/decoupled-norm/Cleaned_Dataset_Factory/9d624760406ddb04befaf13360474ca635ed984e",
+   "subset": "decoupled",
+   "scene": "Cleaned_Dataset_Factory",
+   "image": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Factory\\9d624760406ddb04befaf13360474ca635ed984e\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Factory\\9d624760406ddb04befaf13360474ca635ed984e\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Factory\\9d624760406ddb04befaf13360474ca635ed984e\\meta.json",
+   "mask": "D:\\AerialMetric_Data\\decoupled_masks\\decoupled-masks\\Cleaned_Dataset_Factory-mask\\9d624760406ddb04befaf13360474ca635ed984e.png",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "decoupled/decoupled-norm/Cleaned_Dataset_Gress/7e0abb4a050e67331a6335f128781f342f3b9fa8",
+   "subset": "decoupled",
+   "scene": "Cleaned_Dataset_Gress",
+   "image": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Gress\\7e0abb4a050e67331a6335f128781f342f3b9fa8\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Gress\\7e0abb4a050e67331a6335f128781f342f3b9fa8\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Gress\\7e0abb4a050e67331a6335f128781f342f3b9fa8\\meta.json",
+   "mask": "D:\\AerialMetric_Data\\decoupled_masks\\decoupled-masks\\Cleaned_Dataset_Gress-mask\\7e0abb4a050e67331a6335f128781f342f3b9fa8.png",
+   "valid_pct": 99.49
+  },
+  {
+   "item": "decoupled/decoupled-norm/Cleaned_Dataset_Factory/c0c26bcd57d4ea70eb71c476b9da97e977a4648e",
+   "subset": "decoupled",
+   "scene": "Cleaned_Dataset_Factory",
+   "image": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Factory\\c0c26bcd57d4ea70eb71c476b9da97e977a4648e\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Factory\\c0c26bcd57d4ea70eb71c476b9da97e977a4648e\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Factory\\c0c26bcd57d4ea70eb71c476b9da97e977a4648e\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "decoupled/decoupled-norm/Cleaned_Dataset_Farm/55ddb6c4273ad963317047f97b610c6969f8a17a",
+   "subset": "decoupled",
+   "scene": "Cleaned_Dataset_Farm",
+   "image": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Farm\\55ddb6c4273ad963317047f97b610c6969f8a17a\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Farm\\55ddb6c4273ad963317047f97b610c6969f8a17a\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Farm\\55ddb6c4273ad963317047f97b610c6969f8a17a\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "decoupled/decoupled-norm/Cleaned_Dataset_Farm/e5139ea363469a4e07a834cbab1f0179af89f370",
+   "subset": "decoupled",
+   "scene": "Cleaned_Dataset_Farm",
+   "image": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Farm\\e5139ea363469a4e07a834cbab1f0179af89f370\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Farm\\e5139ea363469a4e07a834cbab1f0179af89f370\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Farm\\e5139ea363469a4e07a834cbab1f0179af89f370\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "decoupled/decoupled-norm/Cleaned_Dataset_Gress/4b03511050ff66541c1c20b7dadb549bd4b9a974",
+   "subset": "decoupled",
+   "scene": "Cleaned_Dataset_Gress",
+   "image": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Gress\\4b03511050ff66541c1c20b7dadb549bd4b9a974\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Gress\\4b03511050ff66541c1c20b7dadb549bd4b9a974\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Gress\\4b03511050ff66541c1c20b7dadb549bd4b9a974\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "decoupled/decoupled-norm/Cleaned_Dataset_Factory/f7d3002a63a7dacf6fa94aa8b1502cffbfc26520",
+   "subset": "decoupled",
+   "scene": "Cleaned_Dataset_Factory",
+   "image": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Factory\\f7d3002a63a7dacf6fa94aa8b1502cffbfc26520\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Factory\\f7d3002a63a7dacf6fa94aa8b1502cffbfc26520\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Factory\\f7d3002a63a7dacf6fa94aa8b1502cffbfc26520\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "decoupled/decoupled-norm/Cleaned_Dataset_Gress/2513024b09f8069dcd3ce58b619fae5c939d1c80",
+   "subset": "decoupled",
+   "scene": "Cleaned_Dataset_Gress",
+   "image": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Gress\\2513024b09f8069dcd3ce58b619fae5c939d1c80\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Gress\\2513024b09f8069dcd3ce58b619fae5c939d1c80\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Gress\\2513024b09f8069dcd3ce58b619fae5c939d1c80\\meta.json",
+   "mask": "",
+   "valid_pct": 99.05
+  },
+  {
+   "item": "decoupled/decoupled-norm/Cleaned_Dataset_Factory/6003fdf97590208032a33ac4832788134490951e",
+   "subset": "decoupled",
+   "scene": "Cleaned_Dataset_Factory",
+   "image": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Factory\\6003fdf97590208032a33ac4832788134490951e\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Factory\\6003fdf97590208032a33ac4832788134490951e\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Factory\\6003fdf97590208032a33ac4832788134490951e\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "decoupled/decoupled-norm/Cleaned_Dataset_Factory/c368c71adfa86e0ff1218296c98c1f979b482c65",
+   "subset": "decoupled",
+   "scene": "Cleaned_Dataset_Factory",
+   "image": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Factory\\c368c71adfa86e0ff1218296c98c1f979b482c65\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Factory\\c368c71adfa86e0ff1218296c98c1f979b482c65\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Factory\\c368c71adfa86e0ff1218296c98c1f979b482c65\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "decoupled/decoupled-norm/Cleaned_Dataset_Gress/1ec8056ef0d43abcb1cc62c2b90d4c8b411a6abb",
+   "subset": "decoupled",
+   "scene": "Cleaned_Dataset_Gress",
+   "image": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Gress\\1ec8056ef0d43abcb1cc62c2b90d4c8b411a6abb\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Gress\\1ec8056ef0d43abcb1cc62c2b90d4c8b411a6abb\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Gress\\1ec8056ef0d43abcb1cc62c2b90d4c8b411a6abb\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "decoupled/decoupled-norm/Cleaned_Dataset_Campus/69b78f772ab162bdfcf6c95472c3cbaecab553aa",
+   "subset": "decoupled",
+   "scene": "Cleaned_Dataset_Campus",
+   "image": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Campus\\69b78f772ab162bdfcf6c95472c3cbaecab553aa\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Campus\\69b78f772ab162bdfcf6c95472c3cbaecab553aa\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Campus\\69b78f772ab162bdfcf6c95472c3cbaecab553aa\\meta.json",
+   "mask": "D:\\AerialMetric_Data\\decoupled_masks\\decoupled-masks\\Cleaned_Dataset_Campus-mask\\69b78f772ab162bdfcf6c95472c3cbaecab553aa.png",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "decoupled/decoupled-norm/Cleaned_Dataset_Gress/7ee7f6232875ee42b7dc6ed8f64c2a8df6759c45",
+   "subset": "decoupled",
+   "scene": "Cleaned_Dataset_Gress",
+   "image": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Gress\\7ee7f6232875ee42b7dc6ed8f64c2a8df6759c45\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Gress\\7ee7f6232875ee42b7dc6ed8f64c2a8df6759c45\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Gress\\7ee7f6232875ee42b7dc6ed8f64c2a8df6759c45\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "decoupled/decoupled-norm/Cleaned_Dataset_Campus/728c9d6d1ff3e281ab0df44078d96320bcba0e81",
+   "subset": "decoupled",
+   "scene": "Cleaned_Dataset_Campus",
+   "image": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Campus\\728c9d6d1ff3e281ab0df44078d96320bcba0e81\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Campus\\728c9d6d1ff3e281ab0df44078d96320bcba0e81\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Campus\\728c9d6d1ff3e281ab0df44078d96320bcba0e81\\meta.json",
+   "mask": "",
+   "valid_pct": 99.98
+  },
+  {
+   "item": "decoupled/decoupled-norm/Cleaned_Dataset_Factory/23efad014c42763cc2e05c719cc41acd5644f694",
+   "subset": "decoupled",
+   "scene": "Cleaned_Dataset_Factory",
+   "image": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Factory\\23efad014c42763cc2e05c719cc41acd5644f694\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Factory\\23efad014c42763cc2e05c719cc41acd5644f694\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Factory\\23efad014c42763cc2e05c719cc41acd5644f694\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "decoupled/decoupled-norm/Cleaned_Dataset_Farm/4da351b4538a3bd85d1b51a8810c7f4e510e3a30",
+   "subset": "decoupled",
+   "scene": "Cleaned_Dataset_Farm",
+   "image": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Farm\\4da351b4538a3bd85d1b51a8810c7f4e510e3a30\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Farm\\4da351b4538a3bd85d1b51a8810c7f4e510e3a30\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Farm\\4da351b4538a3bd85d1b51a8810c7f4e510e3a30\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "decoupled/decoupled-norm/Cleaned_Dataset_Gress/a23087670a0ad718c499875e91b51fd3a6d66705",
+   "subset": "decoupled",
+   "scene": "Cleaned_Dataset_Gress",
+   "image": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Gress\\a23087670a0ad718c499875e91b51fd3a6d66705\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Gress\\a23087670a0ad718c499875e91b51fd3a6d66705\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Gress\\a23087670a0ad718c499875e91b51fd3a6d66705\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "decoupled/decoupled-norm/Cleaned_Dataset_Farm/cbd9608da1743c42bca439786e75a76b311c349b",
+   "subset": "decoupled",
+   "scene": "Cleaned_Dataset_Farm",
+   "image": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Farm\\cbd9608da1743c42bca439786e75a76b311c349b\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Farm\\cbd9608da1743c42bca439786e75a76b311c349b\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Farm\\cbd9608da1743c42bca439786e75a76b311c349b\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "decoupled/decoupled-norm/Cleaned_Dataset_Farm/30a5106c9b612d01482b4bf17d66824d1dc2c604",
+   "subset": "decoupled",
+   "scene": "Cleaned_Dataset_Farm",
+   "image": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Farm\\30a5106c9b612d01482b4bf17d66824d1dc2c604\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Farm\\30a5106c9b612d01482b4bf17d66824d1dc2c604\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Farm\\30a5106c9b612d01482b4bf17d66824d1dc2c604\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "decoupled/decoupled-norm/Cleaned_Dataset_Campus/2cb9b29c915c3e07748407cbf47f8293dbc0e26f",
+   "subset": "decoupled",
+   "scene": "Cleaned_Dataset_Campus",
+   "image": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Campus\\2cb9b29c915c3e07748407cbf47f8293dbc0e26f\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Campus\\2cb9b29c915c3e07748407cbf47f8293dbc0e26f\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Campus\\2cb9b29c915c3e07748407cbf47f8293dbc0e26f\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "decoupled/decoupled-norm/Cleaned_Dataset_Farm/c13f25acf52fddb7346f528c9689c6e7c87bd8a9",
+   "subset": "decoupled",
+   "scene": "Cleaned_Dataset_Farm",
+   "image": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Farm\\c13f25acf52fddb7346f528c9689c6e7c87bd8a9\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Farm\\c13f25acf52fddb7346f528c9689c6e7c87bd8a9\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Farm\\c13f25acf52fddb7346f528c9689c6e7c87bd8a9\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "decoupled/decoupled-norm/Cleaned_Dataset_Campus/ae1f0ed5991e15bfe96c59dbf9b679d4e51a68f7",
+   "subset": "decoupled",
+   "scene": "Cleaned_Dataset_Campus",
+   "image": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Campus\\ae1f0ed5991e15bfe96c59dbf9b679d4e51a68f7\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Campus\\ae1f0ed5991e15bfe96c59dbf9b679d4e51a68f7\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Campus\\ae1f0ed5991e15bfe96c59dbf9b679d4e51a68f7\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "decoupled/decoupled-norm/Cleaned_Dataset_Gress/d556d11ebdf71d739d5e3776364c609cae74fed5",
+   "subset": "decoupled",
+   "scene": "Cleaned_Dataset_Gress",
+   "image": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Gress\\d556d11ebdf71d739d5e3776364c609cae74fed5\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Gress\\d556d11ebdf71d739d5e3776364c609cae74fed5\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Gress\\d556d11ebdf71d739d5e3776364c609cae74fed5\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "decoupled/decoupled-norm/Cleaned_Dataset_Factory/31d24e3c913179599700e523c1cc4df682812da7",
+   "subset": "decoupled",
+   "scene": "Cleaned_Dataset_Factory",
+   "image": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Factory\\31d24e3c913179599700e523c1cc4df682812da7\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Factory\\31d24e3c913179599700e523c1cc4df682812da7\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Factory\\31d24e3c913179599700e523c1cc4df682812da7\\meta.json",
+   "mask": "D:\\AerialMetric_Data\\decoupled_masks\\decoupled-masks\\Cleaned_Dataset_Factory-mask\\31d24e3c913179599700e523c1cc4df682812da7.png",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "decoupled/decoupled-norm/Cleaned_Dataset_Factory/2859255b2de2714223e43705bcc89e968264a35f",
+   "subset": "decoupled",
+   "scene": "Cleaned_Dataset_Factory",
+   "image": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Factory\\2859255b2de2714223e43705bcc89e968264a35f\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Factory\\2859255b2de2714223e43705bcc89e968264a35f\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Factory\\2859255b2de2714223e43705bcc89e968264a35f\\meta.json",
+   "mask": "D:\\AerialMetric_Data\\decoupled_masks\\decoupled-masks\\Cleaned_Dataset_Factory-mask\\2859255b2de2714223e43705bcc89e968264a35f.png",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "decoupled/decoupled-norm/Cleaned_Dataset_Campus/12c430bc9b218090c73b2fc48b1a8a302cbfae52",
+   "subset": "decoupled",
+   "scene": "Cleaned_Dataset_Campus",
+   "image": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Campus\\12c430bc9b218090c73b2fc48b1a8a302cbfae52\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Campus\\12c430bc9b218090c73b2fc48b1a8a302cbfae52\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Campus\\12c430bc9b218090c73b2fc48b1a8a302cbfae52\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "decoupled/decoupled-norm/Cleaned_Dataset_Gress/c1e0994d63682b8c7242aecd82f7ff0fcf458266",
+   "subset": "decoupled",
+   "scene": "Cleaned_Dataset_Gress",
+   "image": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Gress\\c1e0994d63682b8c7242aecd82f7ff0fcf458266\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Gress\\c1e0994d63682b8c7242aecd82f7ff0fcf458266\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Gress\\c1e0994d63682b8c7242aecd82f7ff0fcf458266\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "decoupled/decoupled-norm/Cleaned_Dataset_Farm/dc4c8c96ed625b253b0e26ba6c0cbe53efde8bf4",
+   "subset": "decoupled",
+   "scene": "Cleaned_Dataset_Farm",
+   "image": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Farm\\dc4c8c96ed625b253b0e26ba6c0cbe53efde8bf4\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Farm\\dc4c8c96ed625b253b0e26ba6c0cbe53efde8bf4\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Farm\\dc4c8c96ed625b253b0e26ba6c0cbe53efde8bf4\\meta.json",
+   "mask": "D:\\AerialMetric_Data\\decoupled_masks\\decoupled-masks\\Cleaned_Dataset_Farm-mask\\dc4c8c96ed625b253b0e26ba6c0cbe53efde8bf4.png",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "decoupled/decoupled-norm/Cleaned_Dataset_Farm/bf6da2a70a2d5ee6da1df2a4d78bca3f783b40c3",
+   "subset": "decoupled",
+   "scene": "Cleaned_Dataset_Farm",
+   "image": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Farm\\bf6da2a70a2d5ee6da1df2a4d78bca3f783b40c3\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Farm\\bf6da2a70a2d5ee6da1df2a4d78bca3f783b40c3\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Farm\\bf6da2a70a2d5ee6da1df2a4d78bca3f783b40c3\\meta.json",
+   "mask": "D:\\AerialMetric_Data\\decoupled_masks\\decoupled-masks\\Cleaned_Dataset_Farm-mask\\bf6da2a70a2d5ee6da1df2a4d78bca3f783b40c3.png",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "decoupled/decoupled-norm/Cleaned_Dataset_Gress/c9d399313d1aba1289d220de9876f184a9d2827f",
+   "subset": "decoupled",
+   "scene": "Cleaned_Dataset_Gress",
+   "image": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Gress\\c9d399313d1aba1289d220de9876f184a9d2827f\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Gress\\c9d399313d1aba1289d220de9876f184a9d2827f\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Gress\\c9d399313d1aba1289d220de9876f184a9d2827f\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "decoupled/decoupled-norm/Cleaned_Dataset_Campus/76f025f950b60d964a0f32861da1c91a020adf74",
+   "subset": "decoupled",
+   "scene": "Cleaned_Dataset_Campus",
+   "image": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Campus\\76f025f950b60d964a0f32861da1c91a020adf74\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Campus\\76f025f950b60d964a0f32861da1c91a020adf74\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Campus\\76f025f950b60d964a0f32861da1c91a020adf74\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "decoupled/decoupled-norm/Cleaned_Dataset_Farm/04bfad5b6b6cc5e2c15f5ba19a8f98197b3c341f",
+   "subset": "decoupled",
+   "scene": "Cleaned_Dataset_Farm",
+   "image": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Farm\\04bfad5b6b6cc5e2c15f5ba19a8f98197b3c341f\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Farm\\04bfad5b6b6cc5e2c15f5ba19a8f98197b3c341f\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Farm\\04bfad5b6b6cc5e2c15f5ba19a8f98197b3c341f\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "decoupled/decoupled-norm/Cleaned_Dataset_Gress/990b874686dd871865c80d2fa937b4f256b8c325",
+   "subset": "decoupled",
+   "scene": "Cleaned_Dataset_Gress",
+   "image": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Gress\\990b874686dd871865c80d2fa937b4f256b8c325\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Gress\\990b874686dd871865c80d2fa937b4f256b8c325\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Gress\\990b874686dd871865c80d2fa937b4f256b8c325\\meta.json",
+   "mask": "",
+   "valid_pct": 99.56
+  },
+  {
+   "item": "decoupled/decoupled-norm/Cleaned_Dataset_Campus/2d1ec744a61ce2f726200de5ec2b5b4da1f12e8b",
+   "subset": "decoupled",
+   "scene": "Cleaned_Dataset_Campus",
+   "image": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Campus\\2d1ec744a61ce2f726200de5ec2b5b4da1f12e8b\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Campus\\2d1ec744a61ce2f726200de5ec2b5b4da1f12e8b\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Campus\\2d1ec744a61ce2f726200de5ec2b5b4da1f12e8b\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "decoupled/decoupled-norm/Cleaned_Dataset_Farm/07a485f501de1b1efe55bfa18d0a6a639bd629ab",
+   "subset": "decoupled",
+   "scene": "Cleaned_Dataset_Farm",
+   "image": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Farm\\07a485f501de1b1efe55bfa18d0a6a639bd629ab\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Farm\\07a485f501de1b1efe55bfa18d0a6a639bd629ab\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Farm\\07a485f501de1b1efe55bfa18d0a6a639bd629ab\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "decoupled/decoupled-norm/Cleaned_Dataset_Factory/4922e9961627c8b6c696975cc53d03c5c611166b",
+   "subset": "decoupled",
+   "scene": "Cleaned_Dataset_Factory",
+   "image": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Factory\\4922e9961627c8b6c696975cc53d03c5c611166b\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Factory\\4922e9961627c8b6c696975cc53d03c5c611166b\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Factory\\4922e9961627c8b6c696975cc53d03c5c611166b\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "decoupled/decoupled-norm/Cleaned_Dataset_Factory/7c2caa6990d0250e71fa0c0c5c940d75513c8f1f",
+   "subset": "decoupled",
+   "scene": "Cleaned_Dataset_Factory",
+   "image": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Factory\\7c2caa6990d0250e71fa0c0c5c940d75513c8f1f\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Factory\\7c2caa6990d0250e71fa0c0c5c940d75513c8f1f\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Factory\\7c2caa6990d0250e71fa0c0c5c940d75513c8f1f\\meta.json",
+   "mask": "D:\\AerialMetric_Data\\decoupled_masks\\decoupled-masks\\Cleaned_Dataset_Factory-mask\\7c2caa6990d0250e71fa0c0c5c940d75513c8f1f.png",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "decoupled/decoupled-norm/Cleaned_Dataset_Campus/e5e6ffd889096799acd13d33f2e938f787efac27",
+   "subset": "decoupled",
+   "scene": "Cleaned_Dataset_Campus",
+   "image": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Campus\\e5e6ffd889096799acd13d33f2e938f787efac27\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Campus\\e5e6ffd889096799acd13d33f2e938f787efac27\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Campus\\e5e6ffd889096799acd13d33f2e938f787efac27\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "decoupled/decoupled-norm/Cleaned_Dataset_Farm/5ae0cf1deb9c6f58ecb5a69288e15212dd219ee6",
+   "subset": "decoupled",
+   "scene": "Cleaned_Dataset_Farm",
+   "image": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Farm\\5ae0cf1deb9c6f58ecb5a69288e15212dd219ee6\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Farm\\5ae0cf1deb9c6f58ecb5a69288e15212dd219ee6\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Farm\\5ae0cf1deb9c6f58ecb5a69288e15212dd219ee6\\meta.json",
+   "mask": "",
+   "valid_pct": 99.65
+  },
+  {
+   "item": "decoupled/decoupled-norm/Cleaned_Dataset_Gress/759e7c9ca28c9b512ba1ebf656970d5dfc44b39f",
+   "subset": "decoupled",
+   "scene": "Cleaned_Dataset_Gress",
+   "image": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Gress\\759e7c9ca28c9b512ba1ebf656970d5dfc44b39f\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Gress\\759e7c9ca28c9b512ba1ebf656970d5dfc44b39f\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Gress\\759e7c9ca28c9b512ba1ebf656970d5dfc44b39f\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "decoupled/decoupled-norm/Cleaned_Dataset_Farm/4d42afd030b8678580fd0d55600ada57355f44c7",
+   "subset": "decoupled",
+   "scene": "Cleaned_Dataset_Farm",
+   "image": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Farm\\4d42afd030b8678580fd0d55600ada57355f44c7\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Farm\\4d42afd030b8678580fd0d55600ada57355f44c7\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Farm\\4d42afd030b8678580fd0d55600ada57355f44c7\\meta.json",
+   "mask": "D:\\AerialMetric_Data\\decoupled_masks\\decoupled-masks\\Cleaned_Dataset_Farm-mask\\4d42afd030b8678580fd0d55600ada57355f44c7.png",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "decoupled/decoupled-norm/Cleaned_Dataset_Factory/33557ac80efc826e44684fec28e9de6f738d0004",
+   "subset": "decoupled",
+   "scene": "Cleaned_Dataset_Factory",
+   "image": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Factory\\33557ac80efc826e44684fec28e9de6f738d0004\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Factory\\33557ac80efc826e44684fec28e9de6f738d0004\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Factory\\33557ac80efc826e44684fec28e9de6f738d0004\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "decoupled/decoupled-norm/Cleaned_Dataset_Gress/101491542ecfec56e6e04976f3f0e64f28e3254c",
+   "subset": "decoupled",
+   "scene": "Cleaned_Dataset_Gress",
+   "image": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Gress\\101491542ecfec56e6e04976f3f0e64f28e3254c\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Gress\\101491542ecfec56e6e04976f3f0e64f28e3254c\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Gress\\101491542ecfec56e6e04976f3f0e64f28e3254c\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "decoupled/decoupled-norm/Cleaned_Dataset_Gress/c87371fc6df89f6204d3ed9509dc97af66884b9f",
+   "subset": "decoupled",
+   "scene": "Cleaned_Dataset_Gress",
+   "image": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Gress\\c87371fc6df89f6204d3ed9509dc97af66884b9f\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Gress\\c87371fc6df89f6204d3ed9509dc97af66884b9f\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Gress\\c87371fc6df89f6204d3ed9509dc97af66884b9f\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "decoupled/decoupled-norm/Cleaned_Dataset_Farm/8e24b772b249a3f295a7cf5fad0f85a899dd69f3",
+   "subset": "decoupled",
+   "scene": "Cleaned_Dataset_Farm",
+   "image": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Farm\\8e24b772b249a3f295a7cf5fad0f85a899dd69f3\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Farm\\8e24b772b249a3f295a7cf5fad0f85a899dd69f3\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Farm\\8e24b772b249a3f295a7cf5fad0f85a899dd69f3\\meta.json",
+   "mask": "D:\\AerialMetric_Data\\decoupled_masks\\decoupled-masks\\Cleaned_Dataset_Farm-mask\\8e24b772b249a3f295a7cf5fad0f85a899dd69f3.png",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "decoupled/decoupled-norm/Cleaned_Dataset_Farm/f1965037cb65190f206739ca554ea0ccf8a2ed4f",
+   "subset": "decoupled",
+   "scene": "Cleaned_Dataset_Farm",
+   "image": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Farm\\f1965037cb65190f206739ca554ea0ccf8a2ed4f\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Farm\\f1965037cb65190f206739ca554ea0ccf8a2ed4f\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Farm\\f1965037cb65190f206739ca554ea0ccf8a2ed4f\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "decoupled/decoupled-norm/Cleaned_Dataset_Factory/afd433ee691458ac77187b9e4759f03608231a76",
+   "subset": "decoupled",
+   "scene": "Cleaned_Dataset_Factory",
+   "image": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Factory\\afd433ee691458ac77187b9e4759f03608231a76\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Factory\\afd433ee691458ac77187b9e4759f03608231a76\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Factory\\afd433ee691458ac77187b9e4759f03608231a76\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "decoupled/decoupled-norm/Cleaned_Dataset_Gress/438c7c5df799175b51dbbd20d491b903784fe914",
+   "subset": "decoupled",
+   "scene": "Cleaned_Dataset_Gress",
+   "image": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Gress\\438c7c5df799175b51dbbd20d491b903784fe914\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Gress\\438c7c5df799175b51dbbd20d491b903784fe914\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Gress\\438c7c5df799175b51dbbd20d491b903784fe914\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "decoupled/decoupled-norm/Cleaned_Dataset_Farm/1d333d813766ad4b36d41062c2ce7a5d74c29a69",
+   "subset": "decoupled",
+   "scene": "Cleaned_Dataset_Farm",
+   "image": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Farm\\1d333d813766ad4b36d41062c2ce7a5d74c29a69\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Farm\\1d333d813766ad4b36d41062c2ce7a5d74c29a69\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Farm\\1d333d813766ad4b36d41062c2ce7a5d74c29a69\\meta.json",
+   "mask": "D:\\AerialMetric_Data\\decoupled_masks\\decoupled-masks\\Cleaned_Dataset_Farm-mask\\1d333d813766ad4b36d41062c2ce7a5d74c29a69.png",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "decoupled/decoupled-norm/Cleaned_Dataset_Factory/8bd6a5baa1e9c5825fa144bea0598e868709a7c5",
+   "subset": "decoupled",
+   "scene": "Cleaned_Dataset_Factory",
+   "image": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Factory\\8bd6a5baa1e9c5825fa144bea0598e868709a7c5\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Factory\\8bd6a5baa1e9c5825fa144bea0598e868709a7c5\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Factory\\8bd6a5baa1e9c5825fa144bea0598e868709a7c5\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "decoupled/decoupled-norm/Cleaned_Dataset_Gress/1f4897d867aedd068e9d77c16609163d2a896ec2",
+   "subset": "decoupled",
+   "scene": "Cleaned_Dataset_Gress",
+   "image": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Gress\\1f4897d867aedd068e9d77c16609163d2a896ec2\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Gress\\1f4897d867aedd068e9d77c16609163d2a896ec2\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Gress\\1f4897d867aedd068e9d77c16609163d2a896ec2\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "decoupled/decoupled-norm/Cleaned_Dataset_Factory/c4f9c567a48314b9833dc7944f5527332c825cc2",
+   "subset": "decoupled",
+   "scene": "Cleaned_Dataset_Factory",
+   "image": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Factory\\c4f9c567a48314b9833dc7944f5527332c825cc2\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Factory\\c4f9c567a48314b9833dc7944f5527332c825cc2\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Factory\\c4f9c567a48314b9833dc7944f5527332c825cc2\\meta.json",
+   "mask": "D:\\AerialMetric_Data\\decoupled_masks\\decoupled-masks\\Cleaned_Dataset_Factory-mask\\c4f9c567a48314b9833dc7944f5527332c825cc2.png",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "decoupled/decoupled-norm/Cleaned_Dataset_Factory/8589e848c3eee47cdb742c840aba57abe16ac1fc",
+   "subset": "decoupled",
+   "scene": "Cleaned_Dataset_Factory",
+   "image": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Factory\\8589e848c3eee47cdb742c840aba57abe16ac1fc\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Factory\\8589e848c3eee47cdb742c840aba57abe16ac1fc\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Factory\\8589e848c3eee47cdb742c840aba57abe16ac1fc\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "decoupled/decoupled-norm/Cleaned_Dataset_Campus/42e379df7f4a743dc3b26a502671a1f881d0ce0a",
+   "subset": "decoupled",
+   "scene": "Cleaned_Dataset_Campus",
+   "image": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Campus\\42e379df7f4a743dc3b26a502671a1f881d0ce0a\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Campus\\42e379df7f4a743dc3b26a502671a1f881d0ce0a\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Campus\\42e379df7f4a743dc3b26a502671a1f881d0ce0a\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "decoupled/decoupled-norm/Cleaned_Dataset_Farm/0c460fa5403631a7c249079f1dd502d5c041242e",
+   "subset": "decoupled",
+   "scene": "Cleaned_Dataset_Farm",
+   "image": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Farm\\0c460fa5403631a7c249079f1dd502d5c041242e\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Farm\\0c460fa5403631a7c249079f1dd502d5c041242e\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Farm\\0c460fa5403631a7c249079f1dd502d5c041242e\\meta.json",
+   "mask": "D:\\AerialMetric_Data\\decoupled_masks\\decoupled-masks\\Cleaned_Dataset_Farm-mask\\0c460fa5403631a7c249079f1dd502d5c041242e.png",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "decoupled/decoupled-norm/Cleaned_Dataset_Farm/b0fc6e780a15b4a0411b045981a3f09592abc497",
+   "subset": "decoupled",
+   "scene": "Cleaned_Dataset_Farm",
+   "image": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Farm\\b0fc6e780a15b4a0411b045981a3f09592abc497\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Farm\\b0fc6e780a15b4a0411b045981a3f09592abc497\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Farm\\b0fc6e780a15b4a0411b045981a3f09592abc497\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "decoupled/decoupled-norm/Cleaned_Dataset_Gress/be633a9d00e69bfcd6ae09304812148f2bed6cb4",
+   "subset": "decoupled",
+   "scene": "Cleaned_Dataset_Gress",
+   "image": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Gress\\be633a9d00e69bfcd6ae09304812148f2bed6cb4\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Gress\\be633a9d00e69bfcd6ae09304812148f2bed6cb4\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Gress\\be633a9d00e69bfcd6ae09304812148f2bed6cb4\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "decoupled/decoupled-norm/Cleaned_Dataset_Campus/5a0be4910ed72a02f77fdfa54dd4c4a045efb5b9",
+   "subset": "decoupled",
+   "scene": "Cleaned_Dataset_Campus",
+   "image": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Campus\\5a0be4910ed72a02f77fdfa54dd4c4a045efb5b9\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Campus\\5a0be4910ed72a02f77fdfa54dd4c4a045efb5b9\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Campus\\5a0be4910ed72a02f77fdfa54dd4c4a045efb5b9\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "decoupled/decoupled-norm/Cleaned_Dataset_Campus/62a72277a300a973b78dda980b3408f54c4aa6b5",
+   "subset": "decoupled",
+   "scene": "Cleaned_Dataset_Campus",
+   "image": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Campus\\62a72277a300a973b78dda980b3408f54c4aa6b5\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Campus\\62a72277a300a973b78dda980b3408f54c4aa6b5\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Campus\\62a72277a300a973b78dda980b3408f54c4aa6b5\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  },
+  {
+   "item": "decoupled/decoupled-norm/Cleaned_Dataset_Campus/6f80988370fe0e69eb26c47949d41689d3db6784",
+   "subset": "decoupled",
+   "scene": "Cleaned_Dataset_Campus",
+   "image": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Campus\\6f80988370fe0e69eb26c47949d41689d3db6784\\image.jpg",
+   "depth": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Campus\\6f80988370fe0e69eb26c47949d41689d3db6784\\depth.npy",
+   "meta": "D:\\AerialMetric_Data\\decoupled_norm\\decoupled-norm\\Cleaned_Dataset_Campus\\6f80988370fe0e69eb26c47949d41689d3db6784\\meta.json",
+   "mask": "",
+   "valid_pct": 100.0
+  }
+ ]
+}
