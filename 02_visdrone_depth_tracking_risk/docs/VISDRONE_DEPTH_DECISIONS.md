@@ -23,6 +23,58 @@ test-dev labels re-used for 10c, risk measured in the image plane (no calibratio
 
 ---
 
+
+## Where to find everything (local PC and GitHub) — read this before showing results
+
+*GitHub repo:* `github.com/Saika105/UAVExperimentsResults`, folder **`02_visdrone_depth_tracking_risk/`** (below shortened to
+**GH**). Locally, results are in **`D:\UAV_Tracking\results\`** (shortened to **R**) and **`D:\VisDrone_Depth\`** (**VD**);
+notebooks in **`D:\UAV Project Codes\Running Depth Algos on VisDrone\`** (**NB**).
+
+### Start here (for the supervisor)
+
+| What | Local | GitHub |
+|---|---|---|
+| **This decision file** (story, every decision / problem / fix) | `D:\UAV_Tracking\docs\VISDRONE_DEPTH_DECISIONS.md` | GH `docs/VISDRONE_DEPTH_DECISIONS.md` (also repo root) |
+| **Full report: every table + every figure** | `R\FULL_REPORT.md` (+ figures in `R\report_assets\`) | GH `results/FULL_REPORT.md` |
+| **Paper figures** (Training Guide style, PDF + PNG) | `R\figures\` (plotted numbers in `R\figures\data\`) | GH `results/figures/` |
+| **Paper tables** (LaTeX + CSV + MD) | `R\tables\` | GH `results/tables/` |
+| **Which file made which figure / table** | `R\LEDGER.md` | GH `results/LEDGER.md` |
+| **Final summary of all comparisons** | `R\final\summary.md` | GH `results/final/summary.md` |
+| **Final videos (v5)** | `R\animations\*_v5.mp4` (also `R\final\videos\`) | not on GitHub (too big) — snapshots: GH `results/animations/*_v5_snapshot.png` |
+| Handover to Mahdia | `D:\UAV_Tracking\docs\HANDOVER_B_SAIKA_TO_MAHDIA.md`, zips `D:\UAV_Tracking\handover_B_saika.zip`, `handover_B2_depth.zip` | GH `docs/` |
+
+### Step by step
+
+| Step / version | Notebook (NB = …\Running Depth Algos on VisDrone) | Results (local) | GitHub (GH) |
+|---|---|---|---|
+| **Step 5** depth maps | `NB\Step5\visdrone_depth_step5.ipynb` (and an older copy `…step5(2).ipynb`) | maps: `VD\depth\<model>\<split>\` (not on GitHub); quality checks: `VD\qc\` | GH `results_depth/qc/`, notebook GH `notebooks/Step5/` |
+| **Step 6** depth on true boxes | `NB\Step6\visdrone_step6_depth_analysis.ipynb` (and `…analysis2.ipynb`) | `VD\step6\val\`, `VD\step6\train\` (report.md, tables, figures) | GH `results_depth/step6/` |
+| **Step 7 v1** depth in every match (with GMC) | `NB\Step7\visdrone_step7_depth_tracking.ipynb` (and `…tracking1.ipynb`) | `R\step7\` | GH `results/step7/` |
+| **Step 7 v2** ambiguous only | `NB\Step7\step7_v2_clean.ipynb` | `R\step7_v2\` | GH `results/step7_v2/` |
+| **Step 7 v3** depth cascade | `NB\Step7\step7_v3_clean.ipynb` | `R\step7_v3\` | GH `results/step7_v3/` |
+| **Step 9** test-dev with GMC | `NB\Step9\step9_testdev.ipynb` | `R\step9\` | GH `results/step9/` |
+| **Step 8a** without GMC (val, 3 designs) | `NB\Step8\step8a_no_gmc.ipynb` | `R\step8a\summary.md`, `R\step8a_v1\`, `R\step8a_v2\`, `R\step8a_v3\` | GH `results/step8a*/` |
+| **Step 8a** test-dev | `NB\Step8\step8a_testdev.ipynb` | `R\step8a_testdev\` | GH `results/step8a_testdev/` |
+| **Step 10 rule v1** (first risk rule) | `NB\Step10\step10a_risk.ipynb` | **not kept** — overwritten by rule v2 in the same folder; its numbers are only in this file (section "Step 10a — first result on val") | — |
+| **Step 10 rule v2** + its audit | `NB\Step10\step10a_risk_v2.ipynb`, audit `NB\Step10\step10b_audit.ipynb` | `R\step10\val\` (report, events, figures); audit `R\step10\val\audit\` | GH `results/step10/val/` |
+| **Step 10 rule v3** val + audit | `NB\Step10\step10_rule_v3.ipynb` | `R\step10_v3\val\`; audit `R\step10_v3\val\audit\` | GH `results/step10_v3/val/` |
+| **Step 10 rule v3** test-dev + audit | `NB\Step10\step10_testdev.ipynb` | `R\step10_v3\test-dev\`; audit `…\test-dev\audit\` | GH `results/step10_v3/test-dev/` |
+| **Two-wheeler audits** (val, test-dev) | `NB\Step10\two_wheeler_audit.ipynb` | `R\step10_v3\val\audit_twowheeler\`, `R\step10_v3\test-dev\audit_twowheeler\` | GH same paths under `results/` |
+| **Step 10c** range filter (60 m) | `NB\Step10\step10c_range_filter.ipynb` | `R\step10_range\` | GH `results/step10_range/` |
+| **Videos v3** (no suffix, superseded) | `NB\Step11\final_summary_and_videos.ipynb` | snapshots + events in `R\final\videos\`, `R\animations\` (videos deleted) | GH `results/animations/` (snapshots) |
+| **Video rule v4** | `NB\Step11\fix_video_and_figures.ipynb` | events `R\step10_v4\`; snapshots `…_v4_snapshot.png` (videos deleted) | GH `results/step10_v4/`, `results/animations/` |
+| **Video v5 (final)** | `NB\Step11\video_v5_range.ipynb` | `R\final\videos\*_v5.*`, `R\animations\*_v5.*` | snapshots on GH |
+| **Step 11** summary, paper outputs | `NB\Step11\final_summary_and_videos.ipynb`, `paper_outputs.ipynb`, `paper_outputs_update.ipynb` | `R\final\`, `R\figures\`, `R\tables\`, `R\LEDGER.md`, `R\summary\environment.json` | GH `results/final/`, `figures/`, `tables/` |
+| **Full report** | `D:\UAV Project Codes\full_report.ipynb` | `R\FULL_REPORT.md`, `R\report_assets\` | GH `results/FULL_REPORT.md` |
+| Checks (handover A, VisDrone) | `D:\UAV Project Codes\Checks\` | — | GH `notebooks/checks/` |
+| **All code** (.py) and settings (.yaml) | written by the notebooks | `D:\UAV_Tracking\scripts\`, `configs\`, `viz\`; depth stage `D:\AerialMetric_Bench\visdrone\`, `vd.py` | GH `code/` |
+
+Not on GitHub (too big, can be re-made): depth maps (`VD\depth\`), tracking runs (`D:\UAV_Tracking\runs\`), caches,
+audit GIF clips, videos. Where two copies of a notebook exist (Step 5, 6, 7), the one **without** a number is the one these
+results came from; the numbered copy is an earlier / alternative version (check the file dates if unsure).
+
+---
+
 # Step 5 — depth maps on VisDrone: decisions and why
 
 *Running the selected depth models on every VisDrone-MOT val + test-dev frame. Started 30 Oct 2026. Code in
@@ -1019,6 +1071,9 @@ labels and without risk lines**; boxes labelled with MoGe-2-Aerial metres. Noteb
 
 | Version | Date | Problem | Change |
 |---|---|---|---|
+| v66 | 8 Nov | many folders / versions — the user needs to find every result quickly in front of the supervisor | 'Where to find everything' section added at the top: start-here table + one row per step / version with notebook, local results folder and GitHub path; rule v1 marked 'not kept' (overwritten); not-on-GitHub items listed | |
+| v65 | 8 Nov | user needs one report with ALL results, tables and figures for writing the paper (after the AerialMetric choice) | `28_full_report.py` → results/FULL_REPORT.md: narrative per step + every saved report embedded (all tables) + every PNG figure copied into results/report_assets/ and shown, PDFs / data CSVs linked, full CSVs linked; index of figure / table counts; missing items listed | |
+| v64 | 7 Nov | Mahdia asked for the depth-stage parts not in handover B (FYP loader, AerialMetric repo, weights, pip freezes, step-5 cells) | handover B2 builder: packs run_depth.py, D:\repos\AerialMetric (files > 200 MB listed, optional), AerialMetric_Bench depth code + settings, the step-5 notebook, pip freeze of both depth environments, Hugging Face model names, README with path / GPU notes | |
 | v63 | 7 Nov | packaging question: the depth stage imports loaders from D:\AerialMetric_Bench that were not in the zip; three Python environments | zip builder adds config.py, common.py, models/*.py, models.yaml, pinned_revisions.yaml; handover lists external code (FYP loaders, AerialMetric repo) and the three environments | |
 | v62 | 7 Nov | the handover zip left out the step 5 / step 6 results (they live in D:\VisDrone_Depth, not in UAV_Tracking) | zip builder now also packs D:\VisDrone_Depth\qc and \step6 (reports, tables, figures; no box-depth cache) into results_depth/ | |
 | v61 | 7 Nov | Saika's steps 4–11 finished; v5 video accepted | handover B to Mahdia written (HANDOVER_B_SAIKA_TO_MAHDIA.md: results, zip contents, what steps 12–14 need, fixed settings for UAVDT, packaging deviations, limitations) + zip builder with SHA-256 sums | |
