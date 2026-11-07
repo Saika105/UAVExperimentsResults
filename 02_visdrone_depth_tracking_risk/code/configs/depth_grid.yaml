@@ -1,0 +1,13 @@
+# Step 7 grid on val (VISDRONE_DEPTH_DECISIONS.md, T1-T11)
+base_config: configs/trackers/bytetrack_gmc__v2G14_bytetrack_gmc_best_thr0.5_buf60.yaml   # Mahdia's locked setting
+baseline_tracking: runs/tracking/v2G14_bytetrack_gmc_best_thr0.5_buf60                   # her tracker re-run on this PC
+depth_root: D:/VisDrone_Depth/depth
+models: [da3_mono, unik3d]          # step 6: main and second
+lambdas: [0.1, 0.2, 0.3, 0.5]       # weight of depth (0 = baseline, run once as D7_L0)
+taus: [0.02, 0.05, 0.10]            # depth difference (log) that counts as "completely different"
+ema_old: 0.6
+split: val                          # tuning on val only; test-dev is step 9
+eval_configs:
+  main: configs/evaluation.yaml
+  standard: configs/evaluation_standard.yaml
+out: results/step7

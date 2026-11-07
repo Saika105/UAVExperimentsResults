@@ -1,0 +1,39 @@
+out: results/final
+tracking:
+  val_grids:
+    gmc_v1: results/step7
+    gmc_v2: results/step7_v2
+    gmc_v3: results/step7_v3
+    nogmc_v1: results/step8a_v1
+    nogmc_v2: results/step8a_v2
+    nogmc_v3: results/step8a_v3
+  testdev_gmc: results/step9/final_testdev.csv
+  testdev_nogmc: results/step8a_testdev/final_testdev.csv
+risk:
+  audit_v2_val: results/step10/val/audit/audit_scores.csv
+  audit_v3_val: results/step10_v3/val/audit/audit_scores.csv
+  audit_v3_testdev: results/step10_v3/test-dev/audit/audit_scores.csv
+  gate_model: unik3d
+  gate_g: 0.1
+video:
+  risk_config:
+    val: configs/risk_v4_val.yaml
+    test-dev: configs/risk_v4_test-dev.yaml
+  sequences:
+  - - test-dev
+    - uav0000355_00001_v
+  - - test-dev
+    - uav0000161_00000_v
+  - - val
+    - uav0000137_00458_v
+  red_ttc_s: 1.5
+  orange_ttc_s: 3.0
+  depth_model: moge2_aerial
+  width: 1280
+  max_frames: 0
+  per_frame: true
+  pairs: all
+  red_dca: 0.5
+  orange_dca: 1.0
+  suffix: _v5
+  range_limit_m: 60

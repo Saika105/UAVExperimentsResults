@@ -1,0 +1,18 @@
+# Best bytetrack settings from TUNE2_bytetrack (decided on val/all)
+# winner run: v2T11_bytetrack_match0.9
+tracking_id: v2T11_bytetrack_match0.9
+tracker: bytetrack
+detections: runs/detections/DET05_D04
+visdrone_root: "D:/VisDrone Dataset"
+splits:
+- val
+frame_rate: 30
+params:
+  min_conf: 0.1
+  track_thresh: 0.45
+  match_thresh: 0.9
+  track_buffer: 30
+min_box_area: 0
+save_videos: []
+video_max_frames: 0
+output_root: runs/tracking

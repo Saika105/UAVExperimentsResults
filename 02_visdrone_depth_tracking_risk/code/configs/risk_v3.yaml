@@ -1,0 +1,49 @@
+# Step 10a: collision risk with vs without the depth gate (VISDRONE_DEPTH_DECISIONS.md, R1-R12). Image-plane proxies.
+split: val                                   # tuning on val; test-dev once at the end
+fps: 30                                      # VisDrone frame rate as in Mahdia's evaluation (assumption, R2c)
+visdrone_root: D:/VisDrone Dataset
+detections: runs/detections/DET05_D04        # her saved detections: used only to mask moving objects in the camera-motion estimate
+tracker_run: runs/tracking/v2G14_bytetrack_gmc_best_thr0.5_buf60   # pipeline tracks = her locked tracker (step 9: depth adds nothing there)
+depth_root: D:/VisDrone_Depth/depth
+depth_models: [da3_mono, unik3d]
+gt_categories: [1, 3, 4, 5, 6, 7, 8, 9, 10]  # road users counted by her main protocol
+classes: {pedestrian: [1], vehicle: [4, 5, 6, 9], cyclist: [3, 7, 8, 10]}
+cleanup:                                     # R2b (Liu et al.)
+  split_gap: 10                              # a track gap longer than this starts a new piece
+  min_len: 3                                 # pieces shorter than this are dropped
+  interpolate: true                          # fill gaps up to split_gap frames
+  stationary_size: 0.5                       # whole piece moves less than 0.5 x its size -> stationary (speed 0)
+  duplicate_iou: 0.5                         # two tracks overlapping this much for >= persist frames = duplicate box (FLUID)
+velocity_frames: 5                           # velocity = mean camera-compensated motion over the last 5 frames
+neighbour_sizes: 10                          # only pairs closer than 10 object sizes are checked
+dca_max: 1.0                                 # distance at closest approach <= 1 object size
+ttc_thresholds_s: [1.5, 2.0, 2.5, 3.0]       # SSAM / FLUID / Zong & Chen / SinD 2.0 (R2d)
+persist_frames: 5                            # a conflict must last >= 5 frames (1/6 s) to become an event
+gate_g: [0.05, 0.10, 0.20, 0.30, 0.50, 0.75, 1.00]   # depth gate: keep an event if |log d_i - log d_j| <= g (A1: looser gates added)
+depth_smooth_frames: 5                       # gate v2: log-depth smoothed over 5 frames; its rate over 5 frames extrapolates to t*
+filters:                                     # R16 interaction filters (SinD 2.0 idea)
+  parallel_heading_deg: 20                   # both moving within 20 degrees of each other ...
+  parallel_speed_ratio: [0.8, 1.25]          # ... at a similar speed -> following / parallel, not a conflict
+  min_closing_sizes_per_s: 1.0               # v3: closing slower than 1 (larger-object) size per second -> not a conflict
+match_iou: 0.5                               # pipeline box <-> ground-truth box
+match_tolerance_frames: 15                   # event time windows may be this far apart and still match
+out: results/step10_v3                      # rule v3 results (rule v2 results stay in results/step10)
+warps_cache: results/step10/val/cache/warps  # camera motion from version 1/2 is reused
+main_ttc_s: 1.5                              # R24: main threshold (SSAM conflict); the others are sensitivity
+rule_v3:                                     # R20-R23
+  dca_max_sizes: 0.5                         # closest approach <= half the LARGER object's size (~ half a car length)
+  close_now_sizes: 3                         # the pair must already be within 3 larger-object sizes
+  min_mover_sizes_per_s: 1.0                 # at least one of the two moves >= 1 own size per second
+  standing_below_sizes_per_s: 0.5            # slower than 0.5 own size per second counts as standing
+  min_track_age: 15                          # both tracks at least 15 frames (0.5 s) old
+  jump_sizes: 1.0                            # a frame-to-frame move > 1 own size = box jump
+  jump_window: 5                             # no box jump in the last 5 frames
+audit:                                       # step 10b manual audit (A1-A10, R25)
+  ttc_threshold_s: 1.5
+  tag: v3                                    # labelling pages save as labels_saika_v3.csv / labels_mahdia_v3.csv
+  all_if_at_most: 60                         # R25: if <= 60 events, Saika labels ALL of them; Mahdia labels 10 of them (agreement)
+  strata_model: unik3d                       # strata by gate-v2 depth difference of this model
+  strata_bins: [0.0, 0.3, 0.5, 100.0]        # small / medium / large predicted depth difference
+  events_per_person: 70                      # each person labels 35 events, 10 of them shared -> 60 unique events
+  shared_events: 10
+  seed: 0

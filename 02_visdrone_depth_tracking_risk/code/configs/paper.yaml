@@ -1,0 +1,35 @@
+results_root: results
+step6:
+  val: D:/VisDrone_Depth/step6/val/tables/summary.csv
+  train: D:/VisDrone_Depth/step6/train/tables/summary.csv
+grids:
+  GMC:
+    v1: results/step7/grid_val.csv
+    v2: results/step7_v2/grid_val.csv
+    v3: results/step7_v3/grid_val.csv
+  none:
+    v1: results/step8a_v1/grid_val.csv
+    v2: results/step8a_v2/grid_val.csv
+    v3: results/step8a_v3/grid_val.csv
+testdev:
+  GMC:
+    final: results/step9/final_testdev.csv
+    bootstrap: results/step9/bootstrap_testdev.csv
+  none:
+    final: results/step8a_testdev/final_testdev.csv
+    bootstrap: results/step8a_testdev/bootstrap_testdev.csv
+audits:
+  rule v2 (val): results/step10/val/audit
+  rule v3 (val): results/step10_v3/val/audit
+  rule v3 (test-dev): results/step10_v3/test-dev/audit
+  two-wheelers (val): results/step10_v3/val/audit_twowheeler
+  two-wheelers (test-dev): results/step10_v3/test-dev/audit_twowheeler
+gate:
+  model: unik3d
+  g: 0.1
+bootstrap: 2000
+seed: 0
+videos: results/final/videos
+python_envs:
+  depth: C:/Users/User/AppData/Local/Programs/Python/Python312/python.exe
+  tracking: D:/envs/track/Scripts/python.exe

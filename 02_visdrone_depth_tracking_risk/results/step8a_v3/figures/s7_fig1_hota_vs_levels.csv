@@ -1,0 +1,16 @@
+run_id,model,k,HOTA main
+D8a3_da3_mono_k2,da3_mono,2.0,48.319
+D8a3_da3_mono_k3,da3_mono,3.0,48.242
+D8a3_da3_mono_k4,da3_mono,4.0,48.295
+D8a3_da3_mono_k6,da3_mono,6.0,48.201
+D8a3_da3_mono_k8,da3_mono,8.0,48.258
+D8a3_unik3d_k2,unik3d,2.0,48.314
+D8a3_unik3d_k3,unik3d,3.0,48.289
+D8a3_unik3d_k4,unik3d,4.0,48.268
+D8a3_unik3d_k6,unik3d,6.0,48.231
+D8a3_unik3d_k8,unik3d,8.0,48.325
+D8a3_pseudo_k2,pseudo,2.0,48.105
+D8a3_pseudo_k3,pseudo,3.0,48.318
+D8a3_pseudo_k4,pseudo,4.0,48.097
+D8a3_pseudo_k6,pseudo,6.0,48.031
+D8a3_pseudo_k8,pseudo,8.0,48.067

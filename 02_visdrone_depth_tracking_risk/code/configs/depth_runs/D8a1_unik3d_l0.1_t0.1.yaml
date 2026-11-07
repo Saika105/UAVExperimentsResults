@@ -1,0 +1,29 @@
+tracking_id: D8a1_unik3d_l0.1_t0.1
+tracker: bytetrack_gmc_depth
+detections: runs/detections/DET05_D04
+visdrone_root: D:/VisDrone Dataset
+splits:
+- val
+frame_rate: 30
+params:
+  min_conf: 0.1
+  track_thresh: 0.45
+  match_thresh: 0.9
+  track_buffer: 30
+  use_gmc: false
+  cmc_method: ecc
+min_box_area: 0
+save_videos: []
+video_max_frames: 0
+output_root: runs/tracking
+depth:
+  model: unik3d
+  root: D:/VisDrone_Depth/depth
+  lambda: 0.1
+  tau: 0.1
+  ema_old: 0.6
+  mode: all
+  norm: raw
+  track_from: box
+  levels: 1
+  source: map

@@ -1,0 +1,4 @@
+run,design,dHOTA main,dIDF1 main,dIDSW main
+D7_da3_mono_l0.1_t0.1,v1 cost term,-0.03399999999999892,-0.03399999999999892,-10
+D7b_da3_mono_l0.05_t0.1,v2 ambiguous only,-0.10899999999999466,-0.15399999999999636,-12
+D7c_unik3d_k8,v3 depth cascade,-0.17499999999999716,-0.2560000000000002,32

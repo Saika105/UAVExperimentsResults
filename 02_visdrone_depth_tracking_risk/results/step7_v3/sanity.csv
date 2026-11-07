@@ -1,0 +1,6 @@
+check,result
+lambda 0 tracks identical to baseline (all sequences),True
+HOTA main: lambda 0 = baseline,True
+IDF1 main: lambda 0 = baseline,True
+IDSW main: lambda 0 = baseline,True
+HOTA standard: lambda 0 = baseline,True

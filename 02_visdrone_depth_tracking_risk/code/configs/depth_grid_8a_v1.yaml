@@ -1,0 +1,27 @@
+base_config: configs/trackers/bytetrack__v2T11_bytetrack_match0.9.yaml
+baseline_tracking: runs/tracking/v2T11_bytetrack_match0.9
+baseline_name: v2T11
+l0_id: D8a_L0
+param_overrides:
+  use_gmc: false
+  cmc_method: ecc
+depth_root: D:/VisDrone_Depth/depth
+ema_old: 0.6
+split: val
+eval_configs:
+  main: configs/evaluation.yaml
+  standard: configs/evaluation_standard.yaml
+prefix: D8a1
+models:
+- da3_mono
+- unik3d
+lambdas:
+- 0.1
+- 0.2
+- 0.3
+- 0.5
+taus:
+- 0.02
+- 0.05
+- 0.1
+out: results/step8a_v1

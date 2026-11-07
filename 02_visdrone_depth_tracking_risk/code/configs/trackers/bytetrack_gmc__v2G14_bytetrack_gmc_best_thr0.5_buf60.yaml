@@ -1,0 +1,18 @@
+tracking_id: v2G14_bytetrack_gmc_best_thr0.5_buf60
+tracker: bytetrack_gmc
+detections: runs/detections/DET05_D04
+visdrone_root: "D:/VisDrone Dataset"
+splits:
+- val
+frame_rate: 30
+params:
+  min_conf: 0.1
+  track_thresh: 0.5
+  match_thresh: 0.9
+  track_buffer: 60
+  use_gmc: true
+  cmc_method: ecc
+min_box_area: 0
+save_videos: []
+video_max_frames: 0
+output_root: runs/tracking

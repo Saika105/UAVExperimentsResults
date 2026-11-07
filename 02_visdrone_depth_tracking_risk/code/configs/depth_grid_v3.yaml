@@ -1,0 +1,15 @@
+# Step 7, third design (v3): the published depth cascade matching (SparseTrack / DepthMOT) on Mahdia's tracker
+# (VISDRONE_DEPTH_DECISIONS.md, T21-T24). Her tracker and settings unchanged; only the first association stage is cascaded.
+prefix: D7c
+base_config: configs/trackers/bytetrack_gmc__v2G14_bytetrack_gmc_best_thr0.5_buf60.yaml
+baseline_tracking: runs/tracking/v2G14_bytetrack_gmc_best_thr0.5_buf60
+depth_root: D:/VisDrone_Depth/depth
+models: [da3_mono, unik3d, pseudo]   # pseudo = SparseTrack's pseudo-depth from the box bottom (no depth model)
+levels: [2, 3, 4, 6, 8]              # SparseTrack used 3 (MOT17) and 8 (MOT20) levels
+ema_old: 0.6
+depth_mode: cascade                  # T21
+split: val
+eval_configs:
+  main: configs/evaluation.yaml
+  standard: configs/evaluation_standard.yaml
+out: results/step7_v3

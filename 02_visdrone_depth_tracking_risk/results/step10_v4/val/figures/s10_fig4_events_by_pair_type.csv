@@ -1,0 +1,7 @@
+pair_type,pipeline,reference
+cyclist-cyclist,47,81
+cyclist-pedestrian,23,47
+cyclist-vehicle,51,102
+pedestrian-pedestrian,3,12
+pedestrian-vehicle,8,26
+vehicle-vehicle,76,150

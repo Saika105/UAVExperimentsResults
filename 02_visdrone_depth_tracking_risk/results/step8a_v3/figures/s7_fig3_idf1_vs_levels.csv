@@ -1,0 +1,16 @@
+run_id,model,k,IDF1 main
+D8a3_da3_mono_k2,da3_mono,2.0,60.982
+D8a3_da3_mono_k3,da3_mono,3.0,60.889
+D8a3_da3_mono_k4,da3_mono,4.0,60.946
+D8a3_da3_mono_k6,da3_mono,6.0,60.863
+D8a3_da3_mono_k8,da3_mono,8.0,60.918
+D8a3_unik3d_k2,unik3d,2.0,60.968
+D8a3_unik3d_k3,unik3d,3.0,60.927
+D8a3_unik3d_k4,unik3d,4.0,60.919
+D8a3_unik3d_k6,unik3d,6.0,60.859
+D8a3_unik3d_k8,unik3d,8.0,61.011
+D8a3_pseudo_k2,pseudo,2.0,60.669
+D8a3_pseudo_k3,pseudo,3.0,60.972
+D8a3_pseudo_k4,pseudo,4.0,60.646
+D8a3_pseudo_k6,pseudo,6.0,60.624
+D8a3_pseudo_k8,pseudo,8.0,60.705

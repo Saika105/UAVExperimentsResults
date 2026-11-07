@@ -1,0 +1,13 @@
+# Step 9: each depth design's setting chosen on VAL, run ONCE on test-dev (VISDRONE_DEPTH_DECISIONS.md, F1-F6)
+base_config: configs/trackers/bytetrack_gmc__v2G14_bytetrack_gmc_best_thr0.5_buf60.yaml
+her_testdev: {HOTA standard: 51.46, IDF1 standard: 65.47, IDSW standard: 572, HOTA main: 49.56}   # handover A
+chosen:
+  - {design: v1 cost term, val_run: D7_da3_mono_l0.1_t0.1}
+  - {design: v2 ambiguous only, val_run: D7b_da3_mono_l0.05_t0.1}
+  - {design: v3 depth cascade, val_run: D7c_unik3d_k8}
+eval_configs:
+  main: configs/evaluation.yaml
+  standard: configs/evaluation_standard.yaml
+bootstrap: 10000
+seed: 0
+out: results/step9

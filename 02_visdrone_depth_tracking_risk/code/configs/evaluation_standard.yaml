@@ -1,0 +1,21 @@
+# =====================================================================
+# Tracking evaluation (14_evaluate.py)  -  STANDARD VisDrone-MOT protocol (comparable with
+# DepthMOT and published papers). In v2 this is the SECOND protocol, saved in eval_standard/
+#   * a predicted track matches a ground-truth track if IoU >= 0.5, regardless of class
+#   * VisDrone categories that COUNT: pedestrian(1), car(4), van(5), truck(6), bus(9)
+#   * other real objects (people 2, bicycle 3, tricycle 7, awning-tricycle 8, motor 10, others 11)
+#     and boxes VisDrone marks as ignored (score 0) are "distractors": a tracker box on them is
+#     neither rewarded nor punished
+#   * boxes covered more than ignore_ioa by an ignored region (category 0) are removed
+#     (same rule as the official VisDrone toolkit)
+#   * HOTA, DetA, AssA, IDF1, MOTA, IDSW, Frag ... computed with TrackEval
+# =====================================================================
+
+visdrone_root: "D:/VisDrone Dataset"
+eval_categories: [1, 4, 5, 6, 9]
+distractor_categories: [2, 3, 7, 8, 10, 11]
+ignore_ioa: 0.5
+lists: [all, traffic]          # all = every sequence; traffic = without the sports clip
+gt_cache: runs/eval_gt_standard   # converted ground truth is cached here (made once per split)
+eval_dir: eval_standard          # results go to runs/tracking/<run>/eval_standard/
+protocol_name: standard_5class   # pedestrian, car, van, truck, bus

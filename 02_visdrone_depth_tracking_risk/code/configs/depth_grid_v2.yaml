@@ -1,0 +1,18 @@
+# Step 7, second design (v2): depth only where there is a real choice, flicker removed, track depth from the matched box
+# (VISDRONE_DEPTH_DECISIONS.md, T17-T20). Her tracker and settings unchanged.
+prefix: D7b
+base_config: configs/trackers/bytetrack_gmc__v2G14_bytetrack_gmc_best_thr0.5_buf60.yaml
+baseline_tracking: runs/tracking/v2G14_bytetrack_gmc_best_thr0.5_buf60
+depth_root: D:/VisDrone_Depth/depth
+models: [da3_mono, unik3d]
+lambdas: [0.05, 0.1, 0.2]
+taus: [0.10, 0.20, 0.30]
+ema_old: 0.6
+depth_mode: ambiguous          # T17
+depth_norm: frame              # T18
+track_depth_from: detection    # T19
+split: val
+eval_configs:
+  main: configs/evaluation.yaml
+  standard: configs/evaluation_standard.yaml
+out: results/step7_v2

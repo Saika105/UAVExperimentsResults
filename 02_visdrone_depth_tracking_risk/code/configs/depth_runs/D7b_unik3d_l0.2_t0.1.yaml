@@ -1,0 +1,27 @@
+tracking_id: D7b_unik3d_l0.2_t0.1
+tracker: bytetrack_gmc_depth
+detections: runs/detections/DET05_D04
+visdrone_root: D:/VisDrone Dataset
+splits:
+- val
+frame_rate: 30
+params:
+  min_conf: 0.1
+  track_thresh: 0.5
+  match_thresh: 0.9
+  track_buffer: 60
+  use_gmc: true
+  cmc_method: ecc
+min_box_area: 0
+save_videos: []
+video_max_frames: 0
+output_root: runs/tracking
+depth:
+  model: unik3d
+  root: D:/VisDrone_Depth/depth
+  lambda: 0.2
+  tau: 0.1
+  ema_old: 0.6
+  mode: ambiguous
+  norm: frame
+  track_from: detection

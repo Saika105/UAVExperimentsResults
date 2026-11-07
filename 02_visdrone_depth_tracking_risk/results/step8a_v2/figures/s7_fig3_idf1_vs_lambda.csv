@@ -1,0 +1,19 @@
+run_id,model,lam,tau,IDF1 main
+D8a2_da3_mono_l0.05_t0.1,da3_mono,0.05,0.1,61.118
+D8a2_da3_mono_l0.05_t0.2,da3_mono,0.05,0.2,61.041
+D8a2_da3_mono_l0.05_t0.3,da3_mono,0.05,0.3,61.04
+D8a2_da3_mono_l0.1_t0.1,da3_mono,0.1,0.1,61.124
+D8a2_da3_mono_l0.1_t0.2,da3_mono,0.1,0.2,61.129
+D8a2_da3_mono_l0.1_t0.3,da3_mono,0.1,0.3,61.075
+D8a2_da3_mono_l0.2_t0.1,da3_mono,0.2,0.1,60.586
+D8a2_da3_mono_l0.2_t0.2,da3_mono,0.2,0.2,61.212
+D8a2_da3_mono_l0.2_t0.3,da3_mono,0.2,0.3,61.129
+D8a2_unik3d_l0.05_t0.1,unik3d,0.05,0.1,61.022
+D8a2_unik3d_l0.05_t0.2,unik3d,0.05,0.2,61.023
+D8a2_unik3d_l0.05_t0.3,unik3d,0.05,0.3,61.029
+D8a2_unik3d_l0.1_t0.1,unik3d,0.1,0.1,61.067
+D8a2_unik3d_l0.1_t0.2,unik3d,0.1,0.2,61.062
+D8a2_unik3d_l0.1_t0.3,unik3d,0.1,0.3,61.051
+D8a2_unik3d_l0.2_t0.1,unik3d,0.2,0.1,61.172
+D8a2_unik3d_l0.2_t0.2,unik3d,0.2,0.2,61.232
+D8a2_unik3d_l0.2_t0.3,unik3d,0.2,0.3,61.11

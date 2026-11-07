@@ -1,0 +1,16 @@
+run_id,model,k,IDF1 main
+D7c_da3_mono_k2,da3_mono,2.0,66.648
+D7c_da3_mono_k3,da3_mono,3.0,66.504
+D7c_da3_mono_k4,da3_mono,4.0,66.649
+D7c_da3_mono_k6,da3_mono,6.0,66.491
+D7c_da3_mono_k8,da3_mono,8.0,66.592
+D7c_unik3d_k2,unik3d,2.0,66.655
+D7c_unik3d_k3,unik3d,3.0,66.555
+D7c_unik3d_k4,unik3d,4.0,66.647
+D7c_unik3d_k6,unik3d,6.0,66.551
+D7c_unik3d_k8,unik3d,8.0,66.781
+D7c_pseudo_k2,pseudo,2.0,66.366
+D7c_pseudo_k3,pseudo,3.0,66.657
+D7c_pseudo_k4,pseudo,4.0,66.342
+D7c_pseudo_k6,pseudo,6.0,66.358
+D7c_pseudo_k8,pseudo,8.0,66.272

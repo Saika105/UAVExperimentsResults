@@ -1,0 +1,16 @@
+# Step 5: run the selected depth models on every VisDrone-MOT val + test-dev frame (VISDRONE_DEPTH_DECISIONS.md)
+models: [moge2_aerial, unik3d, da3_mono]     # top 3 from the AerialMetric benchmark (names from models.yaml)
+splits: [val, test-dev, train]                      # val first: it is needed first (tuning in steps 6-7)
+save_side: 960                               # saved depth map: longest side in pixels (decision D3)
+save_dtype: float16
+offline: true                                # only the cached, smoke-tested model versions (pinned)
+smoke:
+  sequences_per_split: 1                     # smoke test: first sequence of each split ...
+  frames: 6                                  # ... first 6 frames, every model
+  min_finite_pct: 95.0                       # pass rules
+  max_ms_per_frame: 5000
+qc:
+  every_nth_frame: 10                        # quality checks read every 10th saved frame
+  agreement_size: 96                         # model-vs-model agreement computed on 96 px thumbnails
+  example_sequences_per_split: 2             # figure of example frames
+  seed: 0

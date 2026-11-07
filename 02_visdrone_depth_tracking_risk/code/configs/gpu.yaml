@@ -1,0 +1,20 @@
+# =====================================================================
+# GPU safety (training guide §9, §29.3, §29.7) - used by scripts/gpu_guard.py
+#   1. ONE GPU job at a time: a lock file. A second GPU script stops with a clear message
+#      (why: on 15 Oct two trainings ran at once -> 20x slower, GPU memory full).
+#      The lock is released automatically when the script ends, crashes or is closed.
+#   2. Free-VRAM gate: before starting, check free GPU memory and list other programs on the GPU.
+#      If free memory is below the number below, the script stops instead of crashing later.
+#   3. Every GPU job is written to runs/_gpu_jobs.csv (start, end, free memory, peak memory).
+# To start anyway (not recommended), in PowerShell:   $env:UAV_IGNORE_GPU_CHECK = "1"
+# =====================================================================
+
+lock_file: runs/_gpu.lock
+jobs_log: runs/_gpu_jobs.csv
+
+# minimum FREE GPU memory (MB) needed to start each script (6 GB laptop GPU; measured use + margin)
+need_free_mb:
+  11_train_yolo: 4200          # D04 training used ~4 GB (batch 2, imgsz 1280)
+  12_detect_and_save: 2000
+  13_track_reid: 1200          # StrongSORT / BoT-SORT (ReID model on the GPU)
+  13_track_boxes_only: 0       # ByteTrack / OC-SORT / ByteTrack+GMC use the CPU only

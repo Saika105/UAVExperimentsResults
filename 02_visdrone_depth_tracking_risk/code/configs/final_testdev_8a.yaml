@@ -1,0 +1,14 @@
+# Step 8a on test-dev: each design's val-chosen setting on ByteTrack WITHOUT camera-motion correction, run ONCE
+title: Step 8a - test-dev, ByteTrack without GMC, each design's val-selected setting run once
+base_config: configs/trackers/bytetrack__v2T11_bytetrack_match0.9.yaml
+baseline_name: v2T11
+chosen:
+  - {design: v1 cost term, val_run: D8a1_da3_mono_l0.1_t0.1}
+  - {design: v2 ambiguous only, val_run: D8a2_da3_mono_l0.2_t0.2}
+  - {design: v3 depth cascade, val_run: D8a3_unik3d_k8}
+eval_configs:
+  main: configs/evaluation.yaml
+  standard: configs/evaluation_standard.yaml
+bootstrap: 10000
+seed: 0
+out: results/step8a_testdev

@@ -1,0 +1,14 @@
+# Step 6: depth-only analysis with VisDrone ground-truth boxes (STEP6_DECISIONS.md explains every value)
+models: [moge2_aerial, unik3d, da3_mono]
+classes:                       # VisDrone category -> class (same 3 classes as the detector)
+  pedestrian: [1]
+  vehicle: [4, 5, 6, 9]
+  cyclist: [3, 7, 8, 10]
+max_occlusion: 1               # 0 none, 1 partial, 2 heavy: heavily occluded boxes would read the occluder's depth
+regions: [bottom_centre, centre, bottom_strip, whole_box]
+ema_old: 0.6                   # smoothed = 0.6 * previous smoothed + 0.4 * current (pipeline setting)
+pair_distance: 1.5             # two objects are "neighbours" if their centres are closer than 1.5 x their mean box size
+separable_factor: 2.0          # a pair is separable if its depth difference > 2 x the typical frame-to-frame jump
+distance_bins_m: [0, 20, 40, 80, 1000]   # by MoGe-2-Aerial depth of the object (common bins for all models)
+reference_model: moge2_aerial
+seed: 0
