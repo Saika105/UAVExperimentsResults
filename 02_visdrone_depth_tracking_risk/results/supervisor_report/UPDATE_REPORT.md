@@ -55,17 +55,17 @@ How to read: flicker = typical change of the whole-image median depth from one f
 
 **Figure 1 — vd fig1 examples**
 
-**What it shows:** a quality check of the depth maps of the three models over the VisDrone videos.
+**What it shows:** example VisDrone frames next to their depth maps from MoGe-2-Aerial, UniK3D and DA3 Mono.
 
-**What it means:** the depth maps pass the plausibility checks and can be used in the next steps.
+**What it means:** all three models show a sensible scene structure: near road and objects dark/near, far buildings far; the maps look plausible before any number is measured.
 
 ![step5_vd_fig2_flicker_and_ycheck](img/step5_vd_fig2_flicker_and_ycheck.png)
 
 **Figure 2 — vd fig2 flicker and ycheck**
 
-**What it shows:** a quality check of the depth maps of the three models over the VisDrone videos.
+**What it shows:** left: how much depth changes from one frame to the next, the 'flicker'; right: the 'lower in the image = nearer' check, per video.
 
-**What it means:** the depth maps pass the plausibility checks and can be used in the next steps.
+**What it means:** flicker is only about 0.5–1.0% per frame, and depth falls clearly towards the bottom of the image in all 24 val and test-dev videos (correlation about −0.95 to −0.97): the depth maps are stable and geometrically sensible.
 
 ## Step 6 — is depth good enough on the true boxes?
 
@@ -215,49 +215,49 @@ Every table: `tables/`; every figure with its numbers: `figures/`; list of all o
 
 **Figure 4 — s6 fig1 separable and match error**
 
-**What it shows:** one of the step-6 analyses on val: stability over time, separation of neighbours, or error by distance or class.
+**What it shows:** for each depth model and part of the box: the share of neighbouring object pairs whose depths differ enough to tell them apart, and how much an object's depth changes between frames.
 
-**What it means:** supports the main figure above; the exact numbers are in the step-6 tables.
+**What it means:** the whole box works best; DA3 Mono separates about 81% of neighbouring pairs with about 1.2% frame-to-frame change, UniK3D about 76%, MoGe-2-Aerial about 70–74%.
 
 ![step6_val_s6_fig2_raw_vs_smoothed](img/step6_val_s6_fig2_raw_vs_smoothed.png)
 
 **Figure 5 — s6 fig2 raw vs smoothed**
 
-**What it shows:** one of the step-6 analyses on val: stability over time, separation of neighbours, or error by distance or class.
+**What it shows:** frame-to-frame depth change with raw depth and with smoothed depth, per model and box part.
 
-**What it means:** supports the main figure above; the exact numbers are in the step-6 tables.
+**What it means:** smoothing over a few frames roughly halves the jumps, so a tracker should use smoothed depth.
 
 ![step6_val_s6_fig3_match_error_by_distance](img/step6_val_s6_fig3_match_error_by_distance.png)
 
 **Figure 6 — s6 fig3 match error by distance**
 
-**What it shows:** one of the step-6 analyses on val: stability over time, separation of neighbours, or error by distance or class.
+**What it shows:** frame-to-frame depth change grouped by how far the object is.
 
-**What it means:** supports the main figure above; the exact numbers are in the step-6 tables.
+**What it means:** near objects are the hardest: about 2–4% change below 20 m, about 1% beyond 40 m — exactly where collision risk matters most, depth is least steady.
 
 ![step6_val_s6_fig4_match_error_by_class](img/step6_val_s6_fig4_match_error_by_class.png)
 
 **Figure 7 — s6 fig4 match error by class**
 
-**What it shows:** one of the step-6 analyses on val: stability over time, separation of neighbours, or error by distance or class.
+**What it shows:** frame-to-frame depth change per object class: pedestrians, vehicles, cyclists.
 
-**What it means:** supports the main figure above; the exact numbers are in the step-6 tables.
+**What it means:** vehicles are the hardest, cyclists the easiest; depth quality depends on the kind of object.
 
 ![step6_val_s6_fig5_separable_per_video](img/step6_val_s6_fig5_separable_per_video.png)
 
 **Figure 8 — s6 fig5 separable per video**
 
-**What it shows:** one of the step-6 analyses on val: stability over time, separation of neighbours, or error by distance or class.
+**What it shows:** share of separable neighbouring pairs in each val video.
 
-**What it means:** supports the main figure above; the exact numbers are in the step-6 tables.
+**What it means:** most videos are 65–90%, but two are hard: uav0000268_05773_v at about 30–60%, and uav0000305_00000_v, where neighbouring cars sit at almost the same depth — the same video later caused problems in tracking.
 
 ![step6_val_s6_fig6_example_tracks](img/step6_val_s6_fig6_example_tracks.png)
 
 **Figure 9 — s6 fig6 example tracks**
 
-**What it shows:** one of the step-6 analyses on val: stability over time, separation of neighbours, or error by distance or class.
+**What it shows:** depth over time along a few example ground-truth tracks.
 
-**What it means:** supports the main figure above; the exact numbers are in the step-6 tables.
+**What it means:** depth follows each object smoothly with small jitter; it shows by eye what the stability numbers above measure.
 
 ## Step 7 — depth inside Mahdia's tracker with GMC, on val
 
