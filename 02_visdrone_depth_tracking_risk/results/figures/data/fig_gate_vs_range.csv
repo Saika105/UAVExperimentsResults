@@ -1,0 +1,35 @@
+split,method,setting,real_lost_%,false_removed_%
+val,"depth gate (UniK3D), step 10",0.05,35.13513513513514,63.39869281045751
+val,"depth gate (UniK3D), step 10",0.1,0.0,35.947712418300654
+val,"depth gate (UniK3D), step 10",0.2,0.0,14.37908496732026
+val,"depth gate (UniK3D), step 10",0.3,0.0,6.535947712418301
+val,"depth gate (UniK3D), step 10",0.5,0.0,1.9607843137254901
+val,"depth gate (UniK3D), step 10",0.75,0.0,0.6535947712418301
+val,"depth gate (UniK3D), step 10",1.0,0.0,0.0
+val,"range filter (MoGe-2-Aerial), step 10c",20.0,94.5945945945946,99.34640522875817
+val,"range filter (MoGe-2-Aerial), step 10c",30.0,67.56756756756756,85.62091503267973
+val,"range filter (MoGe-2-Aerial), step 10c",40.0,27.027027027027028,68.62745098039215
+val,"range filter (MoGe-2-Aerial), step 10c",60.0,5.405405405405405,26.143790849673206
+val,"range filter (MoGe-2-Aerial), step 10c",80.0,0.0,12.418300653594772
+val,"range filter (MoGe-2-Aerial), step 10c",100.0,0.0,3.2679738562091507
+val,"box size, no depth",10.0,0.0,0.0
+val,"box size, no depth",15.0,0.0,0.0
+val,"box size, no depth",20.0,5.405405405405405,0.0
+val,"box size, no depth",30.0,8.108108108108109,8.49673202614379
+test-dev,"depth gate (UniK3D), step 10",0.05,83.24718759501368,79.0327028070369
+test-dev,"depth gate (UniK3D), step 10",0.1,34.660991182730314,59.88529200904429
+test-dev,"depth gate (UniK3D), step 10",0.2,19.793250228032836,23.950807919263223
+test-dev,"depth gate (UniK3D), step 10",0.3,6.5977500760109455,8.680306623283517
+test-dev,"depth gate (UniK3D), step 10",0.5,6.5977500760109455,5.98356587437269
+test-dev,"depth gate (UniK3D), step 10",0.75,0.0,3.5901395246236145
+test-dev,"depth gate (UniK3D), step 10",1.0,0.0,2.3934263497490766
+test-dev,"range filter (MoGe-2-Aerial), step 10c",20.0,95.53055640012161,100.0
+test-dev,"range filter (MoGe-2-Aerial), step 10c",30.0,83.91608391608392,92.07522197099212
+test-dev,"range filter (MoGe-2-Aerial), step 10c",40.0,28.944968075402862,71.95720509568191
+test-dev,"range filter (MoGe-2-Aerial), step 10c",60.0,11.067193675889328,58.31357194066068
+test-dev,"range filter (MoGe-2-Aerial), step 10c",80.0,0.0,44.7692053162742
+test-dev,"range filter (MoGe-2-Aerial), step 10c",100.0,0.0,21.270611592124858
+test-dev,"box size, no depth",10.0,0.0,0.0
+test-dev,"box size, no depth",15.0,0.0,2.0073898417250318
+test-dev,"box size, no depth",20.0,0.0,8.939502564385377
+test-dev,"box size, no depth",30.0,3.344481605351171,28.743175426018862

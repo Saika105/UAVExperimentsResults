@@ -902,6 +902,18 @@ MoGe-2-Aerial depth, chose X on val, checked once on test-dev, and compared with
 | box size | 30 px | val | 8.5 | 3 of 37 | 8.1 | 80.5 |
 | box size | 30 px | test-dev | 28.7 | 2 of 25 | 3.3 | 80.3 |
 
+⭐ ![gate_vs_range](img/gate_vs_range.png)
+
+**Figure — depth gate of step 10 vs range filter of step 10c, on the same labelled clips; left val, right test-dev**
+
+**What it shows:** x = real conflicts lost, y = false alarms removed, for every setting of each method; circles = the settings
+actually chosen on val (gate g = 0.10, range 60 m, box 30 px); above the dotted line = removes more false alarms than real
+conflicts.
+
+**What it means:** on val both depth methods look good, but on test-dev the depth gate falls onto the diagonal (it removes
+real conflicts as often as false alarms), while the range filter stays clearly above it and above the box-size rule —
+asking "is it far away?" works, asking "are both at the same depth?" does not.
+
 ## Final videos: v3 → v4 → v5
 
 ![video_v3](img/video_v3.png)
