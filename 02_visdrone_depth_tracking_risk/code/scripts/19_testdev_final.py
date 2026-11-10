@@ -134,7 +134,7 @@ def figures(T, S):
         ax.bar(range(len(D)), D[col], color=["#009E73" if (v > 0) != (col == "dIDSW main") else "#D55E00" for v in D[col]])
         ax.axhline(0, color="k", lw=0.6)
         ax.set_xticks(range(len(D)))
-        ax.set_xticklabels(D.get("design", D.run), fontsize=6)
+        ax.set_xticklabels([str(x).split()[0] for x in D.get("design", D.run)], fontsize=8)
         ax.set_title(lab + " vs baseline", fontsize=7)
     fig.tight_layout()
     fig.savefig(OUT / "figures" / "s9_fig1_change_vs_baseline.pdf")
