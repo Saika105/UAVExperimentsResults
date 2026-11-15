@@ -1,7 +1,7 @@
 results_root: results
 step6:
-  val: D:/VisDrone_Depth/step6/val/tables/summary.csv
-  train: D:/VisDrone_Depth/step6/train/tables/summary.csv
+  val: C:/Users/User/Downloads/UAV Download/VisDrone_Depth/step6/val/tables/summary.csv
+  train: C:/Users/User/Downloads/UAV Download/VisDrone_Depth/step6/train/tables/summary.csv
 grids:
   GMC:
     v1: results/step7/grid_val.csv
@@ -22,6 +22,8 @@ audits:
   rule v2 (val): results/step10/val/audit
   rule v3 (val): results/step10_v3/val/audit
   rule v3 (test-dev): results/step10_v3/test-dev/audit
+  rule v5 (val): results/step10_v5b/val/audit_v5b
+  rule v5 (test-dev): results/step10_v5b/test-dev/audit_v5b
   two-wheelers (val): results/step10_v3/val/audit_twowheeler
   two-wheelers (test-dev): results/step10_v3/test-dev/audit_twowheeler
 gate:

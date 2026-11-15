@@ -1,0 +1,33 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Risk audit - mahdia_v5btd</title>
+<style>body{font-family:Arial,sans-serif;background:#111;color:#eee;margin:0;padding:16px;text-align:center}
+#img{width:540px;height:540px;image-rendering:pixelated;border:1px solid #444}
+.k{display:inline-block;margin:6px;padding:10px 14px;border-radius:6px;background:#2a2a2a;cursor:pointer;font-size:15px}
+.k b{color:#ffd400}#bar{height:8px;background:#333;margin:10px auto;width:540px}#fill{height:8px;background:#3c3;width:0}
+#help{max-width:760px;margin:10px auto;text-align:left;font-size:13px;color:#bbb}button{font-size:15px;padding:8px 14px}</style></head>
+<body><h3>Risk audit - mahdia_v5btd &nbsp; <span id="pos"></span></h3><div id="bar"><div id="fill"></div></div>
+<img id="img"><div>
+<span class="k" onclick="lab(1)"><b>1</b> real conflict</span><span class="k" onclick="lab(2)"><b>2</b> no risk</span>
+<span class="k" onclick="lab(3)"><b>3</b> tracking error</span><span class="k" onclick="lab(4)"><b>4</b> can't tell</span>
+<span class="k" onclick="back()"><b>Backspace</b> go back</span></div>
+<div id="done" style="display:none"><h2>All done - thank you!</h2><button onclick="dl()">Download labels (CSV)</button></div>
+<div id="help"><b>What you see:</b> the two objects in <span style="color:#e61e1e">red</span> and <span style="color:#1e5ae6">blue</span>,
+with the paths they drove; slowed down 4x, looping. A <span style="color:#ffd400">yellow border</span> = the moment the rule says
+"collision risk".<br><b>1 real conflict</b> - their paths really meet (within about one car length); one would have to brake or swerve.
+<br><b>2 no risk</b> - they pass with a clear gap, or one is parked / waiting, or they move side by side.
+<br><b>3 tracking error</b> - a box jumps, sits on the wrong thing, two boxes on one object, or the box is not on a road user.
+<br><b>4 can't tell</b> - use it whenever you are unsure. Your answers save automatically; you can close and continue later.
+<br><button onclick="dl()">Download labels so far (CSV)</button></div>
+<script>const EV=["E007", "E001", "E010", "E008", "E060", "E004", "E049", "E042", "E046", "E043", "E041", "E002", "E037", "E052", "E054", "E056", "E048", "E051", "E057", "E055", "E040", "E047", "E059", "E050", "E003", "E053", "E038", "E036", "E045", "E005", "E006", "E009", "E058", "E044", "E039"];const KEY="riskaudit_mahdia_v5btd";let L=JSON.parse(localStorage.getItem(KEY)||"{}");
+let i=EV.findIndex(e=>!(e in L));if(i<0)i=EV.length;
+function show(){document.getElementById("fill").style.width=(100*Object.keys(L).length/EV.length)+"%";
+if(i>=EV.length){document.getElementById("img").style.display="none";document.getElementById("done").style.display="block";
+document.getElementById("pos").textContent=EV.length+" / "+EV.length;return;}
+document.getElementById("img").style.display="inline";document.getElementById("done").style.display="none";
+document.getElementById("img").src="gifs/"+EV[i]+".gif";document.getElementById("pos").textContent=(i+1)+" / "+EV.length;}
+const mahdia_v5btdS={1:"real conflict",2:"no risk",3:"tracking error",4:"cannot tell"};
+function lab(k){if(i>=EV.length)return;L[EV[i]]=mahdia_v5btdS[k];localStorage.setItem(KEY,JSON.stringify(L));i++;show();}
+function back(){if(i>0){i--;show();}}
+function dl(){let s="event_id,annotator,label\n";for(const e of EV){if(e in L)s+=e+",mahdia_v5btd,"+L[e]+"\n";}
+const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([s],{type:"text/csv"}));a.download="labels_mahdia_v5btd.csv";a.click();}
+document.addEventListener("keydown",ev=>{if("1234".includes(ev.key))lab(+ev.key);if(ev.key==="Backspace"){ev.preventDefault();back();}});
+show();</script></body></html>

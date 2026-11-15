@@ -1063,6 +1063,50 @@ labels and without risk lines**; boxes labelled with MoGe-2-Aerial metres. Noteb
 `*_v5.mp4`. Not audited as a whole (the 60 m filter itself is audited above; the v4 display rule is not).
 
 
+## Video rule v5 audited + folders moved to C: (decisions fixed before labelling)
+
+**Why:** the reported numbers came from rule v3 + 60 m, while the final video uses rule v5 (mean object size, all pairs, red
+line = t\* ≤ 1.5 s and gap ≤ 0.5 size in the same frame, objects beyond 60 m ignored) — never labelled. The user chose to
+label v5 so the video's rule has its own numbers.
+
+| # | Decision | Why |
+|---|---|---|
+| V5-1 | **Folders moved** from D: to `C:\Users\User\Downloads\UAV Download\` (UAV_Tracking, VisDrone Dataset, VisDrone_Depth, AerialMetric_*, UAV_Handover). Python environments (`D:\envs`) and the GitHub clone (`D:\UAVExperimentsResults`) stay on D:. All D:\ paths in configs and scripts rewritten to the new location (a `.bak` copy of each changed file kept) | the code had absolute paths (Training Guide §6 deviation — this is exactly why .env paths are recommended) |
+| V5-2 | The v4 settings run on **all** val and test-dev videos (not only the 3 video sequences), without depth: `results/step10_v5raw/` | candidates for labelling |
+| V5-3 | **v5 event** = an event with at least one frame where t\* ≤ 1.5 s **and** gap ≤ 0.5 size (= a red line in the video), and neither object beyond 60 m by MoGe-2-Aerial (`scripts/30_v5_events.py` → `results/step10_v5/`) | exactly what the video shows in red |
+| V5-4 | Labelled by Saika alone: all events if ≤ 60 per split, otherwise a random 60 (seed 0); own folders `audit_v5`, label files `labels_saika_v5.csv` / `labels_saika_v5td.csv` | same kit and keys as before |
+| V5-5 | **Decision rule, fixed in advance:** v5 replaces rule v3 for the numbers (and then numbers and video use one rule) only if its false-alarm rate is **at most 5 points worse than rule v3 + 60 m on both val and test-dev**; otherwise rule v3 stays for the numbers and v5 only for the video | the labels decide, not us |
+| V5-6 | Caveat: test-dev has been used before for the risk rules; one annotator | stated with the result |
+
+
+## Video rule v5 — audit result and decision (15 Nov)
+
+Batch v5b (person–person pairs removed before the clips were chosen; Saika + Mahdia, 35 clips each per split, 10 shared):
+
+| | Val | Test-dev |
+|---|---|---|
+| Clips judged (disagreements left out) | 59 | 56 |
+| Real conflicts | 16 | 13 |
+| **False alarms, rule v5** | **72.9%** | **76.8%** |
+| False alarms, rule v3 + 60 m (same pair types) | 76.4% | 72.1% |
+| Agreement on the 10 shared clips | 90% | 60% |
+
+- **Decision rule (fixed in advance, V5-5): met on both splits** — val 3.5 points better, test-dev 4.7 points worse (limit 5).
+  → **Rule v5 replaces rule v3 for the reported numbers and the video; numbers and video now come from one rule.**
+- **Honest reading:** v5 is **about as good as** rule v3 + 60 m, not clearly better: one split better, one worse, both
+  within a few points, and the test-dev margin (4.7) is close to the limit. Its advantages are practical: one rule for
+  numbers and video, and all relevant pair types (vehicles, two-wheelers, pedestrian–vehicle / two-wheeler) in one audit.
+- Caveats: few real conflicts (16 / 13); test-dev agreement only 60%; test-dev used before for the risk rules.
+
+**Final rule v5 (what "stage 4" now means):** camera-compensated time to closest approach t\* and gap at closest approach,
+distances in the **mean** size of the two objects; interaction filters and track-quality checks as in rule v3; **all pairs
+except pedestrian–pedestrian**; an event = ≥ 5 frames; **conflict (red)** = at least one frame with t\* ≤ 1.5 s and gap ≤ 0.5
+size; **objects beyond 60 m (MoGe-2-Aerial) ignored**. Settings: `configs/risk_v4_<split>.yaml` (event detection) +
+`configs/risk_v5b_<split>.yaml` (`v5:` block: red thresholds, 60 m, excluded pairs); code `21_risk.py` + `30_v5_events.py`;
+video `25_risk_video.py` with `configs/final.yaml` (`exclude_pairs: [pedestrian-pedestrian]`). Results:
+`results/step10_v5b/<split>/audit_v5b/`.
+
+
 ---
 
 ## Version history
@@ -1071,6 +1115,10 @@ labels and without risk lines**; boxes labelled with MoGe-2-Aerial metres. Noteb
 
 | Version | Date | Problem | Change |
 |---|---|---|---|
+| v70 | 15 Nov | v5b audit finished (Saika + Mahdia) | v5: 72.9% / 76.8% false alarms vs 76.4% / 72.1% for rule v3 + 60 m; pre-set rule met → **rule v5 becomes the rule for numbers and video**; read as 'about as good', not better; final rule v5 written down with its settings | |
+| v69 | 10 Nov | v5 batch was dominated by person–person pairs (thousands in crowded scenes, incl. the official VisDrone basketball-court video); clips were chosen before those pairs were removed (my mistake) — Saika's v5 labels: val 6 real / 29 no risk, test-dev 35 no risk | new batch v5b: person–person pairs removed before choosing clips (`exclude_pairs`), Saika + Mahdia 35 clips per split each, 10 shared; same rule, same decision rule; the v5 video also without person–person lines; the old v5 batch is not used for the decision | |
+| v68 | 10 Nov | folders moved to C:\...\UAV Download; the video rule v5 was never labelled | path fix (configs + scripts, .bak kept); v5 audit built (V5-1 … V5-6): v4 settings on all videos, red-line events minus > 60 m, Saika labels ≤ 60 per split, replacement rule fixed in advance | |
+| v67 | 8 Nov | supervisor report had good structure but few tables; FULL_REPORT had all tables but no step-by-step explanation | `29_supervisor_report.py`: supervisor-report structure (step 5 → 10c → videos, why each version, every figure with 'what it shows / what it means', main figures ⭐) + tables embedded automatically from the saved reports and paper tables; output results/supervisor_report/ | |
 | v66 | 8 Nov | many folders / versions — the user needs to find every result quickly in front of the supervisor | 'Where to find everything' section added at the top: start-here table + one row per step / version with notebook, local results folder and GitHub path; rule v1 marked 'not kept' (overwritten); not-on-GitHub items listed | |
 | v65 | 8 Nov | user needs one report with ALL results, tables and figures for writing the paper (after the AerialMetric choice) | `28_full_report.py` → results/FULL_REPORT.md: narrative per step + every saved report embedded (all tables) + every PNG figure copied into results/report_assets/ and shown, PDFs / data CSVs linked, full CSVs linked; index of figure / table counts; missing items listed | |
 | v64 | 7 Nov | Mahdia asked for the depth-stage parts not in handover B (FYP loader, AerialMetric repo, weights, pip freezes, step-5 cells) | handover B2 builder: packs run_depth.py, D:\repos\AerialMetric (files > 200 MB listed, optional), AerialMetric_Bench depth code + settings, the step-5 notebook, pip freeze of both depth environments, Hugging Face model names, README with path / GPU notes | |
