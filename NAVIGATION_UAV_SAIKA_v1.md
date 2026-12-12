@@ -412,3 +412,320 @@ code, the result tables and figures. Only the big data (DRIVE) is missing, and i
   `AERIALMETRIC_DEPTH_BENCHMARK_REPORT.md`, `FILE_STRUCTURE.md`, `MAHDIA_FULL_PROJECT_RECORD.md` and the chat history; modelled on the
   FYP's `NAVIGATION_SAIKA_v11.md`. Notebook paths on the PC are filled in by the scan cell of `uav_navigation_build_v1.ipynb`
   (map CSV v1).
+
+## Z. Where each path is right now (checked automatically on 2026-12-12)
+
+Made by cell 1 of `uav_navigation_build_v1.ipynb`. **on C: (here)** = on Saika's PC in the UAV Download folder; **Google Drive archive -> zip** = only inside `H:\My Drive\UAV Results\UAV_Archive_zips.zip`, in that inner zip; **GitHub clone (D:)** = in `D:\UAVExperimentsResults`; **NOT FOUND** = not on this PC and not archived.
+
+| Path in this file | Where it is now |
+|---|---|
+| `C:\Users\User\Downloads\UAV Download` | on C: (here) |
+| `ROOT\UAV_Tracking\results` | on C: (here) |
+| `ROOT\VisDrone_Depth` | on C: (here) |
+| `ROOT\AerialMetric_Bench` | on C: (here) |
+| `D:\UAVExperimentsResults` | GitHub clone (D:) |
+| `GH\01_aerialmetric_depth_benchmark` | GitHub clone (D:) |
+| `GH\02_visdrone_depth_tracking_risk` | GitHub clone (D:) |
+| `H:\My Drive\UAV Results\UAV_Archive_zips.zip` | Google Drive (H:) |
+| `D:\envs\track` | on D: |
+| `D:\envs\da3` | on D: |
+| `D:\UAV_Tracking` | NOT FOUND |
+| `D:\VisDrone_Depth` | NOT FOUND |
+| `D:\AerialMetric_Bench` | NOT FOUND |
+| `D:\UAV Project Codes` | on D: |
+| `D:\X` | NOT FOUND |
+| `ROOT\X` | NOT FOUND |
+| `AM\visdrone\` | on C: (here) |
+| `AM\vd.py` | on C: (here) |
+| `ROOT\UAV_Tracking\scripts\` | on C: (here) |
+| `R\FULL_REPORT.md` | on C: (here) |
+| `R\supervisor_report\UPDATE_REPORT.md` | on C: (here) |
+| `R\tables\*.tex` | on C: (here) |
+| `R\LEDGER.md` | on C: (here) |
+| `AM\results\tables` | on C: (here) |
+| `ROOT\VisDrone Dataset` | Google Drive archive -> 06_datasets.zip |
+| `VD\depth\da3_mono` | Google Drive archive -> 01_depth_maps_da3_mono.zip |
+| `VD\qc` | on C: (here) |
+| `VD\step6` | on C: (here) |
+| `VD\records` | on C: (here) |
+| `VD\logs` | on C: (here) |
+| `ROOT\AerialMetric_Data` | Google Drive archive -> 06_datasets.zip |
+| `ROOT\AerialMetric_Dataset` | Google Drive archive -> 06_datasets.zip |
+| `AM\results\full` | on C: (here) |
+| `AM\results\analysis` | on C: (here) |
+| `ROOT\AerialMetric_paper_files` | on C: (here) |
+| `ROOT\UAV_Tracking\runs` | Google Drive archive -> 05_tracking_runs_handovers.zip |
+| `ROOT\UAV_Tracking` | on C: (here) |
+| `C:\Users\User\Downloads\handover_B3_fix.zip` | NOT FOUND |
+| `ROOT\UAV_Handover` | on C: (here) |
+| `R\animations\*_v5.*` | on C: (here) |
+| `R\final\videos\` | on C: (here) |
+| `C:\Users\User\Downloads` | on C: (here) |
+| `D:\repos` | on D: |
+| `D:\Depth_Algo_Comparison\100VD Depth Algo Comparison\run_depth.py` | on D: |
+| `C:\Users\User\.cache\huggingface` | on C: (here) |
+| `C:\Users\User\.cache\torch` | on C: (here) |
+| `ROOT\UAV_Tracking\docs` | on C: (here) |
+| `GH\PAPER_WRITING_GUIDE.md` | NOT FOUND |
+| `R\tables\tracking_testdev_2x2.tex` | on C: (here) |
+| `R\figures\fig_depth_weight_val.pdf` | on C: (here) |
+| `R\tables\risk_audits.tex` | on C: (here) |
+| `R\figures\fig_gate_vs_range.pdf` | on C: (here) |
+| `R\animations\*_v5_snapshot.png` | on C: (here) |
+| `AM\results\tables\main_decoupled.csv` | on C: (here) |
+| `AM\results\tables\report_tables.md` | on C: (here) |
+| `VD\step6\val\tables\summary.csv` | on C: (here) |
+| `R\step9\bootstrap_testdev.csv` | on C: (here) |
+| `R\step8a_testdev\` | on C: (here) |
+| `R\step10_v3\` | on C: (here) |
+| `R\step10_v3\*\audit\audit_report.md` | on C: (here) |
+| `R\step10_range\` | on C: (here) |
+| `R\step10_v5b\*\audit_v5b\` | on C: (here) |
+| `AM\results\figures` | on C: (here) |
+| `R\figures` | on C: (here) |
+| `R\tables` | on C: (here) |
+| `R\animations\*_v5.mp4` | on C: (here) |
+| `R\final\summary.md` | on C: (here) |
+| `D:\envs\track\Scripts\python.exe` | on D: |
+| `D:\UAV Project Codes\Depth Comparison Areial Metric\Smoke Test\` | on D: |
+| `AM\results\checks` | on C: (here) |
+| `AM\results\index` | on C: (here) |
+| `AM\scratch\smoke` | Google Drive archive -> 04_aerialmetric_results.zip |
+| `D:\repos\AerialMetric\_aerial_deps` | on D: |
+| `AM\scratch\scale_check` | Google Drive archive -> 04_aerialmetric_results.zip |
+| `AM\results\per_image` | NOT FOUND |
+| `AM\results\analysis\summary.md` | on C: (here) |
+| `VD\step6\val` | on C: (here) |
+| `VD\step6\train` | on C: (here) |
+| `R\step7` | on C: (here) |
+| `R\step7_v2` | on C: (here) |
+| `R\step7_v3` | on C: (here) |
+| `R\step9` | on C: (here) |
+| `R\step8a` | on C: (here) |
+| `R\step8a_v1` | on C: (here) |
+| `R\step8a_v2` | on C: (here) |
+| `R\step8a_v3` | on C: (here) |
+| `R\step10\val` | on C: (here) |
+| `R\step10\val\audit` | on C: (here) |
+| `R\step10_v3\val` | on C: (here) |
+| `R\step10_v3\test-dev` | on C: (here) |
+| `R\step10_v3\*\audit_twowheeler` | on C: (here) |
+| `R\final` | on C: (here) |
+| `R\animations` | on C: (here) |
+| `R\step10_v4` | on C: (here) |
+| `R\step10_v5raw` | on C: (here) |
+| `R\step10_v5` | on C: (here) |
+| `R\step10_v5b` | on C: (here) |
+| `R\summary\environment.json` | on C: (here) |
+| `R\report_assets` | on C: (here) |
+| `C:\GoogleDriveCache` | on C: (here) |
+
+### Notebooks (full list with paths: `NAVIGATION_MAP_UAV_SAIKA_v1.csv`)
+
+| # | Notebook | Status | Where it is on this PC | Its results are |
+|---|---|---|---|---|
+| 1 | `check_handover_A.ipynb` | FINAL | `D:\UAV Project Codes\Checks\check_handover_A.ipynb` | on C: (here) |
+| 2 | `check_visdrone.ipynb` | FINAL | `D:\UAV Project Codes\Checks\check_visdrone.ipynb` | Google Drive archive -> 06_datasets.zip |
+| 3 | `aerialmetric_depth_benchmark.ipynb` | earlier version of the FINAL one | `NOT FOUND on this PC` | on C: (here) ; on C: (here) |
+| 4 | `aerial_depth_smoke_test.ipynb` | FINAL | `D:\UAV Project Codes\Depth Comparison Areial Metric\Smoke Test\aerial_depth_smoke_test.ipynb` | on C: (here) ; on C: (here) ; Google Drive archive -> 04_aerialmetric_results.zip |
+| 5 | `aerial_depth_scale_check.ipynb` | FINAL | `D:\UAV Project Codes\Depth Comparison Areial Metric\Smoke Test\aerial_depth_scale_check.ipynb` | Google Drive archive -> 04_aerialmetric_results.zip |
+| 6 | `aerial_depth_full_benchmark.ipynb` | FINAL | `D:\UAV Project Codes\Depth Comparison Areial Metric\aerial_depth_full_benchmark.ipynb` | on C: (here) |
+| 7 | `aerial_depth_analysis.ipynb` | FINAL | `NOT FOUND on this PC` | on C: (here) ; on C: (here) ; on C: (here) |
+| 8 | `visdrone_depth_step5.ipynb` | FINAL | `D:\UAV Project Codes\Running Depth Algos on VisDrone\Step5\visdrone_depth_step5.ipynb` | on C: (here) ; NOT FOUND |
+| 9 | `visdrone_depth_step5(2).ipynb` | earlier version of the FINAL one | `D:\UAV Project Codes\Running Depth Algos on VisDrone\Step5\visdrone_depth_step5(2).ipynb` | on C: (here) |
+| 10 | `visdrone_step6_depth_analysis.ipynb` | FINAL | `D:\UAV Project Codes\Running Depth Algos on VisDrone\Step6\visdrone_step6_depth_analysis.ipynb` | on C: (here) ; on C: (here) |
+| 11 | `visdrone_step6_depth_analysis2.ipynb` | earlier version of the FINAL one | `D:\UAV Project Codes\Running Depth Algos on VisDrone\Step6\visdrone_step6_depth_analysis2.ipynb` | on C: (here) |
+| 12 | `visdrone_step7_depth_tracking.ipynb` | FINAL | `D:\UAV Project Codes\Running Depth Algos on VisDrone\Step7\visdrone_step7_depth_tracking.ipynb` | on C: (here) |
+| 13 | `visdrone_step7_depth_tracking1.ipynb` | earlier version of the FINAL one | `D:\UAV Project Codes\Running Depth Algos on VisDrone\Step7\visdrone_step7_depth_tracking1.ipynb` | on C: (here) |
+| 14 | `step7_v2_clean.ipynb` | FINAL | `D:\UAV Project Codes\Running Depth Algos on VisDrone\Step7\step7_v2_clean.ipynb` | on C: (here) |
+| 15 | `step7_v3_clean.ipynb` | FINAL | `D:\UAV Project Codes\Running Depth Algos on VisDrone\Step7\step7_v3_clean.ipynb` | on C: (here) |
+| 16 | `step9_testdev.ipynb` | FINAL | `D:\UAV Project Codes\Running Depth Algos on VisDrone\Step9\step9_testdev.ipynb` | on C: (here) |
+| 17 | `step8a_no_gmc.ipynb` | FINAL | `D:\UAV Project Codes\Running Depth Algos on VisDrone\Step8\step8a_no_gmc.ipynb` | on C: (here) ; on C: (here) |
+| 18 | `step8a_testdev.ipynb` | FINAL | `D:\UAV Project Codes\Running Depth Algos on VisDrone\Step8\step8a_testdev.ipynb` | on C: (here) |
+| 19 | `step10a_risk.ipynb` | earlier version of the FINAL one | `D:\UAV Project Codes\Running Depth Algos on VisDrone\Step10\step10a_risk.ipynb` | - |
+| 20 | `step10a_risk_v2.ipynb` | earlier version of the FINAL one | `D:\UAV Project Codes\Running Depth Algos on VisDrone\Step10\step10a_risk_v2.ipynb` | on C: (here) |
+| 21 | `step10b_audit.ipynb` | earlier version of the FINAL one | `D:\UAV Project Codes\Running Depth Algos on VisDrone\Step10\step10b_audit.ipynb` | on C: (here) |
+| 22 | `step10_rule_v3.ipynb` | FINAL | `D:\UAV Project Codes\Running Depth Algos on VisDrone\Step10\step10_rule_v3.ipynb` | on C: (here) |
+| 23 | `step10_testdev.ipynb` | FINAL | `D:\UAV Project Codes\Running Depth Algos on VisDrone\Step10\step10_testdev.ipynb` | on C: (here) |
+| 24 | `two_wheeler_audit.ipynb` | FINAL | `D:\UAV Project Codes\Running Depth Algos on VisDrone\Step10\two_wheeler_audit.ipynb` | on C: (here) |
+| 25 | `step10c_range_filter.ipynb` | FINAL | `D:\UAV Project Codes\Running Depth Algos on VisDrone\Step10\step10c_range_filter.ipynb` | on C: (here) |
+| 26 | `final_summary_and_videos.ipynb` | earlier version of the FINAL one | `D:\UAV Project Codes\Running Depth Algos on VisDrone\Step11\final_summary_and_videos.ipynb` | on C: (here) ; on C: (here) |
+| 27 | `fix_video_and_figures.ipynb` | earlier version of the FINAL one | `D:\UAV Project Codes\Running Depth Algos on VisDrone\Step11\fix_video_and_figures.ipynb` | on C: (here) |
+| 28 | `video_v5_range.ipynb` | FINAL | `D:\UAV Project Codes\Running Depth Algos on VisDrone\Step11\video_v5_range.ipynb` | on C: (here) ; on C: (here) |
+| 29 | `v5_audit.ipynb` | earlier version of the FINAL one | `NOT FOUND on this PC` | on C: (here) ; on C: (here) |
+| 30 | `v5b_audit.ipynb` | FINAL | `D:\UAV Project Codes\Running Depth Algos on VisDrone\Step10\v5b_audit.ipynb` | on C: (here) |
+| 31 | `paper_outputs.ipynb` | earlier version of the FINAL one | `D:\UAV Project Codes\Running Depth Algos on VisDrone\Step11\paper_outputs.ipynb` | on C: (here) ; on C: (here) ; on C: (here) |
+| 32 | `paper_outputs_update.ipynb` | FINAL | `D:\UAV Project Codes\Running Depth Algos on VisDrone\Step11\paper_outputs_update.ipynb` | on C: (here) ; on C: (here) |
+| 33 | `full_report.ipynb` | FINAL | `D:\UAV Project Codes\full_report.ipynb` | on C: (here) ; on C: (here) |
+| 34 | `supervisor_report.ipynb` | FINAL | `D:\UAV Project Codes\supervisor_report.ipynb` | on C: (here) |
+| 35 | `build_handover_B.ipynb` | FINAL | `NOT FOUND on this PC` | - |
+| 36 | `build_handover_B2_depth.ipynb` | FINAL | `D:\UAV Project Codes\build_handover_B2_depth.ipynb` | - |
+| 37 | `fix_B3_video_files.ipynb` | FINAL | `D:\UAV Project Codes\fix_B3_video_files.ipynb` | NOT FOUND |
+| 38 | `push_paper_guide.ipynb` | earlier version of the FINAL one | `NOT FOUND on this PC` | - |
+| 39 | `push_all_updates.ipynb` | FINAL | `NOT FOUND on this PC` | - |
+| 40 | `make_archive_zips.ipynb` | FINAL | `D:\UAV Project Codes\make_archive_zips.ipynb` | Google Drive (H:) |
+| 41 | `uav_navigation_build_v1.ipynb` | FINAL | `D:\UAV Project Codes\uav_navigation_build_v1.ipynb` | on C: (here) |
+| 42 | `test_pipeline1.ipynb` | helper (idea for the video display) | `C:\Users\User\Downloads\UAV Download\UAV Codes1\test_pipeline1.ipynb` | - |
+| 43 | `aerial_depth_analysis3.ipynb` | unknown (ask Claude) | `D:\UAV Project Codes\Depth Comparison Areial Metric\aerial_depth_analysis3.ipynb` |  |
+| 44 | `aerial_depth_smoke_test2.ipynb` | unknown (ask Claude) | `D:\UAV Project Codes\Depth Comparison Areial Metric\Smoke Test\aerial_depth_smoke_test2.ipynb` |  |
+| 45 | `aerial_depth_smoke_test3.ipynb` | unknown (ask Claude) | `D:\UAV Project Codes\Depth Comparison Areial Metric\Smoke Test\aerial_depth_smoke_test3.ipynb` |  |
+| 46 | `aerial_depth_smoke_test4.ipynb` | unknown (ask Claude) | `D:\UAV Project Codes\Depth Comparison Areial Metric\Smoke Test\aerial_depth_smoke_test4.ipynb` |  |
+| 47 | `AV2.ipynb` | unknown (ask Claude) | `D:\Depth_Algo_Comparison\Make100VDataset\AV2.ipynb` |  |
+| 48 | `bench67_depth_v1.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 5\training_v2\bench67_depth_v1.ipynb` |  |
+| 49 | `bench67_figures_v1.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 5\training_v2\bench67_figures_v1.ipynb` |  |
+| 50 | `bench67_fusion_v1.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 5\training_v2\bench67_fusion_v1.ipynb` |  |
+| 51 | `bench67_l8_v1.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 5\training_v2\bench67_l8_v1.ipynb` |  |
+| 52 | `bench67_l8_v2.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 5\training_v2\bench67_l8_v2.ipynb` |  |
+| 53 | `bench67_l8_v3.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 5\training_v2\bench67_l8_v3.ipynb` |  |
+| 54 | `bench67_labels_v1.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 5\training_v2\bench67_labels_v1.ipynb` |  |
+| 55 | `bench67_result_videos_v1.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 5\training_v2\bench67_result_videos_v1.ipynb` |  |
+| 56 | `bench67_result_videos_v2.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 5\training_v2\bench67_result_videos_v2.ipynb` |  |
+| 57 | `bench67_result_videos_v3.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 5\training_v2\bench67_result_videos_v3.ipynb` |  |
+| 58 | `bench67_score_v1.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 5\training_v2\bench67_score_v1.ipynb` |  |
+| 59 | `bench67_score_v2.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 5\training_v2\bench67_score_v2.ipynb` |  |
+| 60 | `check_anisha_seg_code_v1.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 5\training_v2\check_anisha_seg_code_v1.ipynb` |  |
+| 61 | `check_bench67_anisha_seg_v1.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 5\training_v2\check_bench67_anisha_seg_v1.ipynb` |  |
+| 62 | `check_bench67_mahdia_v1.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 5\training_v2\check_bench67_mahdia_v1.ipynb` |  |
+| 63 | `check_depth_revision_v1.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 5\training_v2\check_depth_revision_v1.ipynb` |  |
+| 64 | `check_mahdia_perception_v1.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 5\training_v2\check_mahdia_perception_v1.ipynb` |  |
+| 65 | `check_projection.ipynb` | unknown (ask Claude) | `D:\CapstoneExperimentsResults\00_dataset_creation\check_projection.ipynb ; D:\Depth_Algo_Comparison\Make100VDataset\check_projection.ipynb` |  |
+| 66 | `dataset_review.ipynb` | unknown (ask Claude) | `D:\Depth_Algo_Comparison\Make100VDataset\dataset_review.ipynb` |  |
+| 67 | `depth_benchmark_full.ipynb` | unknown (ask Claude) | `D:\CapstoneExperimentsResults\02_depth_benchmark_full\code\depth_benchmark_full.ipynb ; D:\Depth_Algo_Comparison\100VD Depth Algo Comparison\depth_benchmark_full.ipynb` |  |
+| 68 | `depth_fig5_v2.ipynb` | unknown (ask Claude) | `D:\CapstoneExperimentsResults\03_depth_merge_MA_MoGe2\code\depth_fig5_v2.ipynb` |  |
+| 69 | `depth_smoke_test.ipynb` | unknown (ask Claude) | `D:\CapstoneExperimentsResults\01_depth_smoke_test\code\depth_smoke_test.ipynb ; D:\Depth_Algo_Comparison\DepthAlgoCompare\SmokeTest\depth_smoke_test.ipynb` |  |
+| 70 | `depth_smoke_test2.ipynb` | unknown (ask Claude) | `D:\CapstoneExperimentsResults\01_depth_smoke_test\code\depth_smoke_test2.ipynb ; D:\Depth_Algo_Comparison\DepthAlgoCompare\SmokeTest\depth_smoke_test2.ipynb` |  |
+| 71 | `depth_smoke_test3.ipynb` | unknown (ask Claude) | `D:\CapstoneExperimentsResults\01_depth_smoke_test\code\depth_smoke_test3.ipynb ; D:\Depth_Algo_Comparison\DepthAlgoCompare\SmokeTest\depth_smoke_test3.ipynb` |  |
+| 72 | `depth_smoke_test5.ipynb` | unknown (ask Claude) | `D:\CapstoneExperimentsResults\01_depth_smoke_test\code\depth_smoke_test5.ipynb ; D:\Depth_Algo_Comparison\DepthAlgoCompare\SmokeTest\depth_smoke_test5.ipynb` |  |
+| 73 | `depth_smoke_test6.ipynb` | unknown (ask Claude) | `D:\Depth_Algo_Comparison\DepthAlgoCompare\SmokeTest\depth_smoke_test6.ipynb ; D:\CapstoneExperimentsResults\01_depth_smoke_test\code\depth_smoke_test6.ipynb` |  |
+| 74 | `DepthModelComparison.ipynb` | unknown (ask Claude) | `D:\Capstone_Laptop\DepthModelComparison.ipynb` |  |
+| 75 | `extra_figures_v2.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 5\training_v2\extra_figures_v2.ipynb` |  |
+| 76 | `final_model_inputs_figures_v2.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 5\training_v2\final_model_inputs_figures_v2.ipynb` |  |
+| 77 | `Fixed1.ipynb` | unknown (ask Claude) | `C:\Users\User\Downloads\UAV Download\UAV Codes1\Fixed1.ipynb` |  |
+| 78 | `FYP_Benchmark_Check.ipynb` | unknown (ask Claude) | `D:\Capstone Code\checks\FYP_Benchmark_Check.ipynb` |  |
+| 79 | `Kitti.ipynb` | unknown (ask Claude) | `D:\CapstoneExperimentsResults\00_dataset_creation\other_notebooks\Kitti.ipynb ; D:\Depth_Algo_Comparison\Make100VDataset\Kitti.ipynb` |  |
+| 80 | `merge_benchmark.ipynb` | unknown (ask Claude) | `D:\CapstoneExperimentsResults\00_dataset_creation\merge_benchmark.ipynb ; D:\Depth_Algo_Comparison\Make100VDataset\merge_benchmark.ipynb` |  |
+| 81 | `merge_MA_MoGe2.ipynb` | unknown (ask Claude) | `D:\CapstoneExperimentsResults\03_depth_merge_MA_MoGe2\code\merge_MA_MoGe2.ipynb ; D:\Depth_Algo_Comparison\100VD Depth Algo Comparison\merge_MA_MoGe2.ipynb` |  |
+| 82 | `new_video_demo_v1.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 5\training_v2\new_video_demo_v1.ipynb` |  |
+| 83 | `notebook.ipynb` | unknown (ask Claude) | `D:\Capstone Code\notebook.ipynb ; D:\UAV Project Codes\notebook.ipynb ; D:\Depth_Algo_Comparison\notebook.ipynb ; D:\CapstoneExperimentsResults\00_dataset_creation\other_notebooks\notebook.ipynb` |  |
+| 84 | `pack_for_colab.ipynb` | unknown (ask Claude) | `D:\CapstoneExperimentsResults\02_depth_benchmark_full\code\pack_for_colab.ipynb ; D:\Depth_Algo_Comparison\100VD Depth Algo Comparison\pack_for_colab.ipynb` |  |
+| 85 | `pipeline_test.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Pipeline Test\pipeline_test.ipynb` |  |
+| 86 | `r_result_videos_kitti_v1.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 5\training_v2\r_result_videos_kitti_v1.ipynb` |  |
+| 87 | `result_videos_kitti_v1.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 5\training_v2\result_videos_kitti_v1.ipynb` |  |
+| 88 | `result_videos_kitti_v2.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 5\training_v2\result_videos_kitti_v2.ipynb` |  |
+| 89 | `result_videos_v1.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 5\training_v2\result_videos_v1.ipynb` |  |
+| 90 | `results_figures_v1.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 5\training_v2\results_figures_v1.ipynb` |  |
+| 91 | `results_figures_v2.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 5\training_v2\results_figures_v2.ipynb` |  |
+| 92 | `results_updates_tool_v1.ipynb` | unknown (ask Claude) | `D:\Capstone Code\records\00_project\results_updates_tool_v1.ipynb` |  |
+| 93 | `rgb_tables_v2.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 5\training_v2\rgb_tables_v2.ipynb` |  |
+| 94 | `Space.ipynb` | unknown (ask Claude) | `D:\CapstoneExperimentsResults\00_dataset_creation\other_notebooks\Space.ipynb ; D:\Depth_Algo_Comparison\Space.ipynb` |  |
+| 95 | `step03_shared_setup.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 3\step03_shared_setup.ipynb` |  |
+| 96 | `step03_split.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 3\step03_split.ipynb` |  |
+| 97 | `step04_depth_metric_anything.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 4\step04_depth_metric_anything.ipynb` |  |
+| 98 | `step04_smoke_check.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 4\step04_smoke_check.ipynb` |  |
+| 99 | `step05_12_dataset_figures_v2.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 5\step05_12_dataset_figures_v2.ipynb` |  |
+| 100 | `step05_12_dataset_grids_v1.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 5\step05_12_dataset_grids_v1.ipynb` |  |
+| 101 | `step05_1_seg_check_v1.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 5\step05_1_seg_check_v1.ipynb` |  |
+| 102 | `step05_3b_depth_gate_v1.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 5\step05_3b_depth_gate_v1.ipynb` |  |
+| 103 | `step05_3b_depth_gate_v2.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 5\step05_3b_depth_gate_v2.ipynb` |  |
+| 104 | `step05_5_distance_limit_v1.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 5\step05_5_distance_limit_v1.ipynb` |  |
+| 105 | `step05_7a_objects_gt_v1.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 5\step05_7a_objects_gt_v1.ipynb` |  |
+| 106 | `step05_7d_val_videos_v1.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 5\training_v1\step05_7d_val_videos_v1.ipynb` |  |
+| 107 | `step05_labels_v2.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 5\Labels\step05_labels_v2.ipynb` |  |
+| 108 | `step05_labels_v3.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 5\Labels\step05_labels_v3.ipynb` |  |
+| 109 | `step05_labels_v4.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 5\Labels\step05_labels_v4.ipynb` |  |
+| 110 | `step05_labels_v5.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 5\Labels\step05_labels_v5.ipynb` |  |
+| 111 | `step05_labels_v6.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 5\Labels\step05_labels_v6.ipynb` |  |
+| 112 | `step05_labels_v6_1.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 5\Labels\step05_labels_v6_1.ipynb` |  |
+| 113 | `step05_labels_v6_2.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 5\Labels\step05_labels_v6_2.ipynb` |  |
+| 114 | `step05b_label_variants.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 5\Labels\step05b_label_variants.ipynb` |  |
+| 115 | `step07_fusion_v1.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 7\step07_fusion_v1.ipynb` |  |
+| 116 | `step07_fusion_v2.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 7\step07_fusion_v2.ipynb` |  |
+| 117 | `step07_fusion_v3.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 7\step07_fusion_v3.ipynb` |  |
+| 118 | `step07_fusion_v4.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 7\step07_fusion_v4.ipynb` |  |
+| 119 | `step07_fusion_v5.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 7\step07_fusion_v5.ipynb` |  |
+| 120 | `step08_2_ground_audit_v1.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 8\step08_2_ground_audit_v1.ipynb` |  |
+| 121 | `step08_3b_graph_figures_v2.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 8\Graph\step08_3b_graph_figures_v2.ipynb` |  |
+| 122 | `step08_3b_graph_stats_v1.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 8\Graph\step08_3b_graph_stats_v1.ipynb` |  |
+| 123 | `step08_3c_dup_audit_v1.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 8\step08_3c_dup_audit_v1.ipynb` |  |
+| 124 | `step08_3d_graph_pilot_v1.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 5\training_v2\step08_3d_graph_pilot_v1.ipynb` |  |
+| 125 | `step08_4_pack_step9_v1.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 8\step08_4_pack_step9_v1.ipynb` |  |
+| 126 | `step08_4b_pack_step10_v1.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 8\step08_4b_pack_step10_v1.ipynb` |  |
+| 127 | `step08_5_l8_reaction_v1.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 8\step08_5_l8_reaction_v1.ipynb` |  |
+| 128 | `step08_5b_l8_picture_check_v1.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 8\step08_5b_l8_picture_check_v1.ipynb` |  |
+| 129 | `step08_5b_l8_picture_check_v2.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 8\step08_5b_l8_picture_check_v2.ipynb` |  |
+| 130 | `step08_feature_quality_v1.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 8\step08_feature_quality_v1.ipynb` |  |
+| 131 | `step08_features_v1.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 8\step08_features_v1.ipynb` |  |
+| 132 | `step08_features_v2.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 8\step08_features_v2.ipynb` |  |
+| 133 | `step08_features_v3.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 8\step08_features_v3.ipynb` |  |
+| 134 | `step08_features_v4.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 8\step08_features_v4.ipynb` |  |
+| 135 | `step08_features_v5.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 8\step08_features_v5.ipynb` |  |
+| 136 | `step08_features_v6.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 8\step08_features_v6.ipynb` |  |
+| 137 | `step09_check_v1.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 9\step09_check_v1.ipynb` |  |
+| 138 | `step10_11_1_graph_help_figures_v2.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 5\training_v2\step10_11_1_graph_help_figures_v2.ipynb` |  |
+| 139 | `step10_check_v1.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 10\step10_check_v1.ipynb` |  |
+| 140 | `step11_1_graph_why_v1.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 5\training_v2\step11_1_graph_why_v1.ipynb` |  |
+| 141 | `step11_1a_tables_v1.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 5\training_v2\step11_1a_tables_v1.ipynb` |  |
+| 142 | `step11_1c_graph_types_v1.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 5\training_v2\step11_1c_graph_types_v1.ipynb` |  |
+| 143 | `step11_2a_groups_v1.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 5\training_v2\step11_2a_groups_v1.ipynb` |  |
+| 144 | `step11_2b_v1.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 5\training_v2\step11_2b_v1.ipynb` |  |
+| 145 | `step11_5_v1.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 5\training_v2\step11_5_v1.ipynb` |  |
+| 146 | `step11_7_v1.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 5\training_v2\step11_7_v1.ipynb` |  |
+| 147 | `step11_what_matters_figures_v2.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 5\training_v2\step11_what_matters_figures_v2.ipynb` |  |
+| 148 | `step12_1a_l8_test_v1.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 8\step12_1a_l8_test_v1.ipynb` |  |
+| 149 | `step12_1b_l8_test_picture_v1.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 8\step12_1b_l8_test_picture_v1.ipynb` |  |
+| 150 | `step12_final_v1.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 5\training_v2\step12_final_v1.ipynb` |  |
+| 151 | `step12_main_result_figures_v2.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 5\training_v2\step12_main_result_figures_v2.ipynb` |  |
+| 152 | `step13_1_errors_v1.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 5\training_v2\step13_1_errors_v1.ipynb` |  |
+| 153 | `step13_1b_fa_recount_v1.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 5\training_v2\step13_1b_fa_recount_v1.ipynb` |  |
+| 154 | `step13_2_intersections_v1.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 5\training_v2\step13_2_intersections_v1.ipynb` |  |
+| 155 | `step13_3a_kitti_v1.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 5\training_v2\step13_3a_kitti_v1.ipynb` |  |
+| 156 | `step13_3b_horizon_figures_v2.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 5\training_v2\step13_3b_horizon_figures_v2.ipynb` |  |
+| 157 | `step13_3b_horizons_v1.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 5\training_v2\step13_3b_horizons_v1.ipynb` |  |
+| 158 | `step_cv_v2.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 5\training_v2\step_cv_v2.ipynb` |  |
+| 159 | `step_cv_v2_1.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 5\training_v2\step_cv_v2_1.ipynb` |  |
+| 160 | `step_cv_v2_2.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 5\training_v2\step_cv_v2_2.ipynb` |  |
+| 161 | `step_cv_v2_3.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 5\training_v2\step_cv_v2_3.ipynb` |  |
+| 162 | `step_cv_v2_4.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 5\training_v2\step_cv_v2_4.ipynb` |  |
+| 163 | `step_cv_v2_6.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 5\training_v2\step_cv_v2_6.ipynb` |  |
+| 164 | `step_R3_focal_est_v1.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 5\training_v2\step_R3_focal_est_v1.ipynb` |  |
+| 165 | `step_R4a_flow_install_check_v1.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 5\training_v2\step_R4a_flow_install_check_v1.ipynb` |  |
+| 166 | `step_R4a_flow_install_check_v2.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 5\training_v2\step_R4a_flow_install_check_v2.ipynb` |  |
+| 167 | `step_R4a_flow_install_check_v3.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 5\training_v2\step_R4a_flow_install_check_v3.ipynb` |  |
+| 168 | `step_R4b0_dfvo_defaults_v1.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 5\training_v2\step_R4b0_dfvo_defaults_v1.ipynb` |  |
+| 169 | `step_R4b_ego_motion_compare_v1.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 5\training_v2\step_R4b_ego_motion_compare_v1.ipynb` |  |
+| 170 | `step_R4b_ego_motion_compare_v2.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 5\training_v2\step_R4b_ego_motion_compare_v2.ipynb` |  |
+| 171 | `step_R4b_ego_motion_compare_v3.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 5\training_v2\step_R4b_ego_motion_compare_v3.ipynb` |  |
+| 172 | `step_R4b_ego_motion_compare_v3d.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 5\training_v2\step_R4b_ego_motion_compare_v3d.ipynb` |  |
+| 173 | `step_R4c1_nohood_dfvo_v1.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 5\training_v2\step_R4c1_nohood_dfvo_v1.ipynb` |  |
+| 174 | `step_R4c2_hood_per_video_v1.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 5\training_v2\step_R4c2_hood_per_video_v1.ipynb` |  |
+| 175 | `step_R4c3_hood_dfvo_pass_test_v1.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 5\training_v2\step_R4c3_hood_dfvo_pass_test_v1.ipynb` |  |
+| 176 | `step_R4d_bench67_v1.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 5\training_v2\step_R4d_bench67_v1.ipynb` |  |
+| 177 | `step_R4e_pastfocal_dfvo_v1.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 5\training_v2\step_R4e_pastfocal_dfvo_v1.ipynb` |  |
+| 178 | `step_R5_estimates_check_v1.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 5\training_v2\step_R5_estimates_check_v1.ipynb` |  |
+| 179 | `step_R6_rgb_features_v1.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 5\training_v2\step_R6_rgb_features_v1.ipynb` |  |
+| 180 | `step_R7_rgb_cv_v1.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 5\training_v2\step_R7_rgb_cv_v1.ipynb` |  |
+| 181 | `step_R7b_rgb_onoff_v1.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 5\training_v2\step_R7b_rgb_onoff_v1.ipynb` |  |
+| 182 | `step_R7c_rgb_horizons_v1.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 5\training_v2\step_R7c_rgb_horizons_v1.ipynb` |  |
+| 183 | `step_R7d_rgb_kitti_train_v1.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 5\training_v2\step_R7d_rgb_kitti_train_v1.ipynb` |  |
+| 184 | `step_R8_R9a_rgb_final_test_v1.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 5\training_v2\step_R8_R9a_rgb_final_test_v1.ipynb` |  |
+| 185 | `step_R9b_bench67_rgb_v1.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 5\training_v2\step_R9b_bench67_rgb_v1.ipynb` |  |
+| 186 | `step_R9c_kitti_rgb_v1.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 5\training_v2\step_R9c_kitti_rgb_v1.ipynb` |  |
+| 187 | `step_R9d_kitti_why_v1.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 5\training_v2\step_R9d_kitti_why_v1.ipynb` |  |
+| 188 | `step_R9e_rgb_error_analysis_v1.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 5\training_v2\step_R9e_rgb_error_analysis_v1.ipynb` |  |
+| 189 | `step_R9f_stopped_check_v1.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 5\training_v2\step_R9f_stopped_check_v1.ipynb` |  |
+| 190 | `step_train_v1.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 5\training_v1\step_train_v1.ipynb` |  |
+| 191 | `task_R_figures_v1.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 5\training_v2\task_R_figures_v1.ipynb` |  |
+| 192 | `task_R_figures_v2.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 5\training_v2\task_R_figures_v2.ipynb` |  |
+| 193 | `task_R_figures_v3.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 5\training_v2\task_R_figures_v3.ipynb` |  |
+| 194 | `task_R_result_videos_v1.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 5\training_v2\task_R_result_videos_v1.ipynb` |  |
+| 195 | `task_R_rgb_only_videos_v1.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 5\training_v2\task_R_rgb_only_videos_v1.ipynb` |  |
+| 196 | `taskB_bench67_figures_v2.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 5\training_v2\taskB_bench67_figures_v2.ipynb` |  |
+| 197 | `taskR_rgb_crossval_figures_v2.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 5\training_v2\taskR_rgb_crossval_figures_v2.ipynb` |  |
+| 198 | `taskR_rgb_final_test_figures_v2.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 5\training_v2\taskR_rgb_final_test_figures_v2.ipynb` |  |
+| 199 | `taskR_rgb_motion_figures_v2.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Step 5\training_v2\taskR_rgb_motion_figures_v2.ipynb` |  |
+| 200 | `Test.ipynb` | unknown (ask Claude) | `D:\Capstone Code\Test.ipynb ; D:\CapstoneExperimentsResults\00_dataset_creation\other_notebooks\Test.ipynb ; D:\Depth_Algo_Comparison\Make100VDataset\Test.ipynb` |  |
+| 201 | `Test2.ipynb` | unknown (ask Claude) | `D:\CapstoneExperimentsResults\00_dataset_creation\other_notebooks\Test2.ipynb ; D:\Depth_Algo_Comparison\Make100VDataset\Test2.ipynb` |  |
+| 202 | `test_datasets.ipynb` | unknown (ask Claude) | `D:\CapstoneExperimentsResults\00_dataset_creation\test_datasets.ipynb ; D:\Depth_Algo_Comparison\Help\test_datasets.ipynb` |  |
+| 203 | `verify_dataset.ipynb` | unknown (ask Claude) | `D:\CapstoneExperimentsResults\00_dataset_creation\verify_dataset.ipynb ; D:\Depth_Algo_Comparison\Help\verify_dataset.ipynb` |  |
+| 204 | `verify_numbers.ipynb` | unknown (ask Claude) | `D:\Depth_Algo_Comparison\Make100VDataset\verify_numbers.ipynb ; D:\CapstoneExperimentsResults\00_dataset_creation\verify_numbers.ipynb` |  |
+| 205 | `Waymo.ipynb` | unknown (ask Claude) | `D:\Depth_Algo_Comparison\Make100VDataset\Waymo.ipynb` |  |
